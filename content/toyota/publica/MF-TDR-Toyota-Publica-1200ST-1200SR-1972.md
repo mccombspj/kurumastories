@@ -64,15 +64,15 @@ draft = false
 
 <b><u>New Publica 1200ST (Young Series)</b></u>
 
-“New Styling, New Publica—Now in Two Series” is the advertising line. The two series, it seems, are divided into "Family" and "Young," with the Young Series in particular promoted as having been "created by Toyota’s young power, with young people in mind." Whatever the product, all this fuss about "young people" and "youth" in advertising is really aimed at getting young people to part with the money they have saved up. Statistics apparently show that unmarried people between the ages of 24 and 27 have the highest rate of savings.
+“New Styling, New Publica—Now in Two Series” is the advertising line. The two series, it seems, are divided into "Family" and "Young," with the Young Series in particular promoted as having been "created by Toyota’s 'young power', with young people in mind." Whatever the product, all this fuss about "young people" and "youth" in advertising is really aimed at getting young people to part with the money they have saved up. Statistics apparently show that unmarried people between the ages of 24 and 27 have the highest rate of savings.
 
 What really gets me about the Young Series advertising is the claim that these are "models proving that only the young can truly understand the young." That is almost too much. If car manufacturers are helping to turn the fierce energy of youth into something monstrous by cutting it off from the wisdom of middle age and the gravity of the old, then we have a social problem on our hands.
 
-Still, within the long span of written history, limited though it may be, perhaps there is no harm in having one slightly ridiculous age in which advertising lines like these are allowed to flourish. It was in that spirit that I tried the Young Series 1200ST selected by the editorial staff.
+Still, within the long span of written history, limited though it may be, perhaps there is no harm in having one slightly ridiculous age in which advertising lines like these are allowed to flourish. It was in that spirit that I tried the Young Series 1200ST chosen by the editorial staff.
 
 Soon after the war, Toyota was quick to foresee the coming of motorization in Japan, and the UP10 Publica—a true "People’s Car"—might be regarded as the embodiment in production form of Toyota’s rationalist philosophy. I found myself strangely sentimental at the realization that both that character and that philosophy have vanished, and that the new Publica has become a car for an age of rising GNP, economic superpower status and a leisure society. I should have known better.
 
-What bothered me most was that the car seemed almost too well finished, leaving no room for young owners to add ideas and ingenuity of their own. The manufacturer calls this "high performance plus full equipment." Its generally blacked-out, "assassin"-like air is apparently described as "Black-in Mask!! Black-out Tail," and its precocious attempt at menace has a certain charm of its own. Looking at this car, one can almost feel the heavy hand of the same "overprotective philosophy" found in the design of the latest study desks that education-minded mothers buy for their children. Most things are already built in as standard, while the car has also been designed so that, if desired, an air conditioner and stereo can be built in as well.
+What bothered me most was that the car seemed almost too well finished, leaving no room for young owners to add ideas and ingenuity of their own. The manufacturer calls this "high performance plus full equipment." Its generally blacked-out, "assassin"-like air is apparently described as "Black-in Mask!! Black-out Tail," and its precocious attempt at menace does have a certain charm. Looking at this car, one can almost feel the heavy hand of the same "overprotective philosophy" found in the design of the latest study desks that education-minded mothers buy for their children. Most things are already built in as standard, while the car has also been designed so that, if desired, an air conditioner and stereo can be built in as well.
 
 The editorial staff instructed me to alternate between the new car and the previous Publica SR so as to sharpen my impressions. But the old SR had been doing "duty" fitted with optional equipment such as an air conditioner, and was so worn out that it was no match for the new ST.
 
@@ -92,13 +92,13 @@ In the suspension, the damping rates have been changed and the spring rates of t
 
 Looking more closely at the details, one can see just how painstaking the engineers have been. There are measures to improve the action and feel of the synchromesh, the shape and construction of the ventilation outlets, and the heat-release slots cut into the hood—all areas where getting things wrong would impair their function.
 
-Yet despite such painstaking attention, there are also some poor details. The defroster outlets are badly angled, so that while the rear window remains clear with its electric heating, the inside of the windshield can become so misted that one cannot see through it.
+Yet despite such painstaking attention, there are also some poor details. The defroster outlets are badly angled, so that while the rear window remains clear with its electric heating, the inside of the windshield can become so fogged over that one cannot see through it.
 
 As a matter of personal preference, I cannot say that I like the Publica ST’s steering. It is strangely sensitive when running straight ahead, yet its response lags on twisting roads. Even so, it is certainly easier to handle than the old model, with its strong tendency toward axle steer.
 
 Noise during high-speed cruising and on rough roads has been greatly reduced compared with the previous model. Even so, for anyone whose ears have not been toughened by electrified music, there is still rather too much of a beat—it brings a discotheque to mind.
 
-It may be asking too much, but why not offer young people a model that leaves them some room for ideas and ingenuity of their own? However I look at it, the Publica ST seems an almost too-well-developed machine, and I cannot help feeling that the manufacturer’s efforts to pander to the young are just a little too obvious...
+It may be asking too much, but why not offer young people a model that leaves them some room for ideas and ingenuity of their own? However I look at it, the Publica ST seems an almost too-well-developed car, and I cannot help feeling that the manufacturer’s efforts to pander to the young are just a little too obvious...
 
 
 

@@ -160,17 +160,17 @@ While preparing the 1600 for release in the Golden Series, we developed the 1900
 
 <b>Amano:</b> When different engineers are responsible for a vehicle, their approaches naturally differ. Each team more or less goes its own way, advancing its designs on the basis of market research into what that model’s customers want. The Crown, Corona, and Corolla teams all have a keen sense of competition, and they all strive in their own direction. (laughs)
 
-<b>Hirao:</b> Drivers accustomed to cars with little body roll may feel uneasy in one that rolls more, and the reverse is true as well. When you’re used to a car that leans with you through a corner, a flatter, low-roll car can make the cornering forces feel almost as though they're straining at your head and neck. Ultimately, it comes down to customer preference, I think.
+<b>Hirao:</b> Drivers who are used to cars with little body roll may feel uneasy in one that rolls more, and the reverse is true as well. When you’re used to a car that leans with you through a corner, a car with flatter, low-roll characteristics can make the cornering forces feel almost as though they're straining at your head and neck. Ultimately, it comes down to customer preference, I think.
 
 <b>Magazine:</b> Regarding engine details, the Crown uses a cross-flow combustion chamber, while this engine has a wedge-shaped chamber. How does that choice affect performance?
 
-<b>Amano:</b> I believe we’ve moved past the era of pursuing horsepower simply by raising engine speeds. When we examine actual driving conditions, we find that engines are only run above 4000rpm a few percent of the time. A hemispherical chamber is efficient at high speed, but a well-proven wedge-shaped head is sufficient in practical terms. Accordingly, we used a cast-iron cylinder head and tuned the engine to be fairly mild-mannered. Of course, the 1900SL is a sporting model, and is tuned to deliver a full 110ps.
+<b>Amano:</b> I believe we’ve moved past the era of pursuing horsepower simply by raising engine speeds. When we look at actual driving conditions, we find that engines spend only a few percent of their time running above 4000rpm. A hemispherical chamber is efficient at high speed, but a well-proven wedge-shaped head is sufficient in practical terms. Accordingly, we used a cast-iron cylinder head and tuned the engine fairly mildly. Of course, the 1900SL is a sporting model, and is tuned to deliver a full 110ps.
 
 <b>Hirao:</b> The 1900SL’s maximum engine speed is 6200rpm, correct?
 
 <b>Sakakibara:</b> Maximum output is at 6000rpm. The absolute momentary limit is 7000rpm, with a practical maximum around 6500rpm.
 
-<b>Hirao:</b> If the engine is over-revved, which component tends to run into trouble first?
+<b>Hirao:</b> If the engine is over-revved, which component runs into trouble first?
 
 <b>Amano:</b> It would probably be the valve gear; most likely the rocker arms, which have the greatest movement. We could increase their rigidity, of course, but that would also add weight.
 
@@ -186,13 +186,13 @@ While preparing the 1600 for release in the Golden Series, we developed the 1900
 
 For overtaking acceleration, starting from 30km/h in third gear, it accelerated to 60km/h in 8.6 seconds, 80 km/h in 13.1 seconds, and 100km/h in 18.9 seconds. Starting from 40 km/h in top gear, it reached 60km/h in 6.9 seconds, 80km/h in 13.5 seconds, and 100km/h in 20.3 seconds.
 
-Next, we conducted the same tests with the 1900 Hardtop SL. The standing-start acceleration times were 0-200m in 11.2 seconds and 0-400m in 17.6 seconds. Expressed in time to speed, the results were 0-40km/h in 2.9 seconds, 0-60km/h in 4.9 seconds, 0-80km/h in 7.8 seconds, and 0-100km/h in 12.2 seconds.
+Next, we conducted the same tests with the 1900 Hardtop SL. The standing-start acceleration times were 0-200m in 11.2 seconds and 0-400m in 17.6 seconds. Expressed in terms of time to speed, the results were 0-40km/h in 2.9 seconds, 0-60km/h in 4.9 seconds, 0-80km/h in 7.8 seconds, and 0-100km/h in 12.2 seconds.
 
 For overtaking acceleration from 30km/h in third gear, it reached 60km/h in 8.4 seconds, 80km/h in 12.6 seconds, and 100km/h in 17.5 seconds. From 40km/h in top gear, it reached 60km/h in 4.4 seconds, 80km/h in 8.3 seconds, and 100km/h in 12.4 seconds.
 
 <b>Magazine:</b> It seems the conditions at the test course were not ideal this time, and there was quite a lot of wheelspin at the start. Having driven both cars, how would you describe the difference--particularly the 1900’s sense of power?
 
-<b>Hirao:</b> The 1900 is quite different. It definitely gives a greater feeling of strength.
+<b>Hirao:</b> The 1900 is quite different. It definitely feels much stronger.
 
 <b>Magazine:</b> Even with the same engine, does air resistance vary much between the sedan and hardtop?
 
@@ -200,17 +200,17 @@ For overtaking acceleration from 30km/h in third gear, it reached 60km/h in 8.4 
 
 <b>Amano:</b> For the 1900SL, I really would have liked to try to see if it could actually hit 175km/h.
 
-<b>Watari:</b> There's no chance of that on the Murayama course; you’d need to go to Yatabe. And you can’t use public roads. (laughs)
+<b>Watari:</b> There's no chance of that on the Murayama course; you’d need to go to Yatabe. And you can’t try it on public roads. (laughs)
 
-<b>Hirao:</b> And on the Tomei, with the inclines, you couldn't measure it precisely anyway. (laughs)
+<b>Hirao:</b> On the Tomei, with its inclines, you couldn't measure it precisely anyway. (laughs)
 
 <b><u>The Substantial SL Character</b></u>
 
-<b>Hoshijima:</b> Comparing the 1900SL with a similarly capable 2-liter GT, the 2-liter is faster, of course. But the 1900SL gives the driver the feeling that he's really making it go fast. (laughs) Even the atmosphere of the interior contributes to that feeling.
+<b>Hoshijima:</b> Comparing the 1900SL with a similarly capable 2-liter GT, the 2-liter is faster, of course. But the 1900SL gives its driver the feeling that he's really making it go. (laughs) Even the mood of the interior contributes to that feeling.
 
 Functionally, the main difference between the 1600 and 1900 is the clutch. The 1900SL feels much sportier. The accelerator pedal, however, feels rather heavy, and that takes away from the perceived responsiveness.
 
-<b>Higuchi:</b> The old 1600S reacted immediately with just a slight press, which I used to think was Toyota's characteristic feel, but now it's changed. (laughs)
+<b>Higuchi:</b> The old 1600S reacted immediately with only slight pressure, which I used to think was Toyota's characteristic feel, but now it's changed. (laughs)
 
 <b>Ishikawa:</b> When we actually measured the operation effort, it isn’t especially heavy.
 
@@ -232,7 +232,7 @@ Functionally, the main difference between the 1600 and 1900 is the clutch. The 1
 
 <b>Miyamoto:</b> In city driving, my impression was that the 1600 was easier to handle. With the 1900, you have to pay a bit more attention to the throttle...
 
-<b>Oguchi:</b> With the 1900, maybe because of the carburetors, you can feel a kind of step during acceleration. When you try to glide along, at a certain point it suddenly gains speed with a surge.
+<b>Oguchi:</b> With the 1900, maybe because of the carburetors, you can feel a kind of step during acceleration. When you try to glide along, at a certain point it suddenly picks up with a surge.
 
 <b>Watari:</b> Using 30km/h as the starting speed for the overtaking acceleration test is a bit too slow, don't you think?
 
@@ -376,11 +376,11 @@ As for reach to the controls and related aspects on the sedan, we found almost n
 
 <b>Higuchi:</b> Compared with the previous Corona, it has certainly improved, as Mr. Amano mentioned. We used the Higuchi Laboratory checklist, which is based on US safety standards, but with Japanese considerations added, and rated each aspect of safety on a five-point scale. Out of a possible 100 points, this car scored 85, whereas the previous Corona scored 80.
 
-Both the SL and the sedan received almost identical scores. The issue of the three-point belt anchor has already been mentioned, but in addition to that, I felt the belt tends to slip off the shoulder and can be somewhat awkward to use until one becomes accustomed to it.
+Both the SL and the sedan received almost identical scores. The issue of the three-point belt anchor has already been mentioned, but in addition to that, I felt the belt tends to slip off the shoulder and can be somewhat awkward to use until one gets used to it.
 
 <b>Hirao:</b> If the belt comes too close to the head, there is also the danger that in an accident it could injure the neck.
 
-<b>Higuchi:</b> Regarding maintenance, up to now Toyota cars required periodic greasing of the suspension, whereas many other manufacturers had already moved in the direction of easier-care designs. With the Mark II, however, engine oil changes are at 5,000km intervals, major engine servicing at 10,000km, and chassis servicing at 20,000km or even 40,000km. In that sense, the more troublesome aspects have been largely eliminated.
+<b>Higuchi:</b> Regarding maintenance, up to now Toyota cars required periodic greasing of the suspension, whereas many other manufacturers had already moved in the direction of "easy-care" designs. With the Mark II, however, engine oil changes are at 5,000km intervals, major engine servicing at 10,000km, and chassis servicing at 20,000km or even 40,000km. In that sense, the more inconvenient aspects have been largely eliminated.
 
 The SL, because it uses SU carburetors, does require attention to the suction-piston damper oil, but that is probably unavoidable as part of achieving higher performance.
 
@@ -390,17 +390,17 @@ The SL, because it uses SU carburetors, does require attention to the suction-pi
 
 <b>Higuchi:</b> Does the figure of 40,000 include the conventional Corona and other models as well? What is the breakdown?
 
-<b>Nakaoka:</b> Yes. About 70 percent is the Mark II, and the remaining 30 percent is the Corona 1500.
+<b>Nakaoka:</b> Yes. About 70% is the Mark II, and the remaining 30% is the Corona 1500.
 
 <b>Ishikawa:</b> I heard that October registrations reached around 17,000 units.
 
 <b>Nakaoka:</b> Yes, that figure is for the passenger car models alone, and it was a new record. Of course, there is the effect of a new model launch, but we are very pleased that it has sold so well.
 
-Of that total, about 3,700 units were the previous Corona (1500), which accounts for roughly 22 percent. As is typical at launch, demand has been concentrated on the 1900 and particularly the Hardtop SL. However, we regard the 1500 model as an important vehicle that fills the gap between the Corolla 1100cc and the Mark II 1600cc and 1900cc models. It also serves as something of a bridgehead against competing models in the lower class, and there is considerable demand for commercial use as well.
+Of that total, about 3,700 units were the previous Corona (1500), which accounts for roughly 22%. As is typical at launch, demand has been concentrated on the 1900 and particularly the Hardtop SL. However, we regard the 1500 model as an important vehicle that fills the gap between the Corolla 1100cc and the Mark II 1600cc and 1900cc models. It also serves as something of a bridgehead against competing models in the lower class, and there is considerable demand for commercial use as well.
 
 <b>Magazine:</b> We understand the 1500 is still being exported?
 
-<b>Nakaoka:</b> Yes. The 1900 is necessary for the American market, but in other markets we are continuing with the 1500. We plan to begin full-scale exports of the Mark II around March or April, proceeding with both lines.
+<b>Nakaoka:</b> Yes. We need the 1900 for the American market, but in other markets we are continuing with the 1500. We plan to begin full-scale exports of the Mark II around March or April, proceeding with both lines.
 
 <b>Amano:</b> Setting a record in the first month of release is quite rare. For that reason, we have been asking dealers whether there are any concerns, but aside from very minor points, the car’s reputation has generally been favorable.
 
