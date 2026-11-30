@@ -1,6 +1,6 @@
 +++
 
-title = "Nissan Skyline 1800 Wagon Sporty GL (1972)"
+title = "Nissan Skyline 1800 Sporty GL Wagon (1972)"
 weight = 94
 
 date = "2026-10-01T04:50:49-07:00"

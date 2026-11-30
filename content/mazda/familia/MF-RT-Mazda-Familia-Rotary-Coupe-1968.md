@@ -95,7 +95,7 @@ Production will begin at 1,000 units a month, and I imagine that will rise to 2,
 
 <b>Hirao:</b> Maybe this would be a good opportunity to ask you to explain once again some of the advantages and disadvantages of the rotary engine.
 
-<b>Yamamoto:</b> We don't necessarily believe that the rotary engine is superior to the reciprocating engine. Rather, we feel that there is room for different types of power units in automobiles. Instead of thinking of reciprocating and rotary engines as opposing alternatives, we look at whether there are certain kinds of cars whose distinctive character would be very difficult to achieve with a conventional reciprocating engine.
+<b>Yamamoto:</b> We don't necessarily believe that the rotary engine is superior to the reciprocating engine. Rather, we feel that there is room for different types of power units in automobiles. Instead of thinking of reciprocating and rotary engines as competing alternatives, we look at whether there are certain kinds of cars whose distinctive character would be very difficult to achieve with a conventional reciprocating engine.
 
 If that character is something that would make the car particularly interesting both to motorists and in terms of the future development of motorization, and if the rotary engine makes such a car possible, then surely there is value in using it.
 
@@ -179,9 +179,9 @@ Next, we conducted two passing-acceleration tests, one starting from 30km/h in t
 
 Starting from 40km/h in top gear, the times were 6.8 seconds to 60km/h, 13.6 seconds to 80km/h, 19.5 seconds to 100km/h, 26.5 seconds to 120km/h, and 33.9 seconds to 140km/h.
 
-<b>Magazine:</b> We didn't carry out a formal maximum-speed test, but how fast did the car go?
+<b>Magazine:</b> We didn't conduct a formal maximum-speed test, but how fast did the car go?
 
-<b>Oguchi:</b> We didn't make any special attempt to measure it, but the speedometer needle went past 200km/h and swung right to somewhere around 220-230km/h. The actual road speed would, of course, have been somewhat lower, but in any case it was a tremendous speed.
+<b>Oguchi:</b> We didn't make any special attempt to measure it, but the speedometer needle went past 200km/h and swung right to somewhere around 220-230km/h. The actual road speed would have been somewhat lower, of course, but in any case it was a very high speed.
 
 <b>Watanabe:</b> In our own testing, we define maximum speed as the average speed calculated from the lap time for one complete circuit of the Miyoshi test course at full throttle. By that method, we've recorded 186.5km/h.
 
@@ -225,7 +225,7 @@ That also has something to do with the weight carried by the rear axle, but the 
 
 <b>Magazine:</b> What did you think of the parking brake?
 
-<b>Ishikawa:</b> I didn't test it specifically, but looking at these figures, the operating force required to produce 0.2g of deceleration is 16kg, so I don't think there's any problem.
+<b>Ishikawa:</b> I didn't evaluate it specifically, but looking at these figures, the operating force required to produce 0.2g of deceleration is 16kg, so I don't think there's any problem.
 
 <b>Hirao:</b> I think the parking-brake lever could be made a little shorter. I have the feeling it would be easier to use that way.
 
@@ -233,7 +233,7 @@ That also has something to do with the weight carried by the rear axle, but the 
 
 <b>Hirao:</b> I agree.
 
-<b>Watanabe:</b> In ordinary driving, there are usually only one or two people in the car, and under those conditions the pedal force required for 0.6g is generally around 20-21kg. The figure of 24.5kg is for a car carrying a full load of passengers. But because we've adopted a tandem master cylinder, the pedal travel inevitably increases. There's also more friction in the system, so quite a bit of effort is lost at the beginning of the pedal stroke.
+<b>Watanabe:</b> In ordinary driving, there are usually only one or two people in the car, and under those conditions the pedal force required for 0.6g is generally around 20-21kg. The figure of 24.5kg is for a car carrying a full load of passengers. But because we've used a tandem master cylinder, the pedal travel inevitably increases. There's also more friction in the system, so quite a bit of effort is lost at the beginning of the pedal stroke.
 
 <b><u>Roll Angle of 3.6° with Two Occupants</b></u>
 

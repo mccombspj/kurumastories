@@ -2,6 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/nissan/bluebird/mf-tr-nissan-bluebird-1300-deluxe-1600-sss-1967/</loc>
+    <lastmod>2026-11-28T04:50:49-07:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/mitsubishi/colt-1000/mf-rt-mitsubishi-colt-1100-1000f-deluxe-1966/</loc>
     <lastmod>2026-11-17T04:50:49-07:00</lastmod>
   </url><url>
@@ -31,9 +34,6 @@
   </url><url>
     <loc>http://localhost:1313/nissan/laurel/mf-rtd-nissan-laurel-hardtop-2000gx-1971/</loc>
     <lastmod>2025-11-26T04:50:49-07:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/nissan/bluebird/as-gt-nissan-bluebird-1600sss-vs-toyota-1600gt-1967/</loc>
-    <lastmod>2025-11-03T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/mitsubishi/colt-galant/cg-rt-mitsubishi-colt-galant-ai-custom-1970/</loc>
     <lastmod>2025-10-11T04:50:49-07:00</lastmod>
@@ -73,6 +73,9 @@
   </url><url>
     <loc>http://localhost:1313/nissan/laurel/mf-tdr-nissan-laurel-hardtop-2000sgx-1972/</loc>
     <lastmod>2026-06-25T04:50:49-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/nissan/bluebird/as-gt-nissan-bluebird-1600sss-vs-toyota-1600gt-1967/</loc>
+    <lastmod>2025-11-03T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/nissan/laurel/cg-ri-nissan-laurel-hardtop-2000gx-2000sgx-1972/</loc>
     <lastmod>2025-10-11T04:50:49-07:00</lastmod>
@@ -725,13 +728,19 @@
     <loc>http://localhost:1313/nissan/skyline/as-gt-nissan-skyline-2000gtr-vs-nissan-fairlady-z-1973/</loc>
     <lastmod>2026-05-04T04:50:49-07:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/nissan/bluebird/</loc>
+    <lastmod>2026-11-28T04:50:49-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/nissan/</loc>
+    <lastmod>2026-11-28T04:50:49-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-11-28T04:50:49-07:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/subaru/leone/</loc>
     <lastmod>2026-11-25T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/subaru/</loc>
-    <lastmod>2026-11-25T04:50:49-07:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/</loc>
     <lastmod>2026-11-25T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/honda/honda-s600-s800/</loc>
@@ -750,9 +759,6 @@
     <lastmod>2026-11-20T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/nissan/skyline/</loc>
-    <lastmod>2026-11-19T04:50:49-07:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/nissan/</loc>
     <lastmod>2026-11-19T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/mitsubishi/colt-1000/</loc>
@@ -838,9 +844,6 @@
   </url><url>
     <loc>http://localhost:1313/daihatsu/compagno/</loc>
     <lastmod>2026-09-28T04:50:49-07:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/nissan/bluebird/</loc>
-    <lastmod>2026-09-24T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/suzuki/fronte_800/</loc>
     <lastmod>2026-09-23T04:50:49-07:00</lastmod>
