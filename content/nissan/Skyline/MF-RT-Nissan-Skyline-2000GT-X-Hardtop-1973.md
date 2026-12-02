@@ -49,7 +49,7 @@ As for how we've differentiated their characters, with the Laurel we wanted the 
 
 To give a specific example, even when we use similar suspension arrangements and struts, we don't simply change the spring rates and shock absorber damping characteristics. We also make changes to things that could otherwise remain the same, such as the length and angle of the steering knuckle arms, and adjust the steering response to suit the character of each car. In this way, we've tried to give each model its own distinctive feel on the road.
 
-<b>Magazine:</b> I understand you've also done a great deal of work on the driving position. Do you regard this as the ideal driving position?
+<b>Magazine:</b> We understand you've also done a great deal of work on the driving position. Do you regard this as the ideal driving position?
 
 <b>Sakurai:</b> I don't think a driving position is so much a question of good or bad as one of personal preference. Broadly speaking, I think there are two schools of thought.
 
@@ -77,7 +77,7 @@ As a result, we examined the shapes of the grips, and even with something as sma
 
 This time, on the other hand, we're being told the design is too familiar, and I must say that's left me rather at a loss.
 
-<b>Yamaguchi:</b> The way I see it, this car was destined to become rather bulky. It has the basic structure of a car that ought to look bulky. Yet they've managed to make it look as slender as this, and quite cleanly styled at that. I think the designers must have had a difficult job.
+<b>Yamaguchi:</b> The way I see it, this car was destined to become rather bulky. It has the basic structure of a car that ought to look bulky. Yet it's been made to look as slender as this, and it's quite cleanly styled, too. I think the designers must have had a difficult job.
 
 From a functional standpoint, though, there's the question of rearward visibility. And after going to the trouble of lowering the edge of the trunk on the Laurel, it's been raised again on this car. That's too bad, I think.
 
@@ -87,7 +87,7 @@ From a functional standpoint, though, there's the question of rearward visibilit
 
 <b>Sakurai:</b> Being told that the previous model was better is the hardest thing of all.
 
-<b>Magazine:</b> You mentioned that about 60% of the components are shared. I imagine we'll be seeing more cars assembled from common components in the future. When that happens, how do you go about giving each car a different character? What methods do you use?
+<b>Magazine:</b> You mentioned that about 60% of the components are shared. We imagine we'll be seeing more cars assembled from common components in the future. When that happens, how do you go about giving each car a different character? What methods do you use?
 
 <b>Sakurai:</b> If you simply look at the components, they're the same components. But I think you can give a car quite a distinctive character through the way you use and combine them. Isn't that what automotive engineering will increasingly be about—adapting cars to suit customers' different tastes?
 
@@ -331,7 +331,7 @@ They're there so that, if something goes wrong, you can see where the trouble is
 
 As for the warning lights, there's also the question of their own reliability. For example, we've arranged for the brake-fluid warning light to illuminate when the parking brake is applied, so that the driver can check that the warning light itself is working properly.
 
-<b>Magazine:</b> You've used quite a lot of wood trim, haven't you? If it's genuine wood, I imagine it must be rather difficult to obtain a consistent quality of material.
+<b>Magazine:</b> You've used quite a lot of wood trim, haven't you? If it's genuine wood, we imagine it must be rather difficult to obtain a consistent quality of material.
 
 <b>Sakurai:</b> It is genuine wood, but we don't make the pieces by carving them out of solid timber. Instead, we slice the wood into thin sheets and mold them into shape. You've probably seen chairs made from bent plywood. We use much higher pressure than that, in a process that's something of a combination of press forming and woodworking.
 
