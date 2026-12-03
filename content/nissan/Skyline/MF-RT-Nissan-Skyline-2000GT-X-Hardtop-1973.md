@@ -167,7 +167,7 @@ For exterior noise, we recorded 73 phons at a steady 50km/h in second gear, 79 p
 
 I'd have liked to take measurements at higher speeds, but the speed warning buzzer came on and prevented us from doing so. Still, judging by the trend of the figures, I imagine it would remain relatively quiet up to around 140-150km/h.
 
-As for the suspension spring rates, I sometimes get the impression that you're trying to satisfy both preferences and ending up somewhere in between. The Tomei Expressway has developed quite a few uneven patches recently, particularly around the expansion joints, and when you drive over them at high speed, the car seems to leap upward, or something of that sort. I had that impression, anyway. I don't know whether it's due to the wheelbase or the spring rates, but what do you think?
+As for the suspension spring rates, I sometimes get the impression that you're trying to satisfy two different preferences and ending up somewhere in between. The Tomei Expressway has developed quite a few uneven patches recently, particularly around the expansion joints, and when you drive over them at high speed, the car seems to leap upward, or something like that. That was the impression I had, anyway. I don't know whether it's due to the wheelbase or the spring rates, but what do you think?
 
 <b>Sakurai:</b> You're quite right. We've been moving toward a suspension setting with broader appeal, and one of the things we've done is reduce the damping force at higher suspension movement speeds, within limits that won't adversely affect stability. As a result, when the suspension is jolted suddenly, there isn't quite as much damping force to hold it down.
 
@@ -181,7 +181,7 @@ We've tried various settings, and what we'd like to find is a point that appeals
 
 <b>Hirao:</b> As for noise, I'd like to see you reduce the sound of the ventilation fan a little more. I can put up with it being somewhat noisy on the high setting, but on low it's really rather hard to tolerate.
 
-<b>Watari:</b> If you concentrate on reducing interior noise without doing anything about the fan, its noise will only become more noticeable.
+<b>Watari:</b> If you concentrate on reducing interior noise without doing anything about the fan, its sound will only become more noticeable.
 
 <b>Ikeda:</b> There's some wind noise, too.
 

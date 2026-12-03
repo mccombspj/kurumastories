@@ -32,170 +32,220 @@ draft = false
 
 
 
-<b><u>Bluebird Coupe and SSS Coupe: Charging Through Mountain Passes and "Love Roads"</b></u>
+<b><u>Bluebird Coupe and SSS Coupe: Charging Over Mountain Passes and Rough Roads</b></u>
 
-Long rumored but slow to emerge, the Bluebird Coupe had seemed almost stubborn in its refusal to appear on the market. At last, in November 1968, it was released for sale. Motor Fan immediately set out to test its true worth over 600km of touring, running both the 1600 Coupe and the 1600 SSS Coupe side by side. Naturally, we planned a route that included as many driving conditions as possible, covering ordinary roads, expressways, and rough mountain passes.
+Long rumored to be on its way, the Bluebird Coupe was rather slow to emerge, finally going on sale in November 1968. To put their true capabilities to the test, we immediately took the two models, the 1600 Coupe and the 1600 SSS Coupe, on a touring run of more than 600km. Naturally, we chose a route that included all manner of driving conditions, from expressways and ordinary roads to rough mountain passes.
 
-<b><u>Masculine Character Beneath an Unassuming Appearance</b></u> (Atsuro Sasaki)
+<b><u>More Masculine Than It Looks</b></u> <i>(Atsuro Sasaki)</i>
 
-“A car for the man in search of romance,” reads the advertisement. Plus lines like, “It will make the driver feel young at heart.” Japanese advertising copywriters do have a habit of tossing out words carelessly. Still, that’s beside the point. At this stage in life I’m hardly dressed--or inclined--for chasing romance, so being asked to do a touring report on the Bluebird Coupe can only be explained by the fact that I’ve been writing nothing but practical articles lately. Besides, I’ve been familiar with the Bluebird ever since the 1200 days. The so-called "Dynamic" 1600--another thoroughly overused word--was something I wanted to try for myself.
+“A car for the man in search of romance”–or so they say. “It makes those who drive it young at heart,” and so on. Japanese advertising copywriters certainly do throw words around carelessly. Well, never mind all that. I'm hardly of an age to go chasing romance now, and I concluded that I'd only been asked to do a touring report on the Bluebird Coupe because I've been turning out nothing but practical articles lately. Besides, I've been familiar with Bluebirds since the days of the 1200. I was keen to try this “Dynamic” 1600–there's another much-abused word–for myself.
 
-I may not be chasing romance, but I did decide to conduct a truly hard touring test, covering five to six hundred kilometers and deliberately including some rough roads. That would allow me to put both the 1600cc power and the "coupe feeling" to the test. The route we chose ran from Tokyo to Atsugi to Odawara; then through Hakone, Otome Pass, and Gotemba; on to Lake Kawaguchi, Misaka Pass, Isawa, Kofu, Nirasaki, Masutomi Hot Springs, Shinshu Pass, Kawakami, Saku, Komoro, Takasaki, Kumagaya, and back to Tokyo. Five well-known mountain passes in all, including stretches of the old Saku-Koshu highway that are still unpaved, and even the mountain roads deep in Okuchichibu.
+I may be past chasing romance, but I decided to try a hard touring run of 500-600km, taking in some rough roads along the way. This would give me a chance to try both the power of the 1600cc engine and the feel of the car as a coupe. 
 
-"Well, this is looking good," I thought to myself with a grin. Romance had nothing to do with it.
+The route chosen ran from Tokyo to Atsugi to Odawara; then through Hakone over the Otome Pass to Gotemba; on to Lake Kawaguchi, Misaka Pass, Isawa, Kofu, Nirasaki, Masutomi Hot Springs, Shinshu Pass, Kawakami, Saku, Komoro, Takasaki, Kumagaya and back to Tokyo. It would take us over five well-known mountain passes, along the unpaved road known as the Saku-Koshu Highway, and through the mountain roads of Oku-Chichibu as well.
 
-<b><u>The SSS’s Dash is Impressive</b></u>
+"Now this is looking good," I thought with a grin. Never mind romance!
 
-The day we set out from Tokyo, the rain that had begun the night before was still falling hard. The Saku region is deep in the mountains, and the route through Hakone and Misaka along the way can be troublesome if the weather turns to snow. The one saving grace was the unseasonable warmth. It hardly felt like winter at all. And if things did come to that, I’m at an age where turning tail and heading back can be done without much hesitation.
+<b><u>The SSS has Impressive Acceleration</b></u>
 
-Casting caution aside, we tore away, the 1600cc powertrains yanking the tires off the road as we went. Strong stuff, indeed.
+On the day we left Tokyo, the rain that had begun the previous evening was still coming down heavily. The Saku area lies deep in the mountains, and we would have a difficult time getting through Hakone and Misaka if it turned to snow. Our one consolation was that it was so warm one could hardly believe it was winter. Besides, I'm at an age when, if things get difficult, I can quite readily turn tail and head home.
 
-From Seta in Setagaya Ward we took Route 246 and joined the Tomei Expressway. In no time at all, the 1600 SSS pulled decisively away from the 1600 Coupe. Before I knew it, I was left behind. Still, although it fell back at first, the Coupe quickly caught up and matched the SSS's pace.
+As if oblivious to such concerns, the 1600cc powertrain fairly tore the tires from the road surface as the car got underway. It's muscular, no doubt about it.
 
-For someone accustomed to driving a Bluebird 1300 sedan, the difference in power was simply night and day. It’s a matter of feel. I realized this all too clearly later when I switched over to the SSS and again became painfully aware of its greater output.
+From Seta in Tokyo's Setagaya Ward, we took Route 246 and entered the Tomei Expressway. The 1600 SSS immediately surged away from the 1600 Coupe. Before I knew it, it was well ahead. But although I had fallen behind, I was soon able to bring my own car up to the same speed.
 
-Fundamentally, strength is a good thing. That applies regardless of whether the driver is a man or a woman. The outcome, however, depends on how skillfully it's handled: either you’re dragged around by the power, or you manage to make full and proper use of it.
+For someone accustomed to driving a Bluebird 1300 sedan, the feeling was completely different. Later, when I switched to the SSS, I was made all too keenly aware of the difference in power.
 
-At a steady 100km/h on the expressway, we spent the first five minutes testing acceleration. It was remarkably effortless and light on the nerves. The long pedal travel makes it easy to feel how much power is in reserve for a sudden burst. For someone like me who often drives on the Chuo Expressway and the Tomei, that’s very reassuring.
+There is something very agreeable about having plenty of strength–and this applies to men and women alike. Depending on one's skill, however, one may either find oneself being dragged around by that strength, or being unable to make full use of it.
 
-Criticism of the Bluebird Coupe’s styling and its mechanical details is covered elsewhere, so I’ll avoid it here.
+In this respect, cruising at 100km/h on the expressway calls for only about half throttle. There is a wonderful feeling of ease. And the remaining travel of the accelerator pedal provides a reserve of acceleration should the need arise. For someone like myself, who frequently drives on the Chuo and Tomei expressways, this is reassuring.
 
-Since the introduction of the 1600 series last autumn, several minor running changes have been made. One of these, oddly, is that the seat backrests seem to have been shortened. Being the timid sort who is constantly conscious of rear-end collisions, I felt a faint chill run up my spine when I noticed this. With this low backrest, even if one specifies the optional headrest, it doesn’t seem likely to offer much real neck protection unless it protrudes quite far forward.
+As the styling and mechanical features of the Bluebird Coupe are discussed elsewhere in this issue, I will leave them aside here.
 
-Viewed from the rear, the coupe's rear window has grown larger. A tall backrest could stand out awkwardly from this angle, looking rather ungainly. Perhaps it was lowered to restore the visual balance.
+With the introduction of the 1600 last autumn, minor changes were made throughout the range. But have the seat backrests actually been made lower? Being the timid sort who is always conscious of the danger of being struck from behind, I felt a little chill run across the back of my neck. Even with the optional head restraints fitted, I have the feeling they would have to be extended quite a long way to afford any protection to the neck.
 
-The steep rear window is aerodynamically raked--it is a coupe, after all. The large glass area is welcome, and over these two winter days it provided a much appreciated expanse of sunlight. 
+Viewed from behind, the rear window has become larger. Tall seat backrests would protrude rather conspicuously into view and look unsightly. I wonder if they were lowered to preserve the balance of the styling.
 
-That said, anyone who takes pride in keeping their windows spotless will have a hard time when it comes to wiping the glass from the inside. I tried to do so by leaning back while seated in the rear seat, and it was quite an ordeal. When I resorted to a spray cleaner to get the glass truly clear, I nearly wrenched my neck in the process. It becomes a full-body exercise. Perhaps this really is a car meant for young, flexible people.
+That rear window, incidentally, has been steeply raked in the interests of aerodynamics. It is a coupe, after all. The large glass area is very welcome, and on these two winter days, I was grateful for all the sunshine it admitted.
 
-<b><u>The Tail Lights Really Stand Out</b></u>
+But those who take pains to keep their windows clear will have quite a job on their hands when it comes to cleaning the inside of the glass.
 
-As far as the instrument panel goes, there is no difference between the 1600 Coupe and SSS Coupe compared with their sedan counterparts. In both coupe and sedan, however, the speedometer face has been changed to polished aluminum since the 1968 model year, making it much clearer. The green nighttime illumination is especially bright and easy to read. The high-beam pilot lamp is now a strong red. On the 1968 models it was dull and hard to see when oncoming headlights were bright, but is now much improved.
+To do so, I tried sitting in the rear seat and bending over backward, but what a job it was! When I used a spray-on glass cleaner in particular, my neck was practically out of joint by the time I had the glass clear. It amounts to a full-body workout. Perhaps, after all, this really is a car for young people whose bodies are still flexible.
 
-Most impressive of all, however, are the tail lights. Like those of the Laurel, they are long and horizontal, with the turn indicators flashing along the entire width of each side.
+<b><u>Conspicuous Taillights</b></u>
 
-In the rain on the Tomei Expressway--whether changing lanes or pulling into a service area--you can spot these lights immediately from behind. This is something you could fairly call a Nissan hallmark, born from constant awareness of high-speed driving. It’s a pity they didn’t feel inclined to equip the sedan with them as well.
+The instrument panels of the 1600 Coupe and SSS Coupe are no different from those of their respective sedans. In both the coupes and sedans, the polished aluminum speedometer needle is clearer than that of the 1968 models, and the brighter green illumination makes it particularly easy to read at night. The red high-beam indicator lamp has also been made brighter. On the 1968 models, it was a dull red and difficult to see when the headlights of oncoming cars were particularly bright, but this one is much better.
 
-In fact, these lights' brightness is strong enough in close-following urban traffic to be a bit hard on the eyes for the car behind. Still, having the light spread straight across in a single horizontal band is surely safer than the small, low-mounted lamps used elsewhere. There is also an option in which the tail lights flow <i>pop-pop-pop</i> sequentially to indicate the direction of a turn. "Dynamic elegance," perhaps. For high-speed touring, though, it feels more decorative than necessary.
+What is particularly impressive is the taillights. Like those of the Laurel, they are long and horizontal, and when signaling a turn, the entire unit on that side flashes.
 
-<b><u>Night Driving on Forest Roads, with a Deep Drop Below</b></u>
+Following the car in the rain on the Tomei Expressway, it was immediately apparent whenever the driver was changing lanes or pulling into a service area. This may well be counted as a success on the part of Nissan, with its constant awareness of the requirements of high-speed driving. It is too bad, however, that they have not seen fit to equip the sedans with something of this caliber as well.
 
-From the Atsugi interchange we headed toward Odawara. The rain had stopped, and the blue haze of the Tanzawa and Hakone mountains began to open up. Taking the Tokyu Turnpike, we crossed Hakone Pass and from Hakone Town turned up onto the Otome Pass.
+The brake lights are so bright as to be rather hard on the eyes of a following driver in closely spaced city traffic, but having a whole horizontal strip light up brilliantly must surely be safer than having small lamps mounted low down. There is also an option in which the taillights flash in sequence, "pop-pop-pop," to indicate the direction of a turn. Dynamic elegance, perhaps? For high-speed touring, I would rather do without it.
 
-On these corners, anyone already familiar with the Bluebird sedan or SSS will feel right at home in the coupes. In terms of feeling, there is virtually no difference. Rearward visibility, however, is in another league. Especially with the rear backrest folded down, the view is almost too wide open.
+<b><u>Along a Forest Road at Night, with a Deep Drop Below</b></u>
 
-In the SSS, there is what only barely qualifies as a console box, essentially just a small tray ahead of the shift lever. On a tour like this, one imagines it might hold toll tickets, sunglasses, a camera, or binoculars, but in reality it’s good for little more than chewing gum and a few coins. A camera, for instance, is better kept away from a place where it would be blasted by hot air from the heater. Dust also blows in there. It seems convenient at first, but in the end I found myself using the rear seat for storage instead…
+From the Atsugi interchange we headed for Odawara. The rain had stopped, and the blue of the Tanzawa and Hakone mountains began to unfold before us. We took the Tokyu Turnpike to Hakone Pass, then headed from Hakone-machi toward the Otome Pass road. As for the cornering along this stretch, we had nothing particular to say, being Bluebird sedan and SSS drivers ourselves. The feel was no different. The excellent rearward visibility, however, was beyond reproach. With the rear seat backrest folded down, in particular, one could almost see too much.
 
-Leaving Kofu city, we continued from Nirasaki onto Route 141. From Sutama town we headed toward the Masutomi Radium Hot Springs. The road soon began a gentle climb--and then abruptly turned into rough terrain. It was still mostly mud, with a little gravel, and the bumps were severe.
+In the SSS, there is a small tray ahead of the shift lever, though it hardly qualifies as a console box. On a tour like this, I thought it would be a handy place for toll money, sunglasses, a camera, and binoculars, but it is really only suitable for chewing gum and loose change. It is hardly a good place for a camera, exposed as it is to the hot air from the heater. Dust blows in there, too. At first I was pleased with its convenience, but in the end I simply tossed everything onto the rear seat.
 
-From the western edge of the Chichibu mountain range, the oddly shaped rock spires of Mount Mizugaki towered above us. Cold air flowing down the Shiokawa River blew into the cabin through the interior vents. The two coupes squeezed along the narrow one- to one-and-a-half–lane road, which was seemingly carved out of the riverside rock walls. It must have been quite a sight for anyone watching. For us, however, it was a desperate struggle.
+We passed through the streets of Kofu and took Route 141 from Nirasaki. From Sutamamachi, we headed toward the Masutomi Radium Springs. Before long, the road began to climb gently, and quite suddenly it turned into a rough road. It was still mostly mud with little gravel, but the surface was decidedly bumpy.
 
-Because we were following the Shiokawa River, I muttered--only half-jokingly--“Surely, there must be a village called Shiokawa somewhere,” as we passed the fork in the road. From there it was about 5.5km to Masutomi Hot Springs at Higashi-Obi. We stayed overnight.
+The cold air from the Shiokawa River, which flows down from Mt. Mizugaki–an oddly-shaped rock peak at the western end of the Chichibu mountain range–blew into the interior through the side ventilation outlets. The two coupes threaded their way along a road barely one to one and a half lanes wide, seemingly carved out of the rock face along the riverbank. For anyone watching, it must have been quite a sight. We, for our part, had our hands full...
 
-<b><u>Taking on a Real Rough Road</b></u>
+“It's on the Shiokawa, so the village is called Shiokawa, eh?” With this muttered attempt at humor, hardly worth a laugh, we passed the fork in the road. From there it was another 5.5km or so to the Masutomi Hot Springs at Higashiobi, where we spent the night.
 
-The next morning, we drove onto a stone road thickly glazed with frost. With a road clearance of 190mm, the Bluebird is probably among the most mountain-ready sporty cars. And with semi-trailing arms at the rear, it has full independent suspension. From my own experience of driving in the mountains, that matters a great deal.
+<b><u>Tackling Some Really Rough Roads</b></u>
 
-But the road was harsh right from the start. When I pressed the accelerator to gain speed, my foot was shaken right off the pedal. “Tougher than the Norogawa forest road,” I thought. Then I glanced in the rearview mirror and saw a truck--which should have been slower than us--climbing up behind with an air of superiority. I pushed the Bluebird harder to gain some distance. Here, the power of the 1600cc was clearly evident. I remembered how I’d struggled in Norogawa and Sasago just a short while ago. In that sense, even the standard 1600--not just the SSS--seems capable of a new level of sporting enjoyment.
+The following morning, we took the cars out onto a stony road thickly covered with frost. With its road clearance of 190mm, the Bluebird is probably the best suited to mountain roads of all the sporty cars. Moreover, it has all-independent suspension with semi-trailing arms at the rear. As someone who frequently drives on mountain roads, I can say this from experience. 
 
-Along the way, we were diverted up into a ravine due to forest-road construction. The SSS managed to climb the slippery incline, but the coupe I was driving lost traction partway and became stuck. If I’d been alone, I probably would have given up there. But the construction workers and my traveling companions encouraged me, so I kept trying. I accomplished very little, and I couldn’t tell whether it was a lack of power or my own lack of skill. It reminded me of something a hardened touring driver once said:
+But what a dreadful stretch of road this was, almost right from the start! I instinctively lifted my foot from the accelerator. “This is worse than the Norogawa forest road.” At that moment, a truck, which ought to have been slower than us, appeared in the rearview mirror, bearing down on us imperiously. I hurriedly pressed on up the hill. Here, surely, was the difference made by the power of the 1600cc engine. I recalled how I had struggled on the Norogawa and at Sasago only a short while ago. In this respect, even without stepping all the way up to the SSS, one should be able to enjoy a new level of sporting driving.
 
-“When you realize mountain driving is impossible, it’s best to give up cleanly and escape. Unless you’re someone who can put your full effort into getting out, you shouldn’t even try.”
+Due to construction work on the forest road, we were diverted down into a stream bed. The SSS clawed its way up the slippery incline, but the Coupe I was driving lost traction partway up and became stuck. Had I been traveling alone, I would probably have given up. But there were some laborers working on the road, and my traveling companions encouraged me to keep going. The result left me wondering whether the car lacked a little power or I lacked a little skill. I recalled something a seasoned touring driver once said:
 
-Once the possibility of giving up enters your mind, your mindset itself becomes a negative factor, and can actually reduce your capability. Isn’t that a frightening thought? In the end, the coupe was hauled up with the help of a construction truck and the workers (including a large number of local women), but for a moment, any confidence I had gained over the past 200km was shaken. And to make matters worse, we missed the turnoff for the Shinshu Pass and ended up back at Shiokawa, the same place we’d passed the night before. In other words, we looped from Shiokawa to Masutomi, Kanayama, Kuromori, and Wada.
+“Mountain driving should be undertaken only by those who, when they realize they can go no further, are prepared to accept it gracefully and put their full effort into getting out.”
 
-There was no choice but to return to the Saku Highway and blast across the Yatsugatake Highlands. Almost the entire route was rough road. Leaving behind the vast foothills of Umanohara and Nobeyahara, we charged ahead with the main peaks of Gongen, Amimanjo, Kokenda, Akadake, and Yokodake rising ahead. We were doing roughly 60-70km/h. The SSS drifted through the wide curves, while the coupe lagged slightly behind.
+The very thought of giving up becomes a negative factor, which in turn robs one of the ability to make full use of one's remaining resources. A frightening thing, isn't it? With the help of a construction truck and the road workers (many of whom were women from the village), we were pulled up the slope, but the confidence I had gained over the past 200km was shaken. Then we missed the turnoff for Shinshu Pass and found ourselves back at Shiokawa, the same place we had passed through the night before. In other words, we had gone around in a loop from Shiokawa through Masutomi, Kanayama, Kuromori, and Wada.
 
-At the highlands, we took the opportunity to stop and check the course. We refueled, calculated fuel consumption, and also checked how much space could be created inside the cabin to rest and take mid-trip notes.
+There was nothing to do but to get back onto the Saku Highway and make our way across the Yatsugatake Highlands. Almost all of this was rough road. We sped along, looking out across the vast foothills of Unaribahara and Nobeyamahara toward the main peaks of Gongen, Amida, Akadake, and Yokodake. Both cars were traveling at 60-70km/h. The SSS drifted through the sweeping bends, and here the Coupe fell a little behind.
 
-We folded down the rear seatbacks. Sliding the front seat all the way forward, we then folded the backrest down onto the seat cushion. The rear of the backrest is covered in the same padded vinyl leather as the front. Sure enough, the backrests line up completely flat. I lay down on my stomach and spread out the map. Even if I shuffled around, I didn't bump into anything. There was room to use a calculator. Very nice.
+We stopped on the highlands to check our route. As we would be refueling, calculating fuel consumption, and compiling our interim figures, I took the opportunity to see how much space could be created inside the car.
 
-I put a cigarette in my mouth. Then I realized there wasn't an ashtray. I sat up, reached forward, and stretched for the one in front. And that’s when I thought: this car is really meant for solo travel or couples. If four people were aboard, you’d be kicked out of the car. So it really is a romantic car, after all.
+I folded down the rear seat backrest, slid the front seats as far forward as they would go, and folded their backrests down onto the seat cushions. The backs of these, too, are covered in the same padded vinyl leather. Sure enough, the resulting surface is flat. I lay on my stomach and spread out the map. There was room to shuffle about without bumping into anything. There was even space to set down and operate a calculator. Now this was good.
 
-<b><u>Impressive Fuel Economy: 10.7km/l in the SSS</b></u>
+I put a cigarette in my mouth. Ah, no ashtray back here. I heaved myself up and deposited the ash in the front ashtray. And then it occurred to me that this really was a car for traveling alone or as a couple. With four people aboard, someone would find himself kicked out of the car. Perhaps it is a car for romantics after all.
 
-I’d like to share the fuel consumption data we calculated at that time. It was only partway through the route, but we planned to measure the two sections separately and connect them later.
+<b><u>An Impressive 10.7km/l (SSS)</b></u>
 
-Between Tokyo and Saku, the Bluebird 1600 Coupe had traveled a distance of 337.1km and used 34.0l of fuel, resulting in an average fuel consumption of 9.91km/l. The SSS Coupe had traveled 338.9km and consumed 34.7l, for an average of 9.77km/l.
+At this point, I would like to present the fuel consumption figures we calculated. Although we are still partway through the tour, I will use these by way of a conclusion.
 
-This fuel economy is commendable given the speeds and the steep mountain grades--and these were new cars with only about 1,000km on the clock.
+<table style="border-collapse: collapse; width: 100%; border: 1px solid #333333; font-size: 0.85em; margin: 0;">
+  <thead>
+    <tr style="background-color: #f2f2f2;">
+      <th style="border: 1px solid #333333; padding: 6px; text-align: left; width: 1%; white-space: nowrap;">1. Tokyo - Saku</th>
+      <th style="border: 1px solid #333333; padding: 6px; text-align: center;">Distance</th>
+      <th style="border: 1px solid #333333; padding: 6px; text-align: center;">Fuel consumption</th>
+      <th style="border: 1px solid #333333; padding: 6px; text-align: center;">Consumption rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #333333; padding: 5px; width: 1%; white-space: nowrap;">Bluebird 1600 Coupe</td>
+      <td style="border: 1px solid #333333; padding: 5px; text-align: center;">337.1km</td>
+      <td style="border: 1px solid #333333; padding: 5px; text-align: center;">34.0l</td>
+      <td style="border: 1px solid #333333; padding: 5px; text-align: center;">9.91km/l</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #333333; padding: 5px; width: 1%; white-space: nowrap;">Bluebird SSS Coupe</td>
+      <td style="border: 1px solid #333333; padding: 5px; text-align: center;">338.9km</td>
+      <td style="border: 1px solid #333333; padding: 5px; text-align: center;">34.7l</td>
+      <td style="border: 1px solid #333333; padding: 5px; text-align: center;">9.77km/l</td>
+    </tr>
+  </tbody>
+</table>
 
-After this brief stop, we drove from Komoro to Karuizawa, then descended the Usui Pass on Route 18/17 to Takasaki and Kumagaya, then continued south down Route 16 from Higashimatsuyama, finally returning to Tokyo. On this section, the SSS Coupe achieved 10.7km/l. The 1600 Coupe, however, began to show abnormal carburetor behavior around Usui, so we stopped to have the throttle adjusted and lost a significant amount of time. As a result, its fuel-economy figures are not strictly accurate.
 
-Between Saku and Tokyo, the Bluebird 1600 Coupe traveled 229.4km and used 22.0l, for an average of 10.77km/l. The SSS Coupe traveled 289.0km and used 27.0l, for an average of 10.7km/l. (Note that the extra distance traveled by the SSS was for contact with the service shop.)
+Considering the speeds at which we had been driving and the acceleration we used on the mountain roads, these fuel consumption figures deserve praise. Moreover, the cars were practically new, with only about 1,000km on them.
 
-With figures like these, even the budget-conscious “older gentleman” who worries about fuel bills might find this car surprisingly appealing.
+From Komoro, we went on to Karuizawa, then followed Routes 18 and 17 over the Usui Pass to Takasaki and Kumagaya, before heading south from Higashimatsuyama along Route 16 and returning to Tokyo. The SSS Coupe achieved no less than 10.70km/l. The carburetor of the 1600 Coupe began acting up around Usui Pass, and we lost quite a lot of time stopping to have its idle adjusted and so forth, so its figure cannot be considered accurate. I would ask readers to bear this in mind.
 
-So, the car has romance, and it is also strong on the highway. When the Tomei Expressway is fully open, it will show even greater value. It may sound like excessive praise, but this is a car with a masculine feel that belies its gentle appearance. It is by no means only for young people.
+<table style="border-collapse: collapse; width: 100%; border: 1px solid #333333; font-size: 0.85em; margin: 0;">
+  <thead>
+    <tr style="background-color: #f2f2f2;">
+      <th style="border: 1px solid #333333; padding: 6px; text-align: left; width: 1%; white-space: nowrap;">2. Saku - Tokyo</th>
+      <th style="border: 1px solid #333333; padding: 6px; text-align: center;">Distance</th>
+      <th style="border: 1px solid #333333; padding: 6px; text-align: center;">Fuel consumption</th>
+      <th style="border: 1px solid #333333; padding: 6px; text-align: center;">Consumption rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #333333; padding: 5px; width: 1%; white-space: nowrap;">Bluebird 1600 Coupe</td>
+      <td style="border: 1px solid #333333; padding: 5px; text-align: center;">229.4km</td>
+      <td style="border: 1px solid #333333; padding: 5px; text-align: center;">22.0l</td>
+      <td style="border: 1px solid #333333; padding: 5px; text-align: center;">10.43km/l</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #333333; padding: 5px; width: 1%; white-space: nowrap;">Bluebird SSS Coupe</td>
+      <td style="border: 1px solid #333333; padding: 5px; text-align: center;">289.0km</td>
+      <td style="border: 1px solid #333333; padding: 5px; text-align: center;">27.0l</td>
+      <td style="border: 1px solid #333333; padding: 5px; text-align: center;">10.70km/l</td>
+    </tr>
+  </tbody>
+</table>
 
-<b><u>Hidden Potential is the Real Attraction</b></u> (Jun Todoroki)
+<i>Note: The SSS covered some additional mileage making arrangements with a service shop, etc.</i>
 
-It is only natural to assume that the basic design of the Bluebird (510 series) was originally conceived with the 1600 engine in mind.
+With figures like these, even us older fellows who worry about the bill at the gas station may find this car surprisingly attractive.
 
-When the 1300 debuted as the New Bluebird in the summer of 1967, many people were surprised at just how oversquare its bore-stroke dimensions were (83mm × 59.9mm).
+It has romance, and it is good at high speeds. Once the Tomei Expressway is open along its entire length, it should come into its own even more. Perhaps I am praising it a little too much, but one might describe it as a car with a masculine character that belies its gentle appearance. It is certainly not exclusively for the young.
 
-And because the 1600 SSS announced at the same time shared the same 83mm bore but used a 78.7mm stroke, it gave the impression that the SSS engine was in fact the base design, and that the 1300 was simply a downsized version of it.
+<b><u>The Appeal of Latent Potential</b></u> <i>(Jun Todoroki)</i>
 
-As a result, the predictions that the Bluebird would eventually be upgraded to a 1600cc model were almost inevitable. It was the kind of thing one could sense was already in the works.
+The basic engine design of the Bluebird (510 series) was conceived as a 1600–isn't it only natural to suppose this?
 
-Similarly, in terms of body styles, the two-door SSS that existed in the old Bluebird (410 series) lineup disappeared when the 510 series arrived. So there was plenty of reason to expect that a coupe would soon appear as a rival to the Corona Hardtop.
+When the 1300 debuted as the "New Bluebird" in the summer of 1967, many people were surprised at just how oversquare its bore-stroke dimensions were (83mm × 59.9mm).
 
-So the introduction of the Bluebird Coupe was not a surprise either. Rather, it felt like a car that had been destined to arrive.
+And because the 1600 SSS announced at the same time had the same 83mm bore but a stroke of 78.7mm, it gave the impression that the SSS engine was in fact the base design, and that the 1300 was simply a downsized version of it.
 
-With that in mind, we set out to test the true potential of the long-awaited "Dynamic Series" engines, and we also drove the coupe--whose styling remains close to that of the sedan--in a fairly severe, aggressive manner to see if we could draw out a sportier feel.
+As a result, it was already fairly predictable at the time that any future power increase for the Bluebird would come with a move to 1600cc.
 
-<b><u>Improved Wipers</b></u>
+As for the body, the two-door SSS, which had been available in the previous Bluebird (410 series), disappeared with the change to the 510 series. This gave us every reason to expect that a coupe would soon appear to rival the Corona Hardtop.
 
-After we took delivery of the cars, we headed straight onto the Tomei Expressway through the rain. The first thing we noticed was that the wipers had been changed from the former symmetrical type to a parallel-sweep design. On earlier 510-series cars, the parked position of the wipers interfered with the driver’s field of vision, and when operating, they left an annoying uncleared V-shaped area at the top of the windshield. These shortcomings have now been eliminated.
+This has been a rather lengthy introduction, but in any case, neither the debut of the “1600 Dynamic Series” nor that of the “Bluebird Coupe” came as any great surprise to the world. Both gave the strong impression of being cars whose arrival was only to be expected.
 
-When driving at high speed in heavy rain, wiper lift is a frequent complaint. In the case of the Bluebird, the SSS has traditionally been fitted with finned wipers to prevent this. In the Coupe series as well, the SSS is so equipped, while the standard 1600 is not. In this particular test, no practical difference was felt between having the fins or not; however, since the performance gap between the two models has narrowed considerably, one wishes that such a worthwhile feature had also been adopted on the 1600.
+We subjected the cars to some fairly severe driving, both to test the capabilities of the engine in the long-awaited Dynamic Series and to draw out a more sporting character in this coupe, whose styling remains relatively close to that of the sedan.
 
-As long as one remains on the highway, there is almost no difference in performance between the 1600 and the 1600 SSS. Both will accelerate easily to around 130km/h on half throttle. This is hardly surprising, since both share the same 4-speed gearbox ratios and the same final drive. (All Coupes use a 3.90 final drive, taller than the 4.11 used on the 1600 sedan.)
+<b><u>Improved Windshield Wipers</b></u>
 
-The real differences lie in the carburetion--twin SU carburetors with a 9.5 compression ratio for the SSS, versus a single two-barrel, two-stage carburetor with an 8.5 compression ratio for the 1600 Coupe--as well as in the brake systems (the SSS uses front disc brakes and rear leading-trailing drums with servo assistance, while the 1600 Coupe uses front twin-leading drums and rear leading-trailing drums), and the instrument panel. Considering the extent of the changes, the SSS’s price of 760,000 yen--some 65,000 yen more--begins to feel a little on the high side.
+As soon as we took delivery of the cars, we headed straight onto the Tomei Expressway in the rain. The first welcome change was that the wipers had been changed from the opposed type to the parallel type. The wipers on the earlier 510 series had the drawbacks of obstructing visibility in their parked position and leaving an irritating V-shaped unwiped area at the upper center of the windshield. Both of these shortcomings have been eliminated.
 
-<b><u>An "Easy-to-Handle Wolf"</b></u>
+One of the things that troubles a driver when traveling at high speeds in heavy rain is wiper lift, and the Bluebird SSS has traditionally been equipped with finned wipers to prevent this. In the Coupe series, too, the SSS has them, but the 1600 does not. During this test, we could detect no practical difference with or without the fins, but since the gap between the two cars in terms of performance has narrowed considerably, one wishes that such worthwhile features would be adopted on the 1600 as well.
 
-On the Tokyu Turnpike, there was almost no traffic, allowing for a high-average-speed climb with plenty of momentum.
+As far as highway driving is concerned, there is virtually no difference between the 1600 and the 1600 SSS–both will accelerate easily to around 130km/h on half throttle. Looking at it another way, however, this similarity is not surprising, since the ratios of the 4-speed gearboxes are identical, as are the final drive ratios (all the coupes have a ratio of 3.900, giving them taller gearing than the 1600 sedan with its 4.111 ratio). 
 
-One thing that stood out in this section was the clutch feel. While the 1600 had no issues, the SSS's clutch seemed somewhat heavily burdened. Given that the engine is more highly tuned, transmitting that stronger torque--13.5kgm at 4000rpm--may be asking a lot of it. When we stopped and I caught the faint smell of a heated clutch disc, I was reminded that I’d experienced the same thing before in the SSS sedan I drive regularly. Of course, it may have simply been because it was a brand-new car, with only about 1,500km on it, and the clutch hasn’t fully settled in yet…
+The differences lie in the carburetion and compression ratios–twin SU carburetors and a 9.5 compression ratio for the SSS, versus a single two-barrel, two-stage carburetor and an 8.5 compression ratio for the 1600 Coupe–as well as in the brakes (the SSS uses front discs and rear leading-trailing drums with servo assistance, while the 1600 Coupe uses front twin-leading drums and rear leading-trailing drums) and the instrument panel. When one considers this, the SSS's price of 760,000 yen, a premium of 65,000 yen, begins to seem a little high.
 
-From Hakone, we crossed over to Gotemba, then on to Fujiyoshida. After passing through the Misaka Tunnel and onto the Koshu Highway, we enjoyed a completely traffic-free run along a smooth, open drive. But on Route 20, traffic began to slow to a crawl.
+<b><u>An Easy-to-Tame “Wolf”</b></u>
 
-Compared with the 1300, the 1600 Coupe's increased power (from 72ps to 92ps), in combination with the 4-speed gearbox, allows both the driver and the engine to maintain slow, steady progress without stress. The synchronizers are of the Porsche-type servo design, with a shift feel often described as "stirring a spoon through honey," and changing gears never becomes a chore. Once moving in second or third gear, you can even indulge in a lazy driving style, scarcely bothering to shift at all. The SSS Coupe is equally flexible.
+There was hardly any traffic on the Tokyu Turnpike, and we were able to make the climb at a good speed and maintain a high average.
 
-On the first day, we branched off from Nirasaki onto the old Saku-Koshu route, then turned into the mountains from Sutama Town and headed for Masutomi Hot Springs, covering a total distance of 245km. Since more than three-quarters of that distance was on paved roads, we didn’t have much opportunity to fully exploit the virtues of the four-wheel independent suspension. As for the rear seat, a defining feature of the Coupe, we mostly used it as a luggage space, with the seatback folded flat. For long-distance travel this proved extremely convenient. For a two-person tour lasting a week or even ten days, the cargo area can be considered more than sufficient. Moreover, there are pockets on both sides large enough to hold four or five weekly magazines, making it easy to toss in maps, notebooks and such.
+One thing that struck me particularly here was the clutch feel. There was no problem with the 1600, but in the SSS, one had the feeling that the clutch was being subjected to considerable strain. With the engine in a higher state of tune, perhaps transmitting its stronger torque (a maximum of 13.5kgm/4000rpm) to the tires is rather hard on the clutch. When we stopped and I caught the smell of a burning clutch disc, I was reminded that I'd experienced the same thing with the SSS sedan I have been driving for some time. Of course, it could also be said that, with only about 1,500km on the car, the clutch had not bedded in yet...
 
-<b><u>The 4-Wheel Independent Suspension Shines on Rough Roads</b></u>
+After crossing Hakone, we drove from Gotemba to Fujiyoshida, through the Misaka Tunnel and on to the Koshu Highway, making good progress along roads entirely free of traffic. It was not until we reached Route 20 that traffic began to slow to a crawl.
 
-From Masutomi, we headed along the forest road toward Shinano-Kawakami, passing through the remote Kanayama Pass at the edge of the Chichibu Mountains. The previous day’s rain had turned the road into a muddy, slippery, steep, and relentlessly challenging route, made even worse by construction work. Still, the semi-trailing-arm rear axle proved its worth: it tracked the rough surface with precision—almost as if it was feeling its way over the bumps. Even with ordinary bias-ply tires, we enjoyed surprisingly strong grip. That said, these tires will not satisfy every owner.
+In the case of the 1600 Coupe, the increase in power from the 1300's 72ps to 92ps, together with the 4-speed gearbox, makes it possible to drive slowly and steadily without any strain on either the driver or the engine. The synchromesh is of the Porsche-servo type, with its characteristic feel described as “stirring a spoon in honey,” and gear changing is no bother at all. Once moving in either second or third gear, one can even indulge in some "lazy" driving, hardly changing gear at all. In terms of this flexibility, the SSS Coupe feels exactly the same.
 
-Since the coupe is intended to be sportier and more upscale than a simple two-door sedan, it seems reasonable to ask whether radial tires should be standard equipment, at least on the SSS. After all, even some of the sportier domestic 1000cc models already come standard with radial tires.
+The first day's journey covered 245km, taking us from Nirasaki onto the Saku Highway and then into the mountains from Sutamamachi as far as the Masutomi Hot Springs. Since most of the route was paved, we had little opportunity to appreciate the merits of the four-wheel independent suspension. As for the coupe's distinctive rear seat arrangement, we used it almost exclusively as luggage space by folding the backrest down flat, and it certainly is convenient for long-distance driving. As a luggage area for two people on a touring trip of a week or even ten days, it should be more than sufficient. Moreover, there are pockets on either side large enough to hold four or five weekly magazines, into which one can casually toss maps, notebooks, and the like. A very practical arrangement.
 
-The front suspension is a strut type, but the springs feel slightly too soft. The damping is effective, but on rough roads the initial compression is too deep, and there were several moments when the car nearly struck rocks with its underbody. Still, the front-to-rear balance is excellent with one or two occupants, and the car recovers quickly from disturbances. If the driver chooses the line carefully, spirited off-road driving is possible, and the Bluebird’s reputation for strength on rough roads is clearly felt in these coupes.
+<b><u>Four-Wheel Independent Suspension Shines on Rough Roads</b></u>
 
-<b><u>On the Difference in Brakes</b></u>
+From the Masutomi Hot Springs, we took the forest road, intending to reach Shinano-Kawakami by way of Kanayama Pass at the edge of the Chichibu mountain range. The previous day's rain had left the road muddy, and with a succession of steep hills and construction work in progress, the road was in extremely poor condition. But true to form, the semi-trailing-arm rear suspension followed the severe irregularities of the road surface with great precision–almost as though it were “licking” the surface, to exaggerate a little. Although the tires were ordinary cross-ply tires, they afforded remarkably strong grip. This does not mean, however, that all owners will necessarily be satisfied with these tires.
 
-On the return trip, we passed through Nobeyama and Saku, then headed east from Komoro on National Route 18. We descended Usui Pass to Matsuida in a brisk 21 minutes, threading through fairly heavy traffic. On a long downhill like this, the SSS's servo-assisted disc brakes, with their precise, stable response, are a welcome asset.
+After all, if the coupe is to be a sportier, higher-grade model than a conventional two-door sedan, wouldn't it be reasonable to fit radial tires as standard equipment? This particularly applies to the SSS, since even the sporting versions of some Japanese cars in the 1000cc class are already equipped with radial tires as standard.
 
-There is none of the vague, unreliable feel often associated with disc brakes. Braking force builds in exact proportion to pedal effort, and at all times they give the feeling of simply scrubbing off speed, smoothly and naturally. Even with repeated use, there was virtually no sign of fade.
+The front suspension is of the strut type, but the springs are a little too soft. The damping is effective, but on rough roads the initial compression of the suspension is too great, and there were several times when we nearly struck the crossmember against a rock. However, with one or two people on board, the balance between the front and rear suspension is very good, and the car recovers quickly from disturbances. If the driver chooses their line carefully, it is possible to cover rough roads at a good pace, and the Bluebird's reputation for being good on bad roads applies equally well to the Coupe series.
 
-By contrast, the 1600 Coupe’s twin-leading/leading-trailing drums (without servo assistance) cannot be rated highly. Poor adjustment may have played a part, but even so, it was hard to escape the impression that the car is under-braked for this level of power. If this is where the price difference shows itself, it is regrettable--though at least the SSS-spec system is available as an option.
+<b><u>The Difference in Braking Performance</b></u>
 
-On flat national highways, there is little opportunity for spirited driving, so I turned my attention back to the interior. In the 1600 Coupe, the instrument panel is largely unchanged from that of the 1300 Deluxe. The main difference compared with last year’s 1300 Deluxe lies in improved secondary-impact safety: the knobs and switches are now larger and made of a softer material. Other changes are minor, such as the relocation of the interior light from the right-side center pillar to the middle of the headliner.
+On the return journey, we passed through Nobeyama and Saku, then headed east from Komoro along Route 18. Despite fairly heavy traffic on the descent from Usui Pass, we reached Matsuida in 21 minutes, and it is on long descents such as this that the servo-assisted disc brakes fitted to the SSS are particularly welcome. Their action is precise and consistent.
 
-Access to the rear seat is aided by front seats with a "walk-in" sliding feature, and the wide door opening avoids unnecessary contortions. The rear seat offers perfectly adequate comfort for two occupants, and allows the car to fulfill the role of a two-door sedan.
+There is none of the rather uncertain feel often associated with disc brakes. Under all conditions, they respond very naturally in proportion to pedal pressure, giving the impression that they simply scrub away the car's speed. There is virtually no sign of fade with repeated use.
 
-The SSS shares the same seats and rear compartment, but its superb instrument panel is worthy of the more powerful engine, and can be called one of the finest among domestic cars. The basic design remains much the same, but the previously silver-rimmed round gauges are finished entirely in matte black, and the turn-signal indicator is enlarged for better visibility. The steering wheel is wood-rimmed, with a thick, substantial grip that reaffirms the car’s high-performance character. The spokes are finished in matte black, with nothing to distract or irritate the driver’s eye.
+By contrast, the twin-leading front and leading-trailing rear drum brakes of the 1600 Coupe (without servo assistance) cannot be rated highly. The fact that they seemed to be out of adjustment may have been partly responsible, but one could not escape the feeling that the brakes were inadequate for a powertrain of this level. If this is where the difference in price reveals itself, it is regrettable. At least the same braking system as the SSS is available as an option.
 
-If there is a flaw, it is the glovebox latch, which is too loose and tends to pop open with even slight vibration. This occurred in both the 1600 Coupe and the SSS Coupe, and it is something the manufacturer would do well to address.
+On the level highway, there was little opportunity for any particularly special driving, so I took another look around the interior. In the 1600 Coupe, the instrument panel is virtually unchanged from that of the familiar 1300 Deluxe. The main difference from last year's 1300 Deluxe is the improvement in secondary-impact safety. The various knobs are now somewhat larger and made of a softer material. Apart from this, about the only change is that the interior light has been moved from near the right-side center pillar to the center of the headliner.
 
-<b><u>A Coupe with Strong Practicality</b></u>
+Access to the rear seat is aided by front seats with a “walk-in” sliding feature, and with the wide doors there is no feeling of being cramped. The rear seat itself is perfectly adequate for two people, so the car should serve its purpose as a two-door passenger car very well.
 
-Although these cars are called coupes, their underlying concept places strong emphasis on practicality. In other words, the 1600 Coupe can be seen as something like a two-door Deluxe in 1600cc form, while the SSS is best understood as a genuinely all-around sporty car. In fact, it comes off as the true mainline expression of the SSS idea, to the point that the sedan almost feels secondary.
+The SSS shares the same seats and rear accommodation, but its superb instrument panel, befitting its more powerful engine, is among the best in any Japanese car. The design is virtually unchanged from that of the previous SSS, but the round gauges, previously surrounded by silver rims, are now finished entirely in matte black, and the turn signal indicator is larger and easier to see. The steering wheel is wood-rimmed, with a rather thick, substantial feel in the hands to remind one that this is a high-performance car. The spokes, too, are finished in matte black, and there is nothing to offend the driver's eye.
 
-For that reason, neither car has a flashy presence. Instead, they are ideally suited to owners who take pride in "hidden potential beneath a calm exterior." The powerful engine, combined with ample flexibility, seems even better matched to the coupe body than to the sedan.
+If there is a flaw, it is the loose glovebox catch, which allows the lid to fall wide open at the slightest vibration. Exactly the same thing occurred in both the 1600 Coupe and the SSS Coupe, and it is something I would like the manufacturer to address.
 
+<b><u>A Highly Practical Coupe</b></u>
+
+Though these cars are called coupes, their basic concept places a great deal of emphasis on practicality. In other words, the 1600 Coupe can be considered something of a 1600cc version of the two-door Deluxe, while the SSS is a more natural expression of an extremely versatile sporting car (indeed, one might say that the 1600 SSS sedan is the derivative model).
+
+For this reason, neither car has a particularly flashy presence, but this makes them all the more suitable for the owner who takes pride in “hidden potential beneath an unassuming exterior.” The powerful engine, with its ample flexibility, seems even better suited to this coupe than to the sedan.
 
 <b><u>Postscript: Story Photos</b></u>
 
