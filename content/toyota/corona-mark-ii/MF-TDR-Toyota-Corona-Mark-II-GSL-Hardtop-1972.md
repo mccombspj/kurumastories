@@ -22,7 +22,7 @@ title = "Toyota Corona Mark II Hardtop GSL (1972)"
 
 
 
-weight = 56
+weight = 55
 
 
 
