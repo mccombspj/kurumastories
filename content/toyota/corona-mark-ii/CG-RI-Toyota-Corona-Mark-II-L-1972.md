@@ -22,7 +22,7 @@ title = "Toyota Corona Mark II L (1972)"
 
 
 
-weight = 51
+weight = 50
 
 
 
