@@ -1,7 +1,7 @@
 +++
 
 title = "Toyota Corona Mark II L (1972)"
-weight = 57
+weight = 59
 
 date = "2026-10-12T04:50:49-07:00"
 
