@@ -2,7 +2,7 @@
 
 
 
-title = "Toyota Corona Mark II Hardtop GSL (1973)"
+title = "Toyota Corona Mark II Hardtop GSL  (1972)"
 weight = 70
 
 
@@ -24,7 +24,7 @@ draft = false
 
 <b>Publication:</b> Car Graphic<br>
 <b>Format:</b> Road Impressions<br>
-<b>Date:</b> December 1973<br>
+<b>Date:</b> December 1972<br>
 <b>Author:</b> "C/G Test Group" (uncredited)
 
 

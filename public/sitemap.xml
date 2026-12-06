@@ -572,6 +572,12 @@
     <loc>http://localhost:1313/toyota/celica/mf-tdr-toyota-celica-1600gtv-1972/</loc>
     <lastmod>2026-07-01T04:50:49-07:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/toyota/corona-mark-ii/cg-ri-toyota-corona-mark-ii-gss-hardtop-1972-1/</loc>
+    <lastmod>2025-11-05T04:50:49-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/toyota/corona-mark-ii/cg-ri-toyota-corona-mark-ii-l-1972/</loc>
+    <lastmod>2026-12-03T04:50:49-07:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/nissan/sunny/mf-tdr-nissan-sunny-coupe-1200gx-5-1972/</loc>
     <lastmod>2026-07-02T04:50:49-07:00</lastmod>
   </url><url>
@@ -602,9 +608,6 @@
     <loc>http://localhost:1313/toyota/2000gt/mf-dtd-toyota-2000gt-1970/</loc>
     <lastmod>2025-11-21T04:50:49-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/toyota/corona-mark-ii/cg-ri-toyota-corona-mark-ii-gss-hardtop-1972-1/</loc>
-    <lastmod>2025-11-05T04:50:49-07:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/nissan/skyline/mf-rt-nissan-skyline-2000gtr-1969/</loc>
     <lastmod>2025-11-01T04:50:49-07:00</lastmod>
   </url><url>
@@ -617,8 +620,8 @@
     <loc>http://localhost:1313/toyota/celica/cg-gt-nissan-bluebird-u-1600-sss-e-vs-toyota-celica-gtv-1972/</loc>
     <lastmod>2025-10-11T04:50:49-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/toyota/corona-mark-ii/cg-ri-toyota-corona-mark-ii-l-1972/</loc>
-    <lastmod>2026-12-03T04:50:49-07:00</lastmod>
+    <loc>http://localhost:1313/toyota/corona-mark-ii/mf-tdr-toyota-corona-mark-ii-1700-deluxe-1972/</loc>
+    <lastmod>2026-12-04T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/toyota/corona-mark-ii/mf-tdr-toyota-corona-mark-ii-gl-1972/</loc>
     <lastmod>2026-12-04T04:50:49-07:00</lastmod>
