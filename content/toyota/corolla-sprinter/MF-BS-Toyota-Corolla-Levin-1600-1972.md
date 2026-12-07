@@ -86,9 +86,9 @@ It is a sports model with a decidedly Spartan character, yet in terms of respons
 
 Young enthusiasts interested in sporting driving will not be in the least concerned by the heavy controls or the hard suspension. To meet the expectations of such buyers, I personally feel that a little more "spice" might have been added to give the car a somewhat sharper character.
 
-<i>Kageyama: “The racing crowd and its followers will be thrilled by the 'hot' engine, while middle-aged men will be stunned by the stiff springs.”
+<i>“The racing crowd and its followers will be thrilled by the 'hot' engine, while middle-aged men will be stunned by the stiff springs.” —Kageyama
 
-Oguchi: “It reminded me of the sensation of acceleration in cars from a few years ago.”</i>
+“It reminded me of the sensation of acceleration in cars from a few years ago.” —Oguchi</i> 
 
 <b><u>Handling & Stability: The Benefits of a Stiffened Suspension</b></u> <i>(Katsuzo Kageyama)</i>
 
@@ -114,9 +114,9 @@ There is no doubt that the stiffened suspension and the use of very low-profile,
 
 In short, this is a car with a strong individual character, developed with a narrow focus on performance, handling, and stability. Even within the category of handling and stability, it makes no attempt to excel in every respect, but has a distinct character of its own. At a time when so many cars seem to be competent but unexceptional all-rounders, it certainly stands out.
 
-<i>Oguchi: “The steering is certainly heavy, but there's a liveliness to it.”
+<i>“The steering is certainly heavy, but there's a liveliness to it.” —Oguchi
 
-Mochizuki: “Straight-line stability has been improved tremendously, but on the other hand, the understeer is too pronounced.”</i>
+“Straight-line stability has been improved tremendously, but on the other hand, the understeer is too pronounced.” —Mochizuki</i>
 
 <b><u>Comfort & Accommodation: A Car for a Limited Range of Drivers and Purposes</b></u> <i>(Shigeki Asaoka)</i>
 
@@ -144,13 +144,13 @@ Because the Levin has so clearly been developed with racing as its objective, it
 
 Given the nature of this series up to now, however, I have little choice but to evaluate it as an ordinary production car, and the resulting score is rather poor. But that should not be taken to mean that it is a bad car. Rather, it is a car intended for a limited range of drivers and purposes, which makes judging it a difficult task.
 
-<i>Kageyama: “The interior noise and poor ride comfort make it clear that this is not a car intended for the general public.”
+<i>“The interior noise and poor ride comfort make it clear that this is not a car intended for the general public.” —Kageyama
 
-Oguchi: “The lateral support provided by the seats is outstanding for this class.”
+“The lateral support provided by the seats is outstanding for this class.” —Oguchi
 
-Mochizuki: “The mechanical noise and noise from the exhaust system could stand to be reduced somewhat.”
+“The mechanical noise and noise from the exhaust system could stand to be reduced somewhat.” —Mochizuki
 
-Ikuuchi: “The suspended accelerator pedal makes heel-and-toe operation easy and comfortable.”</i>
+“The suspended accelerator pedal makes heel-and-toe operation easy and comfortable.” —Ikuuchi</i>
 
 <b><u>Safety: Difficult Steering Control</b></u> <i>(Yasuhei Oguchi)</i>
 
@@ -174,9 +174,9 @@ As for my impressions in everyday driving, when traveling in a straight line on 
 
 Even under full braking, the rear wheels do not lock, thanks to the proportioning valve, and fade seems unlikely under normal braking conditions. The car is also equipped with a dual-circuit braking system, operating independently on the front and rear wheels. Although there is nothing here that can be described as particularly novel, the car appears to offer a high degree of safety on the road.
 
-<i>Ikuuchi: “The brakes feel a little weak, which is rather unsettling.”
+<i>“The brakes feel a little weak, which is rather unsettling.” —Ikuuchi
 
-Mochizuki: “For effective braking, you have to press the pedal with all your might.”</i>
+“For effective braking, you have to press the pedal with all your might.” —Mochizuki</i>
 
 <b><u>Economy: An Inexpensive DOHC Car</b></u> <i>(Reiko Ikuuchi)</i>
 
@@ -208,7 +208,7 @@ For comparison, the Isuzu 117 Coupe EC (1600cc), previously tested in this serie
 
 As far as running costs are concerned, compared with an ordinary Corolla, the Levin falls into the tax bracket for cars of 1.5 liters and above, raising the annual road tax from 21,000 to 24,000 yen. In addition, maintenance cost for the DOHC engine is about twice that of other Corolla models. Given the nature of the engine, however, that is unavoidable.
 
-<i>Oguchi: “So this is how much 115ps and a DOHC engine cost.”</i>
+<i>“So this is how much 115ps and a DOHC engine cost.” —Oguchi</i>
 
 <b><u>Product Appeal: A Car for a Particular Group of Buyers</b></u> <i>(Kensuke Ishizu)</i>
 
@@ -234,11 +234,11 @@ But if that is the case, why does a car intended to be driven on a racing circui
 
 In any case, the Japanese approach to the automobile is still one of trying to please everyone, and has yet to mature.
 
-<i>Kageyama: “If it is a car built for racing, well...”
+<i>“If it is a car built for racing, well...” —Kageyama
 
-Oguchi: “A car for a limited group of owners, intended purely for hard driving.”
+“A car for a limited group of owners, intended purely for hard driving.” —Oguchi
 
-Mochizuki: “The simplicity of the exterior is appealing.”</i>
+“The simplicity of the exterior is appealing.” —Mochizuki</i>
 
 <b><u>How to Read the Bubble Index</b></u>
 

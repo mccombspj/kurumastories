@@ -32,157 +32,130 @@ draft = false
 
 
 
-<b><u>Selling the Sporting Mood?</b></u>
+<b><u>Selling a Sporting "Mood?"</b></u>
 
-Twelve new models have recently been added to the new Mark II range, which underwent a full model change in January, bringing the lineup to a total of 54 variants.
+Twelve new models have recently been added to the new Mark II range, which underwent a complete model change in January, bringing the lineup to a total of 54 variations. We selected the "hottest" car in the new range, but what did our specialists make of it, and how did they score it?
 
-From among the additions to the range, we selected what appeared to be the most exciting model for evaluation, with SU twin carburetors and a 5-speed transmission. How did it fare in the eyes of our panel of specialists, and what scores did it earn? The results were as follows.
 
 <b><u>Quiet and Comfortable, But...</b></u>
 
-As readers will already know, Toyota introduced a complete redesign of the Mark II on January 29.
+As our readers will know, Toyota introduced a full model change of the Mark II on January 29 of this year.
 
-Five months later, on June 26, Toyota expanded the New Mark II-L lineup with a new luxury personal car powered by the 1988cc M-B six-cylinder OHC engine, equipped with SU-type twin carburetors and a Porsche-type 5-speed transmission.
+Five months later, on June 26, Toyota added a luxury personal car to the new Mark II L series, equipped with twin SU-type carburetors, a 5-speed transmission with Porsche-type synchromesh, and a six-cylinder OHC 1988cc engine (M-B type).
 
-The new additions comprise six models across the sedan and hardtop ranges. Including regular-fuel versions, the total comes to 12 variants, bringing the New Mark II series to an astonishing 54 models in all.
+The new series consists of six sedan and hardtop models, or 12 if the regular-gasoline versions are included, giving the new Mark II range an extraordinarily wide selection of 54 variations.
 
-Recently, New Mark IIs have become increasingly common on the streets of Tokyo and the surrounding prefectures. According to figures supplied by Toyota Auto Sales' public relations department, 64,430 passenger cars had already been sold by the end of June.
+Recently, the new Mark II has become an increasingly common sight on the roads of Tokyo and the surrounding prefectures. An inquiry with the public relations department of Toyota Motor Sales revealed that by the end of June, sales of passenger car models alone had reached 64,430 units.
 
-The introduction of these new models appears to have been accompanied by an even more aggressive advertising campaign. On July 3, while conducting this test of the New Mark II-L Hardtop, we happened to hear a radio advertisement for the car while cruising along the Tomei Expressway.
+With the addition of the new models, Toyota seems to have stepped up its advertising campaign even further. We tested the new Mark II L Hardtop on July 3, and while traveling along the Tomei Expressway, we happened to hear a radio commercial for the very car we were driving.
 
-In a deep, emphatic voice, the announcer proclaimed:
+In a powerful, deep voice came the words, “Six cylinders, twin carbs, 5 speeds!” followed by, “The long-awaited six-cylinder, twin-carburetor, 5-speed model now joins the new Mark II range!” Then, over the singing, came the line, “The new Mark II goes big–isn't it great!” We were cruising at 100km/h, yet the radio could be heard quite clearly.
 
-"Six cylinders! Twin carburetors! Five speeds!"
+This was no doubt because the six-cylinder engine ran smoothly with little vibration, and with mechanical noise and wind noise both well subdued, the car was cruising quietly and comfortably.
 
-Then, over a musical backing:
+Comfortable though it was, the feeling was not one of sportiness, as we had been led to expect by the impressive performance figures in the catalog, but rather that of an upmarket owner-driver's car.
 
-"The much-anticipated six-cylinder, twin-carburetor, 5-speed New Mark II is here at last!"
+After the test drive, we held our usual meeting at the Fantasy Drive-In, the customary starting and finishing point for these tests. Here, the specialists were unanimous in commenting on the lack of confidence in the car's handling characteristics.
 
-And finally:
+“When I first drove it, I thought it had power steering.”
 
-"The New Mark II really moves. Isn't it great!"
+“The steering is heavy around town, and the response isn't particularly sharp, either.”
 
-At the time, our speed was 100km/h, yet we could hear the advertisement clearly enough. That was no doubt due to the smoothness of the six-cylinder engine. Vibration was minimal, mechanical and wind noise were subdued, and the car was cruising along in remarkable quiet and comfort.
+“I couldn't immediately get a feel for how far to turn the wheel and when to unwind it to make the car follow the intended course.”
 
-Comfortable though it was, the New Mark II-L Hardtop did not deliver the sort of sporting character one might expect from its catalog specifications. Rather, it felt more like a refined owner's car designed for relaxed touring.
+Another point raised by everyone was the difficulty of using the three-point safety belts.
 
-As usual, the panel reconvened afterward at the Fantasy Drive-In, our customary start-and-finish base, to compare impressions. There, one theme emerged almost unanimously among the specialists: a lack of confidence in the car's handling characteristics.
+“The shoulder belt anchor is positioned too far to the rear, so the belt passes directly across the neck.”
 
-"When I first got behind the wheel, I thought it might have power steering."
+“If anything happened, it could cause a serious neck injury.”
 
-"The steering feels heavy in city driving, yet it isn't particularly responsive."
+“It's a one-action seat belt, but that one action is difficult to perform, whether fastening or releasing it.”
 
-"It took me some time to judge how much steering input was required, and exactly when to unwind the wheel, to place the car where I wanted."
+These were some of the impressions expressed. Various opinions were also offered on the merits of the 5-speed transmission, the stiffened suspension, and other aspects of the car, but for details, we invite readers to turn to the individual reports.
 
-Another point raised by virtually everyone concerned the three-point seatbelt.
+We should mention that Mr. Shigeki Asaoka, who normally covers Comfort & Accommodation, was away on a trip to Europe, and this month, Tadao Suzuki of our editorial staff has stepped in as his substitute.
 
-"The shoulder mounting point is positioned too far rearward, so the belt runs directly across the neck."
+<b><u>Performance: The Emphasis on Stability Pays Off</b></u> <i>(Osamu Mochizuki)</i>
 
-"In a serious accident, that could mean a neck injury."
+With the introduction of a high-performance, OHC inline six-cylinder producing 125ps in the Mark II L series, the development of the engine range seems, for the time being, to have reached its culmination.
 
-"It's advertised as a one-action seatbelt, but that one action is not easy, whether fastening or releasing it."
+This sporting engine, called the M-B, was originally developed for the Crown S in 1965 and now has more than six years of proven service behind it. Its output of 125ps/5800rpm and maximum torque of 16.5kgm/3800rpm remain unchanged from the time of its introduction.
 
-There was also considerable discussion of the merits of the 5-speed transmission and the revised suspension, among other topics, but for those details readers are referred to the individual reports that follow.
+The L-series hardtop equipped with the 5-speed transmission weighs 1140kg, giving it a weight-to-power ratio of approximately 9.1kg/ps with the 125ps engine. This puts it on roughly equal footing with the Sprinter 1400SL, at 9.2kg/ps, but compared with cars of that class, the Mark II is somewhat superior in its acceleration from high speeds and somewhat inferior in its response at medium and low speeds.
 
-One final note: for this test, Shigeki Asaoka, our regular contributor for comfort and accommodation evaluations, was away on a trip to Europe. Substituting for him was Motor Fan staff writer Tadao Suzuki.
+As befits a car of this class, it has a rather docile character. Our test car was virtually brand-new, with only 458km on the odometer at the start of the test, and the engine was rather reluctant to rev, having not yet been sufficiently run in. Perhaps for this reason, mechanical noise increased above 4000rpm, naturally encouraging us to exercise some restraint with the accelerator.
 
-<b><u>Performance: A Successful Emphasis on Stability</b></u> <i>(Osamu Mochizuki)</i>
+The torque curve is flat, and from that perspective, there does not seem to be any particular need for a 5-speed transmission. Comparing the overall ratios in top gear of the 4-speed and 5-speed transmissions, however, we find figures of 4.111 and 3.909, respectively. So, for highway cruising, the 5-speed in top gear offers quieter running and somewhat better fuel economy.
 
-With the addition of Toyota's 125ps inline-six OHC engine to the Mark II-L series, the evolution of the model's engine lineup appears, for the moment at least, to have reached its peak.
+In fact, the car is extremely quiet at around 100km/h, with little mechanical noise and the sound from the exhaust also kept well subdued. In this speed range, the car has all the refinement one would expect of a luxury model.
 
-Known as the M-B engine, this sporting powerplant was originally developed for the 1965 Crown S and has now accumulated more than six years of service. Its published output and torque figures remain unchanged from the time of its introduction: 125ps/5800rpm and 16.5kgm/3800rpm.
+With the Porsche-type 5-speed transmission, gear lever movement is heavy and the shift travel is rather long, resulting in a lack of sporting feel.
 
-The Mark II-L Hardtop equipped with the 5-speed transmission weighs 1,140kg. With an output of 125ps, its power-to-weight ratio is approximately 9.1kg/ps. This places it on roughly equal footing with cars such as the Sprinter 1400SL, where the ratio is 9.2kg/ps. In practice, however, the comparison reveals a difference in character: the Mark II is somewhat superior in high-speed acceleration, while its response at low and medium speeds is somewhat less lively.
+There is also quite a lot of resistance as the lever is moved into gear, but even quick shifts produce no trace of gear clash, and the merits of the Porsche-type synchromesh are apparent.
 
-That, perhaps, is only appropriate for a car of this size and class. Its character is fundamentally a restrained one.
+With the servo-assisted brakes, braking effect increases progressively in proportion to pedal effort. Hard braking can be applied with confidence at both high and low speeds, and braking power is fully commensurate with the car's performance.
 
-The test car was virtually brand new, having covered just 458km when testing began. As a result, the engine was still insufficiently run-in, and its willingness to rev was still somewhat constrained. Perhaps for that reason, mechanical noise increased noticeably above 4000rpm, making it difficult to justify keeping the accelerator down much further.
+The Mark II L Hardtop with the 5-speed transmission exhibits excellent stability under all driving conditions, and the attention given to this aspect of the car during its design seems to have paid off. One indication of this is its outstanding straight-line stability at speeds above 120km/h. 
 
-The torque curve is quite flat, and viewed from that perspective, the necessity of a 5-speed gearbox is not entirely obvious. Comparing the overall top-gear ratios of the 4-speed and 5-speed versions yields figures of 4.111 and 3.909 respectively. The taller fifth gear therefore offers quieter and slightly more economical cruising on the highway.
+Body roll during cornering is also kept within reasonable limits. There is little pitching on uneven roads, and what pitching does occur is quickly damped out. There is a certain dullness in some of the car's responses, but considering the class of car, the emphasis on stability can be said to have achieved its objective.
 
-And indeed, at speeds around 100km/h, the car is exceptionally quiet. Mechanical noise is subdued, exhaust noise is similarly well suppressed, and within this speed range the Mark II fully delivers the atmosphere one expects of an upscale car.
+<i>“It has plenty of power, but it is also a heavy car, so it isn't particularly nimble.” —Kageyama
 
-The Porsche-type 5-speed gearbox leaves something to be desired from a sporting standpoint. Shift effort is heavy, and the lever's travel is relatively long.
+“Whatever one may say about its acceleration from rest and at low and medium speeds, its ability to accelerate at high speeds is superb.” —Oguchi
 
-The shift action itself is firm, yet even quick gear changes produce no gear clash whatsoever, demonstrating the advantage of the Porsche-type synchronizers.
+“I have some doubts about the matching of the engine and the 5-speed transmission.” —Suzuki</i>
 
-The servo-assisted brakes are equally well judged. Braking response rises progressively with pedal effort, inspiring confidence at both high and low speeds and providing stopping power in keeping with the car's performance.
+<b><u>Handling & Stability: Good Straight-Line and Hands-Off Stability</b></u> <i>(Katsuzo Kageyama)</i>
 
-In virtually every driving situation, the 5-speed Mark II-L Hardtop demonstrates excellent stability, suggesting that the engineers' emphasis on this area has paid dividends.
+Getting into a car of this size, there is enough room in the interior to give one a pleasantly relaxed feeling. As far as dimensions are concerned, nothing feels cramped. However, once the three-point seat belt is fastened, some of the switches are rather difficult to reach...
 
-One example is its outstanding straight-line stability above 120km/h. Body roll in corners is reasonably well contained, while pitching over uneven surfaces is minimal and quickly damped out.
+Perhaps because of the twin-carburetor arrangement, the accelerator pedal is rather heavy. The clutch pedal is also heavy, however, so there is no sense of imbalance between the controls.
 
-There is, admittedly, a certain degree of sluggishness in some aspects of its behavior. Considering the size and role of the car, however, the decision to place stability ahead of agility must be judged a success.
+The Porsche-type 5-speed transmission has quite a pleasing shift action, but perhaps because the mechanism had not yet bedded in, first and reverse were frustratingly difficult to engage. Consequently, in city driving I frequently had to start off in second gear, and getting into reverse was enough to make me break into a sweat. Presumably, however, this is not representative of the transmission under normal conditions.
 
-<i>"There's plenty of power, but the car is fairly heavy, so it doesn't feel especially nimble." —Kageyama</i>
+Perhaps thanks to the fairly long wheelbase and wide, low-profile radial tires, straight-line stability is exceptionally good. This is particularly apparent on the expressway. Hands-off stability is also good. In any case, this is a car with a decidedly planted feel. As one might expect, it also appears to have a fairly strong tendency toward understeer.
 
-<i>"Whatever one may say about its low- and medium-speed response, its high-speed acceleration is excellent." —Oguchi</i>
+According to the catalog, the car has “harder suspension,” and it is certainly true that joints in the pavement are felt quite distinctly. However, “harder” is a relative term, referring to the suspension of other Mark II models, and this suspension is not all that stiff. As one would expect of the L series, there is no doubt that the design places great deal of emphasis on ride comfort. Nor would I describe body roll as particularly restrained.
 
-<i>"I have some doubts about the pairing of this engine with the 5-speed transmission." —Suzuki</i>
+When I got into the car and drove off, the first thing that struck me was the feel of the steering. So much so that I turned to my passengers without thinking and asked, “This car doesn't have power steering, does it?”
 
-<b><u>Handling and Stability: Excellent Straight-Line and Hands-Off Stability</b></u> <i>(Katsuzo Kageyama)</i>
+The steering gear ratio appears to be fairly high, and as the wheel is turned while driving, there is a soft, almost floating sensation, with very little resistance at the rim. Or rather, it would be more accurate to say that there is very little change in resistance. If the steering were simply light throughout its range, the driver could compensate by increasing his own control gain, but the soft sensation, rather like stirring oil, gives one an unsettling lack of confidence.
 
-In a car of this size, the cabin naturally feels spacious and relaxed. There is plenty of room in every direction, and nothing about the dimensions feels restrictive. One complaint, however: once the three-point seatbelt is fastened, some of the controls become difficult to reach.
+On the expressway, the car's excellent straight-line stability goes a long way toward compensating for this, although the uncertain feel of the steering is apparent when overtaking. On a winding road, when the pace is raised a little and the wheel is turned right and left, this lack of confidence becomes all the more pronounced.
 
-The accelerator pedal is on the heavy side, perhaps as a result of the twin carburetors. But since the clutch pedal is similarly heavy, so the overall driving feel is consistent rather than awkward.
+There seems to be quite a discrepancy between the sporting credentials of twin carburetors and a 5-speed transmission and the feel of this steering. However, if one thinks of the car as a luxury personal car designed for the wealthy middle-aged gentleman who would also like to enjoy a little sportiness as a hobby, it begins to make sense.
 
-The Porsche-type 5-speed gearbox has a generally satisfying action, but first gear and reverse proved troublesome. Perhaps because the transmission was still new, both were reluctant to engage. In the city, I frequently found myself pulling away in second gear, while selecting reverse often required considerable effort. This, however, is unlikely to be representative of the gearbox in its fully broken-in state.
+<i>“Road-holding at high speeds was outstanding.” —Oguchi
 
-The combination of a relatively long wheelbase and wide, low-profile radial tires appears to have paid dividends. On the road, the car displays excellent straight-line stability, something that becomes particularly evident on the expressway. Its hands-off stability is equally impressive. Above all, the Mark II feels remarkably settled. Predictably, it also exhibits a pronounced tendency toward understeer.
+“Rather than disguising the problem with tires, the steering itself should be improved.” —Suzuki</i>
 
-Toyota describes the suspension as a "firmer suspension" in its catalog, and it is true that expansion joints and pavement seams are transmitted rather clearly to the occupants. But "firmer" is a relative term, referring to other Mark II models. By absolute standards, this is not an especially firm suspension. It remains unmistakably an L-series setup, with ride comfort as the primary objective. Nor would I describe body roll as particularly well-restrained.
+<b><u>Comfort & Accommodation: A Comfortable Owner-Driver's Car</b></u> <i>(Tadao Suzuki)</i>
 
-The first thing that struck me after setting off was the steering.
+Even within the Mark II range, described as an upmarket owner-driver's car, the L series boasts the greater smoothness and quietness of a six-cylinder OHC engine. When one hears that this engine has been given twin SU-type carburetors to increase its output, coupled with a Porsche-type 5-speed transmission, and that the suspension has also been stiffened, one cannot help imagining a “wolf in sheep's clothing” along the lines of the twin-cam GSS or the earlier Toyota 1600GT, despite being a luxury car. In fact, until I drove the car, that was precisely what I imagined and hoped for.
 
-In fact, I turned to my passenger and asked, "This doesn't have power steering, does it?"
+However, although the output of the twin-carburetor engine has been increased, its response and pickup are far from sporting, and its willingness to rev tails off rather early. Perhaps I felt this all the more keenly because I had been expecting something exciting. On the other hand, none of the smoothness or quietness inherent in the six-cylinder engine has been lost, and vibration and noise from the engine are minimal.
 
-The steering ratio appears to be quite high, and as the wheel is turned there is very little sense of effort building through the rim. More accurately, there is little change in effort. If the steering were simply light, the driver could compensate by adjusting his inputs. Instead, it has a vague, floating feeling, almost as though one were stirring a vat of oil. The result is a distinctly unsettling lack of confidence.
+Does this engine really need a 5-speed transmission? I also question the need for close ratios. Admittedly, the servo synchromesh has a distinctive feel of its own, but I hardly think that buyers of an upmarket owner-driver's car are looking for the particular "Porsche-type" flavor of the 5-speed transmission.
 
-The car's excellent straight-line stability on the expressway goes a long way toward masking this trait. During overtaking maneuvers, however, the lack of steering feel becomes more noticeable. On winding roads, when one starts increasing the pace and turning the steering from side to side, the sensation becomes more pronounced still.
+Another point is the rather vague, indistinct feel of the steering, which takes quite a lot of getting used to. A steering ratio of 20.0-23.5:1 is hardly conducive to a sporting mood, at any rate.
 
-There is a clear mismatch between the car's sporting credentials--twin carburetors and a 5-speed transmission--and the character of its steering. Yet the contradiction disappears if one views the Mark II for what it really is: a luxury personal car aimed at the well-heeled middle-aged gentleman who wants to enjoy just a touch of sporting flavor as part of the package.
+The suspension is said to have been given a special stiffer setting on the 5-speed model, yet the ride is surprisingly good. Our test car was fitted with the optional wide radial tires (185/70 HR14), but there was little of the characteristic harshness one might expect, and the only slight complaint was its tendency to pick up small irregularities in the road surface.
 
-<i>"Its high-speed road holding was outstanding." —Oguchi</i>
+There can hardly be any complaint about the accommodation in the front seats of a car of this class. The dashboard trim and seat upholstery are also fully in keeping with the L series. 
 
-<i>"Don't rely on the tires to disguise the problem--improve the steering itself." —Suzuki</i>
+In the rear, apart from the disadvantage in headroom inherent in the hardtop body style, there is plenty of space for two people to sit comfortably. When three people are seated in the rear, as the rated capacity allows, however, the person in the middle is not very well supported.
 
-<b><u>Comfort and Accommodation: A Refined Owner's Car</b></u> <i>(Tadao Suzuki)</i>
+There is no intrusive wind noise as long as one stays within the speed limit, and high-speed cruising is comfortable, with little vibration or noise. If I were to express a preference, given the ample reserve of power, I would say that air conditioning would be more in keeping with the character of this car than a 5-speed transmission.
 
-Even within the Mark II range--which Toyota promotes as a high-grade owner's car--the L Series occupies a special position. It combines the smoothness and quiet operation of a six-cylinder OHC engine with SU-type twin carburetors for increased output, a Porsche-type 5-speed transmission, and a firmer suspension setup.
+Drivers expecting a “wolf” on the strength of the specifications may find the car somewhat disappointing, but fundamentally, it is still a robust, luxurious “sheep” that is easy to live with.
 
-On paper, that specification inevitably conjures images of a "wolf in sheep's clothing" in the mold of the twin-cam GSS or Toyota's earlier 1600GT. To be honest, that was exactly what I expected before setting off, and I looked forward to it.
+<i>“An automatic transmission would be more appropriate to the docile character of this car than a 5-speed.” —Kageyama
 
-The reality proved rather different.
+“A car with a splendid interior atmosphere.” —Oguchi
 
-The twin-carburetor engine does produce more power, but its throttle response is far from what one would call sporting, and its eagerness begins to taper off relatively early in the rev range. Perhaps I felt this more keenly because I was expecting something genuinely exciting.
+“I would like to see them move away from imitation decorative trim as soon as possible.” —Ishizu
 
-What has not been lost, however, is the inherent smoothness and quietness of the six-cylinder engine. Vibration and engine noise are both exceptionally well suppressed.
-
-Which raises a question: does this engine really require a 5-speed transmission? And if so, does it need to be a close-ratio setup?
-
-Certainly, the servo-synchronized Porsche-type transmission has a distinctive feel. But that does not necessarily mean buyers of a high-grade owner's car are clamoring for the "Porsche-type experience" of a 5-speed gearbox.
-
-Then there is the steering. Its vague, indistinct feel takes some getting used to. With a steering ratio varying from 20.0:1 to 23.5:1, it can hardly be described as contributing to a sporting atmosphere.
-
-Toyota describes the suspension of the 5-speed model as being specially tuned to firmer settings, yet the ride quality is surprisingly good.
-
-Our test car was equipped with the optional 185/70HR-14 wide radial tires, but there was little of the harshness one might expect. Only small surface imperfections and minor road irregularities were transmitted with any noticeable sharpness.
-
-As for the interior, the front seats leave little to complain about in a car of this class. The dashboard and seat materials are entirely in keeping with the standards expected of the L Series.
-
-The rear cabin is similarly accommodating. Apart from the inevitable reduction in headroom that comes with the hardtop body style, comfort for two occupants is assured. The nominal three-across seating capacity is questionable, however, as there is very little support for the center occupant.
-
-Wind noise is unobtrusive at legal speeds, while high-speed cruising is quiet and free of vibration. If one were to make a request, it would be this: given the engine's ample power reserve, an air conditioner would suit the character of the car far better than a 5-speed transmission.
-
-Drivers expecting a "wolf" based on the specifications are likely to come away disappointed. The essence of the Mark II remains that of a luxury car--a robust and thoroughly agreeable "sheep" with which to live.
-
-<i>"An automatic transmission would suit this car's gentle character far better than a five-speed gearbox." —Kageyama</i>
-
-<i>"The atmosphere of the interior is one of the car's greatest strengths." —Oguchi</i>
-
-<i>"I wish manufacturers would move beyond imitation trim and decoration." —Ishizu</i>
-
-<i>"The quality of the cabin finish is consistently good throughout." —Mochizuki</i>
+“The interior finish is good in every respect.” —Mochizuki</i>
 
 <b><u>Safety: The Seatbelt Mounting Needs Attention</b></u> <i>(Yasuhei Oguchi)</i>
 
