@@ -105,21 +105,21 @@ Another reason is servicing. At Honda, maintenance and repairs are handled by ou
 
 <b>Matsuo:</b> Exactly 100,000 yen.
 
-<b>Hirao:</b> So that works out to 10,000 yen per ps, then.
+<b>Hirao:</b> So it's 10,000 yen per ps, then.
 
 <b>Nakamura:</b> But I think the advantage of fuel injection is not just in maximum output, but in its response to changes in throttle opening.
 
-<b>Hirao:</b> So what you're paying for is the pleasure of that kind of acceleration.
+<b>Hirao:</b> So what you're paying for is the pleasure of that quality of acceleration.
 
 <b>Magazine:</b> Is it worth the extra 100,000 yen?
 
-<b>Hoshijima:</b> Very much so, I'd say. The carbureted version has become such a mild-mannered car that you notice the difference especially strongly.
+<b>Hoshijima:</b> I'd say so, very much. The carbureted version has become such a mild-mannered car that you notice the difference especially strongly.
 
 <b>Magazine:</b> Is the engine itself changed as well?
 
 <b>Oda:</b> The engine itself isn't changed, but the valve timing is different.
 
-<b>Hirao:</b> That's only natural, I would think. Unlike a carburetor with its venturi, there's no restriction obstructing the intake airflow, so more air can enter than with a carburetor. To take advantage of that, I would naturally expect the valve timing to be changed as well.
+<b>Hirao:</b> That's only natural, I suppose. Unlike a carburetor with its venturi, there's no restriction obstructing the intake airflow, so more air can enter than with a carburetor. To take advantage of that, I would naturally expect the valve timing to be changed as well.
 
 <b>Higuchi:</b> But while there may be a difference between the carbureted and fuel-injected versions of the new 145, it's another matter if you compare the injection engine with the old air-cooled engine with four carburetors.
 
@@ -131,7 +131,7 @@ Another reason is servicing. At Honda, maintenance and repairs are handled by ou
 
 <b>Magazine:</b> You've said that the car's substance and character have changed. Apart from the engine, what changes have been made to its setup?
 
-<b>Takeda:</b> Along with changing the engine, we have also changed the engine mounts. The powertrain is basically similar to that of the Civic, but we have adopted a different mounting arrangement to suit this car. As for the body, although its outward appearance is unchanged, we have made a number of minor modifications in various places to deal with vibration and other problems. We have also made the springs and dampers somewhat firmer.
+<b>Takeda:</b> Along with the engine, we have also changed the engine mounts. The powertrain is basically similar to that of the Civic, but we have used a different mounting arrangement to suit this car. As for the body, although its outward appearance is unchanged, we have made a number of minor modifications in various places to deal with vibration and other problems. We have also made the springs and dampers somewhat firmer.
 
 The steering has become lighter as a result of the reduced load on the front wheels, but that isn't the only change. The previous 1300 had a tendency to make you feel as though you were winding the steering wheel around and around, so this time we have reduced the steering gear ratio to give it a quicker response. We have also revised the front-to-rear brake balance to suit the new weight distribution.
 
@@ -141,7 +141,7 @@ The steering has become lighter as a result of the reduced load on the front whe
 
 <b>Hirao:</b> When you open the hood, there's a lot more space around the engine now. The air-cooled engine was quite a sight. Everything was packed in so tightly, like sardines in a tin. (laughs)
 
-<b>Magazine:</b> Is this engine closely related to the Civic's, with a significant amount in common?
+<b>Magazine:</b> Is this engine closely related to the Civic's, with a great deal in common?
 
 <b>Oda:</b> They are very similar in their basic configuration. In terms of mechanical design, about 60% is common to both, while around 30% of the actual parts are interchangeable.
 
@@ -149,23 +149,23 @@ The steering has become lighter as a result of the reduced load on the front whe
 
 <b>Magazine:</b> Have you changed the wheel alignment?
 
-<b>Takeda:</b> Fundamentally, it is almost unchanged. What we did change was the wheel offset, moving each tire 5mm farther outward. That is probably what has made the difference.
+<b>Takeda:</b> Fundamentally, it is almost the same. What we did change was the wheel offset, moving each tire 5mm farther outward. That is probably what has made the difference.
 
 <b>Watari:</b> What is the steering gear ratio now?
 
-<b>Oda:</b> 19.2:1. On the H1300 it was about 22:1.
+<b>Oda:</b> 19.2:1. On the 1300 it was about 22:1.
 
 <b>Watari:</b> The self-centering is better, but the steering has become heavier. Which is preferable is another question.
 
-<b>Hirao:</b> A ratio of around 19:1 is quite normal, but you could also say that it makes the steering heavy. The old car was light, but the steering didn't return properly.
+<b>Hirao:</b> A ratio of around 19:1 is quite normal, but you could also say that it makes the steering heavy. On the old car it was light, but the steering didn't return properly.
 
-<b>Takeda:</b> What we intended was that reducing the load on the front wheels would also reduce the steering effort. We wanted to offset that reduction by changing the gear ratio, thereby making the steering quicker.
+<b>Takeda:</b> Our intention was that reducing the load on the front wheels would also reduce the steering effort. We wanted to offset that reduction by changing the gear ratio, thereby making the steering quicker.
 
-<b>Higuchi:</b> The steering's self-centering and so forth have become quite normal now. As it happened, I drove it alongside one of the final air-cooled models, and there wasn't much difference between them. So I had the impression that these changes hadn't all been made at once with the new engine, but that the suspension and steering had already been modified before the engine change, and those improvements had simply been carried over.
+<b>Higuchi:</b> The steering's self-centering and such have become quite normal now. As it happened, I drove it alongside one of the final air-cooled models, and there wasn't much difference between them. So I had the impression that these changes hadn't all been made at once with the new engine, but that the suspension and steering had already been modified before the engine change, and those improvements had simply been carried over.
 
-<b>Hirao:</b> I imagine that's right. My recollection is of an older model in which the steering returned very poorly. Also, I understand you've made changes to the body's rigidity and taken measures to reduce noise. Even so, I had the impression that it was a little noisier than the Civic. What do you think?
+<b>Hirao:</b> I imagine that's right. My recollection is of an older model in which the steering returned very poorly. Also, I understand you've made changes to the body's rigidity and taken measures to reduce noise. Even so, I had the impression that it was a little noisier than the Civic. What did everyone think?
 
-<b>Watari:</b> I would say the Civic is probably quieter. Still, the measured noise levels aren't particularly bad.
+<b>Watari:</b> I would say the Civic is probably quieter. Still, the measured noise levels aren't especially bad.
 
 <b><u>Firmer Suspension</b></u>
 
