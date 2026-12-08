@@ -163,7 +163,7 @@ Readers should bear in mind that these were indicated speeds, so the speedometer
 
 Aside from this, gear noise is fairly noticeable at low speeds, but during high-speed running in top gear it rarely becomes bothersome. A certain amount of muffled rattling could be heard from the interior trim. On rough roads, the cover over the coupe's cargo area bounced up with a bang and a clatter, which startled us more than once. “I kept looking back to see what had happened.” 
 
-“And when the fuel in the tank gets low, you hear it sloshing around--splash, splash. That’s the sound that bothered me most.” “A low-fuel warning device?” Laughter again.
+“And when the fuel in the tank gets low, you hear it sloshing around--splish, splash. That’s the sound that bothered me most.” “A low-fuel warning device?” Laughter again.
 
 <b><u>A Respectable Passing Mark For a Popular Car</b></u>
 

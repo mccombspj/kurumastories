@@ -32,10 +32,9 @@ draft = false
 
 
 
-<b><u>Selling a Sporting "Mood?"</b></u>
+<b><u>Selling a Sporting "Mood?" The New Mark II L Hardtop</b></u>
 
 Twelve new models have recently been added to the new Mark II range, which underwent a complete model change in January, bringing the lineup to a total of 54 variations. We selected the "hottest" car in the new range, but what did our specialists make of it, and how did they score it?
-
 
 <b><u>Quiet and Comfortable, But...</b></u>
 
@@ -115,7 +114,7 @@ The Porsche-type 5-speed transmission has quite a pleasing shift action, but per
 
 Perhaps thanks to the fairly long wheelbase and wide, low-profile radial tires, straight-line stability is exceptionally good. This is particularly apparent on the expressway. Hands-off stability is also good. In any case, this is a car with a decidedly planted feel. As one might expect, it also appears to have a fairly strong tendency toward understeer.
 
-According to the catalog, the car has “harder suspension,” and it is certainly true that joints in the pavement are felt quite distinctly. However, “harder” is a relative term, referring to the suspension of other Mark II models, and this suspension is not all that stiff. As one would expect of the L series, there is no doubt that the design places great deal of emphasis on ride comfort. Nor would I describe body roll as particularly restrained.
+According to the catalog, the car has “harder suspension,” and it is certainly true that joints in the pavement are felt quite distinctly. However, “harder” is a relative term, referring to the suspension of other Mark II models, and this suspension is not all that stiff. As one would expect of the L series, there is no doubt that the design places a great deal of emphasis on ride comfort. Nor would I describe body roll as particularly restrained.
 
 When I got into the car and drove off, the first thing that struck me was the feel of the steering. So much so that I turned to my passengers without thinking and asked, “This car doesn't have power steering, does it?”
 
@@ -131,7 +130,7 @@ There seems to be quite a discrepancy between the sporting credentials of twin c
 
 <b><u>Comfort & Accommodation: A Comfortable Owner-Driver's Car</b></u> <i>(Tadao Suzuki)</i>
 
-Even within the Mark II range, described as an upmarket owner-driver's car, the L series boasts the greater smoothness and quietness of a six-cylinder OHC engine. When one hears that this engine has been given twin SU-type carburetors to increase its output, coupled with a Porsche-type 5-speed transmission, and that the suspension has also been stiffened, one cannot help imagining a “wolf in sheep's clothing” along the lines of the twin-cam GSS or the earlier Toyota 1600GT, despite being a luxury car. In fact, until I drove the car, that was precisely what I imagined and hoped for.
+Even within the Mark II range, described as an upmarket owner-driver's car, the L series boasts the greater smoothness and quietness of a six-cylinder OHC engine. When one hears that this engine has been given twin SU-type carburetors to increase its output, coupled with a Porsche-type 5-speed transmission, and that the suspension has also been stiffened, one cannot help imagining a “wolf in sheep's clothing” along the lines of the twin-cam GSS or the earlier Toyota 1600GT, despite it being a luxury car. In fact, until I drove the car, that was precisely what I imagined and hoped for.
 
 However, although the output of the twin-carburetor engine has been increased, its response and pickup are far from sporting, and its willingness to rev tails off rather early. Perhaps I felt this all the more keenly because I had been expecting something exciting. On the other hand, none of the smoothness or quietness inherent in the six-cylinder engine has been lost, and vibration and noise from the engine are minimal.
 
@@ -157,113 +156,95 @@ Drivers expecting a “wolf” on the strength of the specifications may find th
 
 “The interior finish is good in every respect.” —Mochizuki</i>
 
-<b><u>Safety: The Seatbelt Mounting Needs Attention</b></u> <i>(Yasuhei Oguchi)</i>
+<b><u>Safety: A Problem with Seat Belt Positioning</b></u> <i>(Yasuhei Oguchi)</i>
 
-The effect of the wide radial tires is substantial.
+The effect of the wide radial tires is pronounced. I had always felt a certain vagueness, or perhaps dullness, in the handling characteristics of the Mark II series, so I was impressed by the precision with which this test car, equipped with wide radial tires, could be made to follow its intended course.
 
-The Mark II series has always struck me as somewhat vague--or perhaps merely slow to respond--in its handling characteristics. Equipped with wide radial tires, however, this test car conveyed a much stronger sense of being "settled" and secure on the road.
+The relationship between safety and handling stability is a complicated one. A car's character can differ considerably depending on whether the emphasis is placed on handling agility or on stability. The Mark II series seems to lean toward the latter philosophy.
 
-The relationship between safety and handling stability is a complicated one. A car's character can change dramatically depending on whether the emphasis is placed on handling agility or on stability. The Mark II series appears to lean toward the latter philosophy.
+Is the first requirement in improving safety to pursue better handling characteristics, improving the car's ability to avoid an obstacle in an emergency? Or should greater emphasis be placed on stability, such as the ability of the car to settle quickly after an external disturbance? It is not an easy question to answer. Ideally a car would excel at both, but in practice, things are not quite so simple.
 
-Is the first requirement of safety a highly responsive chassis that improves a driver's ability to avoid hazards in an emergency? Or should greater priority be given to stability--the car's ability to recover and settle itself when disturbed by outside influences? The answer is not an easy one. Ideally a car would excel at both, but reality seldom accommodates this.
+In any case, handling characteristics are particularly difficult to evaluate because they are so closely intertwined with the control characteristics of the human driver. But putting such theorizing aside, there was one aspect of this car's behavior that kept drawing my attention throughout the test: the steering gain seems to vary according to the type of road being driven on. 
 
-Handling characteristics are particularly difficult to evaluate because they are so closely intertwined with human control inputs. Leaving theoretical arguments aside, one aspect of this car's behavior kept drawing my attention throughout the test: the apparent gain of the steering seemed to change depending on the road being driven.
+This may sound rather strange, but when negotiating tight turns in city traffic, or when driving enthusiastically along a winding mountain road, it was not immediately apparent how far to turn the wheel, and at what point to unwind it to make the car follow the intended course. 
 
-That may sound like a strange observation, but what I mean is this: when negotiating tight turns in city traffic, or when driving enthusiastically along a winding mountain road, it was not immediately obvious how much steering lock was required, or at precisely what point the wheel should be unwound, to place the car on the intended line.
+Yet on the expressway, slight steering inputs, crosswinds, and sometimes even minor inputs resulting from involuntary movements of the driver’s hands (in effect, external disturbances) produce a noticeable lateral displacement of the car.
 
-Yet on the expressway, small steering inputs, crosswinds, or even minor disturbances introduced through movements of the driver's hands could produce a noticeable lateral movement of the car.
+Part of this feeling may be attributable to the large variations in the variable-ratio steering, combined with the increased cornering power of the tires. Whatever the cause, there is little doubt that the car’s avoidance characteristics at medium and high speeds have been considerably improved.
 
-Part of this sensation may be attributable to the large variations in the variable-ratio steering, combined with the increased cornering power of the tires. Whatever the cause, there is little doubt that the car's ability to evade obstacles at medium and high speeds is considerably improved.
+Turning to the heated rear window, when the heating elements in a rear window extend all the way down to the lower edge of the glass, the improvement in rearward visibility is quite striking, particularly in the fog-prone conditions of the rainy season. With heated rear windows becoming more common recently, reversing at night has become much easier, but there are still cars in which the lower edge of the glass remains fogged.
 
-The heated rear window deserves particular praise. Because the heating elements extend all the way to the lower edge of the glass, rearward visibility in the damp, fog-prone conditions of the rainy season is noticeably improved.
+In our test car, the heating elements extended down far enough to prevent this. It is a small point, but one that is greatly appreciated when the need arises.
 
-Heated rear windows have become increasingly common recently, making nighttime reversing much easier than before. Even so, some cars still leave a band of condensation along the lower edge of the glass.
+However, there was nothing we could do about the seat belts. The shoulder belt anchor is positioned too far to the rear, so that the belt passes directly across the neck. It does so even on a person 1.7m tall. Used simply as a two-point belt, it is effective in restraining the hips, but in the end, not one of us felt inclined to use the shoulder belt at all.
 
-The test car avoids this problem by extending the heating elements all the way down. It is a small detail, but one that becomes greatly appreciated when needed.
+<i>“The speedometer error is excessive.” —Mochizuki
 
-The seatbelt, on the other hand, was an irreconcilable problem.
+“With these steering characteristics, I have some concern about the car's ability to take evasive action in an emergency.” —Suzuki</i>
 
-The shoulder anchor is mounted too far to the rear, causing the belt to run directly across the neck. This applied even to occupants around 1.7m tall. Had the system been left as a simple two-point belt, it would at least have restrained the hips effectively. As it is, not one member of the test group felt inclined to use the shoulder belt at all.
+<b><u>Economy: The Luxury and Prestige of a Million-Yen Car</b></u> <i>(Reiko Ikuuchi)</i>
 
-<i>"The speedometer error is excessive." —Mochizuki</i>
+The standard Tokyo price of the Mark II L Hardtop we tested (twin carburetors, 5-speed transmission, floor shift) is 1,002,000 yen, putting it just over the million-yen mark. Our test car was fitted with the optional wide radial tires. Specifying these at the time of purchase adds 30,200 yen over the standard tires, bringing the total cost of the test car to 1,032,200 yen.
 
-<i>"The steering characteristics leave some doubt about the car's ability to avoid a sudden hazard." —Suzuki</i>
+Readers should bear this in mind when reading the reports on handling and stability and other aspects of the car. For the purposes of this discussion of economy, however, let us consider the standard price.
 
-<b><u>Economy: The Prestige and Presence of a Six-Figure Price Tag</b></u> <i>(Reiko Ikuuchi)</i>
+Starting with the million-yen price tag, to give my conclusion at the outset, with an increasing number of buyers looking for compact luxury cars these days, I think the price will be met with surprisingly little resistance. As a "dressy" car offering generous accommodation, and one that is as sporting as it can be without sacrificing its practicality as a touring car, it certainly has the stature of a million-yen car.
 
-The Tokyo list price of the Mark II-L Hardtop tested here (twin carburetors, 5-speed transmission, floor shift) is 1,002,000 yen--a seven-figure sum that places it firmly in the ranks of the premium domestic cars.
+Its rivals include the Skyline 2000GT-X Hardtop (with 5-speed floor shift) at 1,013,000 yen, and the Laurel 2000 Hardtop SGX (with 5-speed floor shift) at 1,050,000 yen.
 
-Our test car was fitted with the optional wide radial tires. Specifying these at purchase adds 30,200 yen over the standard tires, bringing the total price of the example tested to 1,032,200 yen.
+All have 2000cc six-cylinder OHC engines, twin carburetors, and 5-speed floor shifts.
 
-Readers should bear this in mind when considering the comments in the sections on handling and stability. For the purposes of this discussion of economy, however, it is best to consider the standard list price.
+Although somewhat different in character due to its two-seater layout, the Fairlady Z-L with 5-speed floor shift, priced at 1,080,000 yen, must also be regarded as a rival.
 
-As for that seven-figure price tag, one suspects it will be accepted more readily than might once have been the case. Increasing numbers of buyers are now seeking compact luxury cars, and the Mark II-L offers a persuasive combination: stylish appearance, generous accommodation, and sporting character carried almost to the practical limits of a touring car. In that sense, it has the dignity and presence one expects of a car in this price bracket.
+The Laurel costs nearly 50,000 yen more than this Mark II, but considering that it offers an additional 5ps, a 5km/h advantage in top speed, and a car stereo as standard equipment (a 32,200-yen option on the Mark II), the prices of the two are not so far apart.
 
-Its principal rivals are the Skyline 2000GTX Hardtop (with 5-speed floor shift), at 1,013,000 yen, and the Laurel 2000SGX Hardtop (5-speed floor shift), at 1,050,000 yen.
+With cars of this class, many buyers seem to make their choice on the basis of the character of the car rather than a slight difference in price.
 
-All are powered by 2-liter six-cylinder OHC engines and equipped with twin carburetors and 5-speed floor-shift transmissions.
+As shown in the data, fuel consumption over Sections 1, 2, and 3 was 8.9km/l, 7.3km/l, and 9.3km/l, respectively. Ideally, one would like to see figures approaching 10km/l over Sections 1 and 3, which are run on the expressway. Putting that aside, however, what is striking about these figures is the surprisingly small difference between Sections 1 and 3 and Section 2. In other words, there is little difference in fuel consumption between expressway driving and driving in the winding, mountainous second section.
 
-Although somewhat different in character as a two-seater, the Fairlady Z-L with 5-speed floor shift, priced at 1,080,000 yen, must surely also be regarded as a competitor of sorts.
+In previous tests over the same route, fuel consumption in Section 2 has at times reached nearly twice that in Sections 1 and 3. The relatively good fuel economy of this Mark II over winding and hilly roads seems to be attributable to the 5-speed transmission. By making frequent gear changes and choosing the best ratio for the conditions, it should be possible to keep fuel consumption down. 
 
-The Laurel costs nearly 50,000 yen more than the Mark II, but it offers an additional 5ps, a 5km/h advantage in top speed, and a car stereo as standard equipment (a 32,200-yen option on the Mark II). Taking these factors into account, the prices are not so far apart in real terms.
+Even in the catalog figures for this car, the 4-speed model returns 15.5km/l, compared with 16km/l for the 5-speed. If one is lazy about changing gear, however, the 5-speed would almost certainly be less economical.
 
-At this level of the market, however, buyers are often influenced less by modest differences in price than by atmosphere and image.
+The cost of an engine tune-up with twin carburetors is 4300 yen, an increase of 500 yen over the 3800 yen charged for the single-carburetor engine. (Servicing charges supplied by Tokyo Toyopet.)
 
-Fuel consumption figures for the three test sections were as follows: Section1, 8.9km/l; Section 2, 7.3km/l; and Section 3, 9.3km/l.
+<i>“If someone were to buy this car for the performance suggested by its specifications, they would be disappointed.” —Suzuki</i>
 
-One might have hoped for something closer to 10km/l on the expressway sections, but what is more striking is how little difference there is between Sections 1 and 3 and Section 2. The gap between expressway running and the winding, mountainous second section was surprisingly small.
+<b><u>Product Appeal: Satisfying Every Desire in a Single Car</b></u> <i>(Kensuke Ishizu)</i>
 
-In previous tests conducted over the same route, fuel consumption on Section 2 has at times reached nearly twice the rate recorded on the highway sections. The Mark II's comparatively good showing on the curves and grades is likely attributable to the 5-speed transmission. When the driver makes full use of the gearbox and keeps the ratios well matched to the conditions, fuel economy should naturally improve.
+It's not a particularly flattering story to tell about oneself, but the other day I was caught by an unmarked police car on the Tomei Expressway. For exceeding the speed limit by 31km/h, I was handed a 30-day suspension of my license and had to pay a rather substantial fine.
 
-Toyota's own catalog figures support this conclusion. The 4-speed version is rated at 15.5km/l, while the 5-speed model is rated at 16.0km/l.
+It was the result of a miscalculation while overtaking. The traffic was moving at between 100-120km/h. I intended to pass two or three cars, but the line of traffic was longer than I had thought, and just as I put my foot down a little farther, they got me.
 
-That said, a driver who is careless about gear selection would almost certainly negate any advantage the extra ratio provides.
+My reason for telling this story is this: the cars of the future will be required to deliver a high standard of performance in highway cruising (at around 100km/h), but unless they also have good low- and medium-speed driving characteristics in town, they cannot be considered good products.
 
-Routine maintenance costs are also slightly higher for the twin-carburetor engine. According to figures supplied by Tokyo Toyopet, adjustment of the twin-carburetor setup costs 4,300 yen, compared with 3,800 yen for the single-carburetor version--a difference of 500 yen.
+In this respect, the car we tested offered thoroughly satisfactory performance on the highway.
 
-<i>"If you buy this car expecting the performance suggested by its specifications, you may come away disappointed." —Suzuki</i>
+In town, however, its responses were sluggish enough that I found myself thinking, “This car does weigh 1140kg, after all.”
 
-<b><u>Product Appeal: A Car That Aims to Satisfy Every Need</b></u> <i>(Kensuke Ishizu)</i>
+Still, if this is the sort of feeling that appeals to the majority of the Toyota faithful, there is little point in an outsider quibbling about it.
 
-This may not reflect particularly well on me, but the other day I was pulled over by an unmarked police car on the Tomei Expressway. I was clocked at 31km/h over the limit, earned a 30-day license suspension, and paid a substantial fine.
+To sum up the car in a few words, it embodies the philosophy of "one car for everything"–a personal car intended to satisfy every desire in a single package.
 
-The cause was a failed overtaking maneuver. Traffic was flowing at between 100-120km/h. I intended to pass two or three cars, but the line of traffic turned out to be longer than expected, and when I pressed the accelerator a little harder, I got caught.
+Of course, satisfaction means different things to different people, depending on their particular aims and tastes. Is it spacious, comfortable accommodation? Is it speed, even at the expense of accommodation? Is it freedom from mechanical trouble, or perhaps long service life? Whatever the case, the Mark II L has something to satisfy the ego of the affluent owner, and for a car of this class and type, one gets the feeling that it has gone about as far as it can go.
 
-There is a reason for telling this story. A truly good automobile today must excel both at high-speed expressway cruising--around 100km/h--and at low- and medium-speed driving in city traffic. Without both qualities, it cannot be considered a superior product.
+That is why I gave it a high rating.
 
-In that respect, the test car was entirely satisfactory on the highway.
+The bold fastback styling and the character line along the body sides are beautiful, and the paint color is also very good (our test car was Moonlight Lavender Metallic). Japanese cars seem finally to have reached the stage where proper attention is being paid to color. 
 
-In city driving, however, its responses felt rather sluggish. More than once I found myself thinking, "After all, this car does weigh 1,140kg."
+I often have the opportunity to talk with Toyota's designers, and their ideas and fresh sensibilities are truly admirable. As far as body colors are concerned, I think Japanese cars will probably come to surpass foreign cars. When it comes to interior colors, however, they still have a long way to go.
 
-Still, if this sort of character is what the mainstream Toyota buyer likes, there is little point in outsiders complaining about it.
+Speaking of interiors, why must there be so much imitation leather, and plastic made to look like leather or wood, in an effort to create an impression of luxury? Even the Mark II L, costing more than a million yen, is no exception. Although I gave the car a high rating overall, I cannot say that I am satisfied in this respect.
 
-If I were to summarize the car in a single phrase, I would call it a personal car built on a philosophy of "one car for everything"--a car intended to satisfy every need in a single package.
+The console, too, is flimsy and flexes at the slightest touch, while the woodgrain finish on the steering wheel looks cheap. Here again, if this is what the Toyota faithful like, perhaps there is nothing more to say. But to my mind, creating an impression of luxury through imitation materials reflects the sensibilities of a bygone era.
 
-Of course, satisfaction means different things to different people. For some it is spacious comfort; for others it is speed, even at the expense of practicality. For still others it is absolute reliability and long service life.
+A genuinely fine product is distinguished by more than just its outward appearance.
 
-Whatever the priority, the Mark II-L has the ability to satisfy the desires of the affluent owner. Within this class and category, it gives the impression of having carried the concept almost as far as it can go.
+<i>“The power windows are convenient, but their operation is a little slow.” —Kageyama
 
-For that reason, I have rated it highly.
+“A car I would like to own at least once.” —Oguchi
 
-The bold fastback profile is attractive, and the character line running along the bodyside is beautifully executed. The paint color is also excellent. Our test car was finished in Moonlight Lavender Metallic, and one senses that Japanese manufacturers have at last matured to the point of paying serious attention to color.
-
-I have many opportunities to speak with Toyota's designers, and I am always impressed by the freshness of their thinking and the sophistication of their ideas. When it comes to exterior colors, Japanese cars may soon surpass their foreign rivals.
-
-Interior colors, however, still lag behind.
-
-Speaking of interiors, why is there still such an obsession with imitation materials? Why must so many manufacturers rely on faux leather and imitation woodgrain to create an impression of luxury? The Mark II-L, despite costing more than one million yen, is no exception.
-
-Although I have given the car a high overall evaluation, this is one area where I remain dissatisfied.
-
-The center console feels flimsy and flexes at the slightest touch, while the woodgrain finish on the steering wheel looks cheap. If Toyota owners genuinely like such things, then perhaps there is nothing more to be said. But to my mind, creating a veneer of luxury through imitation materials reflects the sensibilities of a bygone era.
-
-A genuinely fine product is not defined merely by appearances.
-
-<i>"The power windows are convenient, but their operation feels a little slow." —Kageyama</i>
-
-<i>"It's the kind of car I'd like to own at least once." —Oguchi</i>
-
-<i>"The way Toyota has blended a touch of sportiness into a luxury car is particularly well judged." —Suzuki</i>
+“They've been quite clever in adding a touch of sportiness to a luxury car.” —Suzuki</i>
 
 <b><u>How to Read the Bubble Index</b></u>
 
