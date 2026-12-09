@@ -64,7 +64,7 @@ draft = false
 
 <b><u>Water-Cooled 1433cc Engine, Mechanical Fuel Injection!</b></u>
 
-The air-cooled Honda 1300 has been upgraded with a new water-cooled engine, along with some changes to the interior and exterior. The top model in the new series, the FI (Fuel Injection), is the first Japanese production car to use mechanical fuel injection. But what are its mechanism and driving characteristics like?
+The air-cooled Honda 1300 has been upgraded with a new water-cooled engine, along with some changes to the interior and exterior. The top model in the new series, the FI (Fuel Injection), is the first Japanese production car to use mechanical fuel injection. But what kind of "feeling" does this mechanism offer, and how are the overall driving characteristics?
 
 <b><u>Unleaded Gasoline Can Also Be Used</b></u>
 
@@ -96,7 +96,7 @@ Professor Katsuzo Kageyama, responsible for Handling & Stability, observed: “C
 
 Racing driver Shigeki Asaoka, assessing Comfort & Accommodation, commented: “The suspension has improved, too, and the car behaves much more naturally.”
 
-Associate Professor Yasuhei Oguchi, who takes a particularly rigorous approach to Safety, remarked: “The seating position is low, making it difficult to judge exactly where the front of the car is.” Nevertheless, he emphasized that the car was fully equipped with safety measures.
+Associate Professor Yasuhei Oguchi, who takes a particularly rigorous approach to Safety, remarked: “The seating position is low, making it difficult to judge exactly where the front of the car is.” Still, he emphasized that the car was fully equipped in terms of safety measures.
 
 Reiko Ikuuchi, the sole woman among the specialists, considered the car from the standpoint of Economy: “If something goes wrong, maybe the consequences won't be as serious as with an electronic system. But 811,000 yen, well…” She went on to make a comparison with other cars available at that price.
 
@@ -122,7 +122,7 @@ FI, of course, stands for Fuel Injection. The injection pump is a production dev
 
 Because the test car was completely new, fuel economy was surprisingly disappointing, but the throttle response had a distinctive quality that only fuel injection can provide, and the results were very satisfying. The strength of the acceleration the instant the throttle is pressed is quite unlike that of a carbureted engine. Combined with the torque characteristics, it makes for relaxed, effortless driving in town and on mountain roads.
 
-With output being relatively modest, however, the rate at which the car gains speed at the upper end begins to fall off rather early. Even so, it would not be unreasonable to place the FI in the high-performance category for the 1.4-liter class, and it does not take an unduly long time to reach around 150km/h.
+With output being relatively modest, however, the rate at which the car accelerates at higher speeds falls off rather early. Even so, it would not be unreasonable to place the FI in the high-performance category for the 1.4-liter class, and it does not take an unduly long time to reach around 150km/h.
 
 Looking at the valve timing of the 145 FI, the intake valves open 5° before top dead center and close 30° after bottom dead center. The exhaust valves open 40° before bottom dead center and close 5° before top dead center.
 
@@ -132,7 +132,7 @@ This decisive approach to valve timing must contribute a great deal to stronger 
 
 The reduction in mechanical noise resulting from the change to water cooling is remarkable. Measures such as the use of a rubber timing belt are also effective, making the new engine exceptionally quiet. Vibration is slight throughout the entire engine-speed range, and the engine runs smoothly.
 
-The one disappointment is a somewhat pronounced booming noise, apparently caused mainly by the exhaust. Without this, the 145 Coupe would undoubtedly be among the quietest cars in the 1.4-liter class.
+The one disappointment is a somewhat pronounced booming noise, apparently coming from the exhaust system. Without this, the 145 Coupe would undoubtedly be among the quietest cars in the 1.4-liter class.
 
 The brakes are powerful, with a good relationship between pedal effort and braking effect.
 
@@ -144,11 +144,11 @@ Oguchi: “The smooth way the engine gains revs gives a stronger feeling of acce
 
 <b><u>Handling & Stability: Marked Improvement with Previous Peculiarities Corrected</b></u> <i>(Katsuzo Kageyama)</i>
 
-The upper edge of the dashboard is high, as are the door window sills, while the seats are low. As a result, sitting in the car gives the impression of being sunk deep into it. To make matters worse, the windshield wipers park in a high position, further restricting forward visibility, particularly close to the car. The coupe body style also limits visibility diagonally to the rear, and I frequently found this inconvenient during the test.
+The upper edge of the dashboard is high, as are the door window sills, while the seats are low. As a result, sitting in the car gives the impression of being sunk deep into it. To make matters worse, the windshield wipers park in a high position, further restricting forward visibility, particularly just ahead of the car. The coupe body style also limits visibility diagonally to the rear, and I frequently found this inconvenient during the test.
 
 The arrangement of the gauges, switches and controls makes them easy to operate, and once again I was impressed by this manufacturer's skill in interior design.
 
-There is one drawback, however. To clear the wheel housing, all three pedals have been pushed toward the left, and the spacing between them is narrow. For someone with wide feet like myself, this makes them difficult to operate, and I occasionally caught my shoe on an adjacent pedal. In connection with this, it is also worth pointing out that the presence of a center console, despite the car being FF, further restricts foot room and aggravates the already awkward pedal arrangement.
+There is one drawback, however. To clear the wheel housing, all three pedals have been pushed toward the left, and the spacing between them is narrow. For someone with wide feet like myself, this makes them difficult to operate, and I occasionally caught my shoe on the next pedal over. In connection with this, it is also worth pointing out that the presence of a center console, despite this being an FF car, further restricts foot room and aggravates the awkward pedal arrangement.
 
 My first impression on setting off was that the steering was quite heavy around the straight-ahead position. On the expressway, the small, constant steering corrections needed to maintain a straight course required unusually high effort. But the steering was not particularly heavy when turning the wheel through a larger angle, nor did the effort needed to hold the wheel during high-speed cornering seem excessive.
 
