@@ -168,19 +168,21 @@ Naturally, the car displays characteristic FF behavior, particularly the influen
 
 The 1300 Coupe has now been replaced by the 145 Coupe. The body is basically the same as before, with only minor changes to the lights, bumpers and other details, so unless you look carefully, you might not even realize that it is a new model.
 
-The engine, however, is completely different. Although its displacement is larger than that of the previous unit, the new water-cooled OHC engine is much more compact. The old engine was remarkably heavy despite having a die-cast block, and its air-cooled design required an enormous amount of space for the DDAC (Duo Dyna Air Cooling) noise-suppression system. For all the fuss the manufacturer made about it, there was very little to recommend it.
+The engine, however, is completely different. Although its displacement is larger than before, the new water-cooled OHC engine is much more compact. The old engine was incredibly heavy despite having a die-cast block, and its air-cooled design required an enormous amount of space for the DDAC (Duo Dyna Air Cooling) noise-suppression system. For all the fuss the manufacturer made about it, there was very little to recommend it.
 
 The Honda 145 uses an engine block shared with the Civic, resulting in a compact, well-integrated unit that is powerful and easy to use. The fuel-injection system is also very effective, providing smooth acceleration.
 
-The interior remains as overdecorated as ever. The black-and-white checked cloth seats make the cabin feel visually cramped, and the whole effect is far too self-conscious and in rather bad taste. The instrument panel is almost unchanged from the previous model, with enormous tachometer and speedometer dials directly ahead of the driver, set deep within cylindrical housings. At night, when the lights are switched on, their "fancy" green illumination glows like neon.
+The interior remains as overdecorated as ever. The black-and-white checked cloth seats make the cabin feel visually cramped, and the whole effect is far too self-conscious and in rather bad taste. 
 
-The center console, one of the most absurd features imaginable in an FF car, is still there. To blatantly take up valuable space just to provide a place for the radio and a few cassette tapes seems extraordinary. Perhaps there is some reason why even Honda, which has become markedly more mature lately, cannot bring itself to abandon this idea.
+The instrument panel is almost unchanged from the previous model, with enormous tachometer and speedometer dials directly ahead of the driver, set deep within cylindrical housings. At night, with the headlights switched on, their "fancy" green illumination glows like neon.
 
-The rear seat looks so small that I hesitated for some time before trying it. Once I did, however, I was surprised to find that it compares well with other coupes in this respect. Even so, I would ask to be spared the experience of sitting three across back there.
+The center console, one of the most absurd features one could image in an FF car, is still there. To blatantly take up valuable space just to provide a place for the radio and a few cassette tapes seems extraordinary. Perhaps there is some reason why even Honda, which has become markedly more mature lately, cannot bring itself to abandon this idea.
 
-Engine and tire noise, barely noticeable in the front seats, become quite intrusive in the rear. This apparently results from the air outlets in the rear quarter panels, which are positioned almost level with the rear passengers' ears and allow outside noise directly into the cabin.
+The rear seat looks so small that I hesitated for some time before trying it. Once I did, however, I was surprised to find that it compares well with those of other coupes. Even so, I would ask to be spared the experience of sitting three across back there.
 
-The suspension has also improved enormously, and the car now behaves itself on the road. Honda may object to my putting it that way, but the previous 1300 Coupe could not be described as a car whose suspension mechanism had been properly thought out and developed. It is only with the new 145 that Honda has finally got things right.
+Engine and tire noise, barely noticeable in the front seats, become quite intrusive in the rear. This is apparently due to the air outlets in the rear quarter panels, which are positioned almost level with the rear passengers' ears and allow outside noise directly into the cabin.
+
+The suspension has also improved enormously, and the car now behaves itself on the road. Honda may object to my putting it that way, but the previous 1300 Coupe could not be described as a car whose suspension mechanisms had been properly thought out and developed. It is only with the new 145 that Honda has finally gotten things right.
 
 That does not mean it is perfect, of course. Front-wheel-drive cars inevitably present certain difficult problems, and there is little that can be done about that. After all, engineers everywhere are struggling with them to a greater or lesser degree…
 
