@@ -194,17 +194,17 @@ Ishizu: “I'd like them to reconsider just how much more convenient the car wou
 
 <b><u>Safety: Improvements Beneath the Surface</b></u> <i>(Yasuhei Oguchi)</i>
 
-Although the revised Honda 145 Coupe has little that is strikingly new about its appearance, it gives the impression that the finishing touches have been put on the performance of the series. The fuel-injected 145 Coupe FI tested here clearly showed the improvements brought about by the model change. Particularly noticeable was the smooth way the engine picked up revs, overcoming the somewhat lackluster standing-start performance often associated with front-wheel-drive cars.
+Although the revised Honda 145 Coupe has little that is strikingly new about its appearance, it gives the impression that the finishing touches have been put on the series and its performance. The fuel-injected 145 Coupe FI tested here clearly showed the improvements brought about by the model change. Particularly noticeable was the smooth way the engine picked up revs, overcoming the somewhat lackluster standing-start performance often associated with front-wheel-drive cars.
 
-The handling, too, has much less of the frictional resistance felt in the early Honda 1300 Coupe, and the car has taken on a generally lighter, more responsive character. It now seems to have driving characteristics well suited to a coupe. Whereas the 1300 Coupe had a powerful, almost forceful character that encouraged the driver to push it hard, the 145 Coupe FI feels much more refined. 
+The handling, too, has much less of the frictional resistance felt in the early Honda 1300 Coupe, and the car has taken on a generally lighter, more responsive character. It now seems to have driving characteristics appropriate to a coupe. Whereas the 1300 Coupe had a powerful, almost forceful character that encouraged the driver to push it hard, the 145 Coupe FI feels much more refined. 
 
 If I were to relate this to safety, someone would probably ask how the connection could be demonstrated quantitatively, so I won't go quite that far. At the very least, however, there is no doubt that the car has been improved overall, allowing one to enjoy driving it more freely and with a comfortable margin of reserve performance.
 
 As for safety equipment, the main features include several that are already familiar: an impact-absorbing steering system with an offset steering shaft and cross joint; a tandem master cylinder with separate front and rear brake circuits; front disc brakes with a proportioning valve to help prevent skidding under heavy braking; and a monocoque body with increased rigidity. In short, the car is fully equipped.
 
-One point that bothered me while driving was the difficulty of judging exactly where the front of the car ended, partly because of the low seating position. The windshield wipers were also parked in a rather obstructive position.
+One point that bothered me while driving was the difficulty of judging exactly where the front of the car ended, partly because of the low seating position. The windshield wipers also park in a rather obstructive position.
 
-Recently, the emphasis of society's demands on the automobile has shifted markedly, from safety toward cleaner engines. Honda's recently announced CVCC engine has attracted considerable attention both in Japan and abroad. By using a lean air-fuel mixture and controlling combustion within the engine itself, without the use of a catalytic converter, it is said to be capable of comfortably meeting emissions standards that had previously been considered difficult to achieve.
+Recently, the focus of society's demands of the automobile has shifted from safety toward clean engines. Honda's recently announced CVCC engine has attracted considerable attention both in Japan and abroad. By using a lean air-fuel mixture and controlling combustion within the engine itself, without the use of a catalytic converter, it is said to be capable of comfortably meeting emissions standards that had previously been considered insurmountable.
 
 The concept and engineering have been widely praised as typical of Honda. 
 
@@ -216,7 +216,7 @@ As with safety, and particularly in the case of pollution control, these are not
 
 Asaoka: “The instrument lighting is attractive and rather 'fancy.' But isn't it a little too bright…?”
 
-Ikuuchi: “If they're going to spend money on things like the overhead console, I'd rather see it go toward safety measures.”</i>
+Ikuuchi: “I'd rather see the money spent on things like the overhead console go toward safety measures instead.”</i>
 
 <b><u>Economy: Fuel Economy Should Be Good in Practice, But…</b></u> <i>(Reiko Ikuuchi)</i>
 
@@ -232,7 +232,7 @@ The Coupe FI tested here costs 811,000 yen. This is a newly introduced model, re
 
 The FI is essentially a GL fitted with fuel injection, although there are several other differences. These include wire-type windshield wiper blades suited to high-speed driving, three-point seat belts, alloy trim along the lower portions of the doors, and wheel trims.
 
-So, the 100,000-yen price difference between the FI and GL cannot be attributed entirely to the fuel-injection system. Still, anyone wanting fuel injection must, in any event, purchase the model costing 100,000 yen more.
+So, the 100,000-yen price difference between the FI and GL cannot be attributed entirely to the fuel-injection system. In any case, anyone wanting fuel injection must purchase the model costing 100,000 yen more.
 
 By comparison, fuel injection adds 41,000 yen to the price of the Corona Hardtop 2000SL EFI, and 50,000 yen in the case of the Bluebird U1600 SSS-E. On the other hand, the fuel-injected Isuzu 117 Coupe ECGI costs 200,000 yen more.
 

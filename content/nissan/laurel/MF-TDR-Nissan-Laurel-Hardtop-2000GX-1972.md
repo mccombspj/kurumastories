@@ -10,7 +10,7 @@ title = "Nissan Laurel Hardtop 2000GX (1972)"
 
 
 
-weight = 3
+weight = 4
 
 
 
