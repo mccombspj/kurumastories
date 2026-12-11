@@ -8,7 +8,7 @@ title: "Welcome to Kuruma Stories"
 </p>
 
 <p style="text-align: center; font-size: 1.2rem; max-width: 1000px; margin: 0 auto 2rem auto;">
-The articles on this site were originally published in monthly magazines, offering perspectives on the cars, companies, and individual contributions that shaped the industry. Presented in translation, they are intended to offer a window into the original authors' perspectives and the social environment of the era, in their original context.
+The articles on this site were originally published in monthly magazines, offering perspectives on the cars, companies, and individual contributions that shaped the industry. They are presented in translation to offer a window into the original authors' perspectives and the social environment of the era, in their original context.
 
 </p>
 

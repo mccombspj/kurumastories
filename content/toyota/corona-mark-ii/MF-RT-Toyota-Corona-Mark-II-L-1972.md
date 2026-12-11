@@ -118,9 +118,9 @@ The engine itself is almost the same, but with the character of the Mark II in m
 
 <b>Akiyama:</b> Perhaps so.
 
-<b>Hirao:</b> In the interest of preventing danger, things have been arranged so that the button has to be pressed before the key can be removed, to prevent the steering from being locked while the car is moving. But I don't imagine that situation would arise very often in the first place. And even if it did, if someone intended to remove the key, the basic action would simply become “press the button and then pull,” so I don't think it does very much to prevent it. Suppose, for example, the key could not be removed until the speedometer had returned to zero. With that sort of automatic safeguard, you could prevent it positively.
+<b>Hirao:</b> In the interest of preventing danger, you've made it so that the button has to be pressed before the key can be removed, to prevent the steering from being locked while the car is moving. But I don't imagine that situation would arise very often in the first place. And even if it did, if someone intended to remove the key, the basic action would simply become “press the button and then pull,” so I don't think it does very much to prevent it. Suppose, for example, the key could not be removed until the speedometer had returned to zero. With that sort of automatic safeguard, you could prevent it positively.
 
-<b>Numazawa:</b> There are various ways of looking at it. As far as certainty and absolute effectiveness are concerned, I think you're quite right. But we do expect it to have some effect by introducing an additional step into the operation.
+<b>Numazawa:</b> There are different ways of looking at it. As far as certainty and absolute effectiveness are concerned, I think you're quite right. But we do expect it to have some effect by introducing an additional step into the operation.
 
 <b>Oguchi:</b> When you drive this car, it certainly makes you aware that removing the key while the car is moving is dangerous. There is an educational effect in making people ask why it has been designed this way.
 
@@ -136,7 +136,7 @@ The engine itself is almost the same, but with the character of the Mark II in m
 
 <b>Akiyama:</b> Basically, yes.
 
-<b>Hoshijima:</b> I prefer the sedan myself. Maybe that's because the styling of the previous model wasn't very good.
+<b>Hoshijima:</b> I prefer the sedan myself. Maybe that's because the styling of the previous model wasn't all that good.
 
 <b><u>A Useful Third Gear</b></u>
 

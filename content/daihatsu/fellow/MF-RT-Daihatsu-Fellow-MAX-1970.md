@@ -66,11 +66,11 @@ draft = false
 
 <b>Magazine:</b> We'd like to begin by asking about the aims of development for the Max.
 
-<b>Ono:</b> Demand for kei cars began to pick up again around the autumn of last year. I think one major reason is not simply that they offer various advantages under the regulations and in other respects, but that the cars themselves have become much, much better.
+<b>Ono:</b> Demand for kei cars began to pick up again around the autumn of last year. I think a major reason is that not only do they offer various advantages under the regulations and in other respects, but the cars themselves have gotten much, much better.
 
-The previous Fellow went on sale in November 1966, so it isn't really that old yet, but by today's standards there are nevertheless quite a few areas in which it falls short.
+The previous Fellow went on sale in November 1966, so it isn't really that old yet, but by today's standards there still are quite a few areas in which it falls short.
 
-One of the objectives in developing the Max, then, was to push toward the limits of what could be achieved in the kei-car class in areas such as performance, safety, passenger accommodation, and noise.
+So, one of the objectives in developing the Max was to push toward the limits of what could be achieved in the kei-car class in areas such as performance, safety, passenger accommodation, and noise.
 
 The second point was that our market research showed a very large proportion of kei-car users to be young people. We therefore developed the Max with the focus on this younger generation, which will form the core of Japan's motorization in the years ahead. So I think you can regard the Max not as a model change, but as an entirely new model.
 
