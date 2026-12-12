@@ -86,15 +86,15 @@ The front suspension is of the strut type, while at the rear we use semi-trailin
 
 Inside, depending on the model, the rear seat back is divided into two sections, which can be folded down to connect the passenger compartment with the luggage compartment. The rear parcel shelf can also be lifted upward, allowing luggage to be taken out through the passenger compartment.
 
-The engine is based on the ZM type, but the intake and exhaust systems, pistons, crankshaft, and other components have all been redesigned. Rated output is 33ps, and we guarantee 29ps even on a net basis. We have also fitted a particularly large radiator, so that cooling is accomplished almost entirely by natural airflow. When the coolant temperature rises above 90°C, an electric motor automatically switches on the fan.
+The engine is based on the ZM type, but the intake and exhaust systems, pistons, crankshaft, and other components have all been redesigned. Rated output is 33ps, and we guarantee 29ps even on a net basis. We have also fitted an especially large radiator, so that cooling is accomplished almost entirely by natural airflow. When the coolant temperature rises above 90°C, an electric motor automatically switches on the fan.
 
 We also make use of this cooling circuit for the heater. There is a secondary heater core inside the passenger compartment, and the electric fan is also used to boost the heater output.
 
 <b>Okazaki:</b> About the "Kamm tail"—the oil coming from the exhaust pipe gets all over the trunk lid. Couldn't you prevent that by changing the position of the tailpipe or something like that?
 
-<b>Shiraki:</b> That is certainly determined by the position and length of the exhaust tailpipe. And the higher the vehicle speed, the more readily the oil tends to be deposited there. But we have to work within the dimensional limits of the kei-car regulations, and we settled on that arrangement only after doing a considerable amount of testing. I don't think there's any problem with, for example, oil getting onto the rear window.
+<b>Shiraki:</b> That is certainly determined by the position and length of the exhaust tailpipe. And the higher the vehicle speed, the more easily the oil tends to be deposited there. But we have to work within the dimensional limits of the kei-car regulations, and we settled on that arrangement only after doing a considerable amount of testing. I don't think there's any problem with, for example, oil getting onto the rear window.
 
-<b>Hirao:</b> The real problem is that oil comes out of the tailpipe in the first place. That's one of the drawbacks of a two-stroke, after all—the way the end of the tailpipe is always wet.
+<b>Hirao:</b> The real problem is that oil comes out of the tailpipe in the first place. That's one of the drawbacks of a two-stroke, after all—the way the end of the tailpipe is always oily.
 
 <b><u>Styling Determined in the Wind Tunnel</b></u>
 

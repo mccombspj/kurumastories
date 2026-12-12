@@ -224,7 +224,7 @@ As for the number of turns, the Citroën SM has only two turns from lock to lock
 
 <b>Hirao:</b> The steering ratio of the Citroën SM is just under 10:1, isn't it? This is the way I look at it. In an emergency, an untrained person can turn the steering wheel about 120° on a moment's notice. That's about the average amount a person can turn it decisively when trying to avoid an obstacle. With a steering ratio of 10:1, that gives a road-wheel angle of about 12°. That is close to the point at which the tires develop their maximum side force, so the maximum yawing moment can be produced instantaneously. In that sense, the car's avoidance capability should be at its maximum. If we consider only the ability to avoid an obstacle suddenly, then for those reasons I think a steering ratio of around 10:1 is desirable.
 
-<b>Hoshijima:</b> I had always thought that once you got used to a car, even sudden avoidance maneuvers would be no problem. But with this Mark II....
+<b>Hoshijima:</b> I had always thought that once you got used to a car, even sudden avoidance maneuvers would be no problem. But with this Mark II...
 
 <b>Numazawa:</b> Cars such as the Vega and Gremlin have more than five turns from lock to lock, don't they? But considered as a whole, I think cars like that still work perfectly well as products.
 
