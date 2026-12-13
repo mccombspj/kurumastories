@@ -32,12 +32,6 @@ draft = false
 
 
 
-<b><u>Road testing the Bluebird U 2000GT-X Hardtop</b></u>
-
-
-
-
-
 Why anyone would go to the trouble of stretching the wheelbase simply to install the large, sleepy L20 six-cylinder engine is beyond our understanding. After covering 530km in the newly introduced Bluebird U 2000GT, just announced on 29 August, this was our honest first impression.
 
 As explained in detail in this month's New Models section, the new Bluebird U GT is based on the Bluebird U introduced in August 1971. Like the Skyline GT, its nose has been extended and an inline six squeezed into an engine bay originally designed for a four-cylinder engine.

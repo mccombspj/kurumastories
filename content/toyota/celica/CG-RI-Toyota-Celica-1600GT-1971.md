@@ -113,28 +113,6 @@ draft = false
 
 
 
-<b><u>Road testing the Toyota Celica 1600GT</b></u>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 The day after testing Toyota's new Carina 1600ST, I had the opportunity to spend a little over three hours driving the Celica GT, so I’ll share my impressions while keeping them brief. The Celica is a sporty two-door hardtop that shares its floorpan, suspension, and powertrain with the Carina. Its aim is clearly to be the Japanese counterpart to the specialty cars that have found success in America with the Mustang, and in Europe with the Capri.
 
 It features a smart long-nose, short-deck body shell, and Toyota’s idea is to enable users to create a semi–custom vehicle by combining four exterior variations, four engines, and no fewer than nine interior specifications. According to Toyota's PR, this is all made possible by a computer system that allows such combinations to be produced with short lead times and delivered directly to the customer, though further explanation remains somewhat vague and airy.

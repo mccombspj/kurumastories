@@ -18,8 +18,6 @@ draft = false
 
 <b><u>Comparison test: Toyota Celica GT vs. Mitsubishi Galant GTO MR</b></u>
 
-<b><u>Comparison test: Mitsubishi Galant GTO MR vs. Toyota Celica 1600GT</b></u>
-
 The Mitsubishi Galant GTO MR and Toyota Celica GT are remarkably similar cars, both in specification and character. Each is a five-seat sporting coupe aimed at essentially the same market, and both appeared at roughly the same time. Both are equipped with 1.6-liter DOHC engines and 5-speed gearboxes, while differences in external dimensions and weight are negligible.
 
 Structurally, both are thoroughly conventional designs. Each is a hardtop coupe with monocoque construction, based on the chassis of an existing mass-production sedan--the Galant AI/AII in the GTO's case, and the Carina in that of the Celica.

@@ -32,12 +32,6 @@ draft = false
 
 
 
-<b><u>Road testing the Nissan Bluebird 1600 Deluxe</b></u>
-
-
-
-
-
 The C/G test group has hoped to see a 1600cc single-carburetor model or a 4-speed floor-shift model added to the Bluebird series for some time. For an example of how successful such variations can be, one needs to look no further than Nissan's own Sunny: with the introduction of that car's so-called “Sports” model with 4-speed floor shift, it became not only far more lively than with the 3-speed column-shift, but also easier to drive. For those who felt that the 3-speed column-shifted Bluebird 1300 lacked spirit, but didn't want to drive something as hot as the 1600 SSS, a middle-ground specification with a single carburetor and 4-speed floor shift promised to be ideal. Therefore, although the newly released 1600 series might seem to have arrived a little late, it can be said to be an eagerly-awaited arrival. Before we get into the driving impressions, let's start by taking a look at the Bluebird "Dynamic Series" of 1600cc models as a whole.
 
 The newly established Dynamic Series consists only of four-doors, and includes the existing 1600 SSS, Deluxe, Standard, and Wagon. For those who want a 1600cc two-door, the subsequently announced Coupe (also available in both SSS and single-carburetor versions) is intended to meet that demand. In outline, the 1600 uses a detuned version of the SSS engine, and it was introduced in a slightly refined version of the 1300 body, positioning it between the SSS and the 1300 models. In December, the 1300 models began using the same revised body as the 1600, and a 4-speed floor shift became available. This has given the current Bluebird series a wide range of variations, from the 1300 up through the SSS coupe.

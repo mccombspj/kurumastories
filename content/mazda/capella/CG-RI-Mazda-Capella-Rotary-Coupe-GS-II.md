@@ -31,12 +31,6 @@ draft = false
 
 
 
-<b><u>Road testing the Mazda Capella Rotary Coupe GS II</b></u>
-
-
-
-
-
 Last March, the Mazda Capella underwent a minor change. An expanded "G Series" lineup, which added the availability of an automatic transmission, had already been introduced the previous October, and the existing models have now been updated to bring them into line with it. At the same time, the model variations were reorganized along the same lines as the Savanna and Grand Familia ranges. It was in this round of revisions that the Capella Rotary Coupe GS II--the top-grade model of the series (Tokyo delivery price: 920,000 yen), and the subject of this 800km test--made its appearance.
 
 Car Graphic purchased one of the earliest Capella Rotary Coupes immediately after the model’s introduction in May 1970, and until quite recently we used it extensively for long-distance, high-speed travel, covering some 50,000km. Looking back now, as documented in our monthly test reports, what stands out is the contrast between the car’s extraordinary performance and the repeated efforts we made to improve handling that remained extremely unrefined in character. We widened the wheel rims, changed tires, strengthened the dampers, and even fitted a smaller-diameter steering wheel in an effort to improve matters, even if only slightly.

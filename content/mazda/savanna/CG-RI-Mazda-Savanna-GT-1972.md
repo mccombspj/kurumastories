@@ -31,12 +31,6 @@ draft = false
 
 
 
-<b><u>Road testing the Savanna GT</b></u>
-
-
-
-
-
 Mazda's rotary-powered cars are more highly regarded overseas than they are at home, particularly in the United States, where exports have grown dramatically. (Combined exports of all rotary models recently exceeded 10,000 units per month.) Overseas, the Savanna is known as the RX-3, but unlike the domestic model, the American version replaces the 491cc × 2 engine with the Capella's 573cc × 2 12A unit.
 
 The new Savanna GT, introduced as the flagship of the Savanna range, can be regarded as the domestic version of the RX-3. Or, racing enthusiasts may find it easier to think of it as the production version of the works Savanna (573cc × 2, naturally), which has fought consistently thrilling battles in domestic touring-car racing, and has finally begun to challenge the Skyline GT-R's supremacy.

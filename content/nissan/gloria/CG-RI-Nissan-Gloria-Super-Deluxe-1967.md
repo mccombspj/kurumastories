@@ -62,8 +62,6 @@ draft = false
 
 
 
-<b><u>Road testing the Nissan Gloria Super Deluxe</b></u>
-
 The Nissan Gloria, as its name suggests, is the first production model to emerge from the joint development efforts of the Nissan and Prince engineering teams. The passenger-car range consists of three models (there are also two van versions). The most expensive is the five-seat Super Deluxe (1,110,000 yen), intended for the luxury owner-driver market, followed by the six-seat Super 6 (1,015,000 yen), aimed primarily at corporate users. Below these is the economy-model Gloria (755,000 yen), fitted with the Cedric's 2-liter four-cylinder OHV engine.
 
 <b><u>American-Style Interior</b></u>

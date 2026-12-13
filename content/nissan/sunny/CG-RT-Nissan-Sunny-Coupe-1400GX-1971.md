@@ -29,8 +29,6 @@ draft = false
 
 
 
-<b>Road testing the Nissan Sunny Excellent Coupe 1400GX</b>
-
 Our honest opinion, after testing the 1400GX, is that we find it hard to understand why the big, heavy engine from the Bluebird 1400 had to be installed in the Sunny. Certainly, straight-line performance has improved slightly, but it must also be said that the Sunny's greatest virtues, its excellent handling and well-judged balance, have been considerably spoiled.
 
 Let's begin by comparing the specs of the two cars. The 1400GX's engine is a SOHC 1428cc unit, compared to the 1200GX's OHV 1171cc. Their respective outputs are 95ps/6400rpm and 83ps/6400rpm, with 12.2kgm/4000rpm and 10.0kgm/4400rpm of torque. Vehicle weight is 820kg for the 1400GX and 705kg for the 1200GX, giving them respective power-to-weight ratios of 8.63kg/ps and 8.49kg/ps. 

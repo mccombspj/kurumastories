@@ -121,8 +121,6 @@ draft = false
 
 
 
-<b><u>Road testing the Toyota Corona Mark II L</b></u>
-
 The top model in the new Mark II series is the Mark II L, powered by the 1988cc six-cylinder SOHC engine used in the Crown. This model, too, is available as either a four-door sedan or a hardtop, and the car tested was a four-door sedan equipped with the Aisin-Warner automatic transmission. The Mark II L is, so to speak, the "gentleman's version," and accordingly, its six-cylinder engine is tuned for low-speed torque and quietness. With a single two-barrel carburetor and a compression ratio of 8.5, it develops 110ps/5600rpm and 16.0kgm/3600rpm.
 
 This engine is remarkably quiet, as illustrated by the fact that the loudest sound at idle is the electric clock on the console. (However, the clock's persistent <i>knock, knock, knock</i> sounded rather like a failed connecting rod bearing on first acquaintance, which was somewhat disconcerting.)

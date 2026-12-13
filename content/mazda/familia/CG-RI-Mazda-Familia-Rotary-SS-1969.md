@@ -29,8 +29,6 @@ draft = false
 
 
 
-<b><u>Road-testing the Mazda Familia Rotary SS</b></u>
-
 The Familia Rotary SS is a demonstration of the confidence Toyo Kogyo has in its aim of bringing the rotary engine into widespread everyday use. C/G has evaluated the rotary engine as a whole on several occasions and rated it highly.
 
 The engine in the Rotary SS (and in the lower-priced E-type version of the Rotary Coupe announced at the same time) is the same 2-rotor, 982cc, 100ps unit used in the Rotary Coupe, which has now been on the market for a year, installed here in the Familia 4-door sedan. The engine and its ancillaries are exactly the same, but the manufacturer currently offers a choice of 2-barrel and 4-barrel Solex-Stromberg carburetors at the same price. With the 2-barrel type, maximum torque falls slightly from 13.5kgm/3500rpm to 12.8kgm/3500rpm, but the test car was fitted with the same 4-barrel type as the Rotary Coupe.

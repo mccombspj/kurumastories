@@ -70,8 +70,6 @@ draft = false
 
 
 
-<b><u>Road testing the Mazda Luce Rotary Coupe</b></u>
-
 The third stage in Toyo Kogyo’s “Rotaryization” program, the Luce Rotary Coupe, was finally placed on sale on October 15. Prior to its public announcement, a press test drive was held over the Tokyo-Hakone route, and since this recently recovered C/G editor was able to participate, we would like to record a few brief impressions here.
 
 Before doing so, however, it is worth taking a quick look at the car’s specifications. As its name suggests, the Luce Rotary Coupe is a rotary-engined front-wheel-drive car. Although it bears the Luce name, there is in fact remarkably little that is shared between the sedan and coupe beyond certain body pressings.

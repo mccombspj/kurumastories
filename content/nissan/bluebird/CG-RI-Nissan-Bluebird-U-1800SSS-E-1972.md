@@ -32,12 +32,6 @@ draft = false
 
 
 
-<b><u>Road testing the Bluebird U 1800SSS-E and 1800SSS-L Hardtops</b></u>
-
-
-
-
-
 The Bluebird U (610 series), which was announced and released on August 10th, is positioned as a premium model above the existing 510 series (the coupe has been discontinued; only the sedan remains). In other words, its relationship to the 510 is similar to that between the Mark II and the Corona. The powertrain and other mechanical components are largely carried over from the 510 series, with minor improvements; it is in the body that the 610 has been completely redesigned.
 
 The lineup consists of a four-door sedan, two-door hardtop, wagon, and van, and the hardtop alone can be divided into six different variations depending on engine, interior, and exterior trim choices. Mechanically, the most noteworthy addition is the 1800 SSS-E, which is the first model to feature Bosch-built electronically controlled fuel injection. The 1800 SSS-E comes exclusively with the most luxurious trim package. For this test, we evaluated two models: the fuel-injected 1800 SSS-E hardtop (944,000 yen) and the carbureted 1800 SSS equipped with an automatic transmission (951,000 yen).

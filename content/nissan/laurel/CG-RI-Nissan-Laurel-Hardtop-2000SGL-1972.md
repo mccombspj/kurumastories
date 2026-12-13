@@ -63,18 +63,6 @@ draft = false
 
 
 
-<b><u>Road testing the Nissan Laurel 2000SGL</b></u>
-
-
-
-
-
-
-
-
-
-
-
 Until now, there had been virtually no substantial difference between the Laurel sedan and its hardtop derivative, apart from the exterior body pressings. With the complete model change in April of this year, however, the sedan has been given a conventional rigid rear axle suspended on semi-elliptic leaf springs. The hardtop retains its independent rear suspension with semi-trailing arms and coil springs.
 
 The four-door, five- or six-seat body is of unitary construction and is significantly larger than that of the previous Laurel. In terms of wheelbase and overall width, it now comes very close to the established 2-liter class (Cedric, Gloria, and Crown). The styling themes, too, are taken directly from the Cedric and Gloria.

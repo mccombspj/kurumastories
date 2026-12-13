@@ -62,8 +62,6 @@ draft = false
 
 
 
-<b><u>Road testing the Honda Life Step Van</b></u>
-
 Let us take another look at the light commercial vehicle. Even when one escapes the bustle of crowded cities for the countryside, Japan is a country of narrow lanes and farm roads once one has left the main highways. Kei cars, because of their small size prescribed by law, have firmly established themselves as a particularly useful type of vehicle in Japan's motorization. They are no longer merely crude little cars intended as stopgap transportation—as was once so often said of them—much less toys. There is genuine demand for cars that are kei cars, and nothing else. This may be partly due to economic considerations, such as favorable treatment under the vehicle inspection system and tax laws. But the biggest factor is their small size. They are good precisely because they are small.
 
 If smaller is better, then one possible approach is to consider just how small a vehicle can be made while still remaining practical as a means of transportation. In contrast to the kei cars of today, which have become so thoroughly passenger-car-like that they are virtually miniature family cars, this idea is beginning to be explored as a basis for a new kind of city runabout. C/G has also considered it, in a proposal to move beyond the conventional kei car (No. 122).

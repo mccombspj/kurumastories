@@ -31,12 +31,6 @@ draft = false
 
 
 
-<b><u>Road testing the Toyota Corona Mark II Hardtop GSL</b></u>
-
-
-
-
-
 Toyota's upper-middle-class Corona Mark II underwent a full model change only at the end of January, but two additional variants have since joined the range. One is the six-cylinder model equipped with twin SU carburetors (Road Impression in the October issue); the other is the GSL fitted with EFI ("Electronic Fuel Injection," a Bosch-manufactured electronically controlled fuel-injection system).
 
 With EFI, output and torque increase from the regular-fuel GSL's 115ps/6000rpm and 16.0kgm/4000rpm to 125ps/5600rpm and 17.0kgm/4000rpm. Even so, it seems likely that the main reason for adopting EFI was not so much the increase in power as the improvement of exhaust-emissions control.

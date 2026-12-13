@@ -58,9 +58,6 @@ draft = false
 
 
 
-
-<b><u>Road Testing the Subaru 360 Young SS</b></u>
-
 The sporty Young SS (385,000 yen), a new addition to the Subaru 360 series of light vehicles (which has been around for over a decade), was released at the end of November with an improved engine, suspension, and other features targeting younger generations of drivers.
 
 The engine's cylinder bores use a hard chrome aluminum alloy plating in place of the cast iron of the standard unit. Output is 36ps/7000rpm and maximum torque is 3.8kgm/6400rpm, a 44% increase over the standard unit, making its tuning comparable to that of a racing engine. It also boasts the lowest horsepower load of these four cars, at 11.8kg/ps. The engine's revving is incredibly smooth, and even slightly brisk driving around town will send the tach needle quickly past the yellow zone (from 6500rpm) and into the red zone at 7000rpm. While some lack of low-speed performance is unavoidable in a low-powered kei car, it's still perfectly usable in normal driving. However, the key to driving the SS is to keep the engine speed above 3000rpm. 

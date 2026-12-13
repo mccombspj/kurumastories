@@ -60,8 +60,6 @@ draft = false
 
 
 
-<b><u>Road testing the Subaru Leone Coupe 1400GSR</b></u>
-
 The Subaru Leone Coupe is more than a simple two-door adaptation of the current FF-1 sedan. Significant changes have been made to both the engine and chassis, and from behind the wheel it gives the impression of being an entirely different car. As with the 1300G sedan, the Leone 1400 engine is available in two states of tune. The sporting versions are the GS and GSR, the latter of which comes standard with radial tires and servo-assisted brakes. Priced at 719,000 yen, 25,000 yen more than the GS, the GSR is the model we tested this time.
 
 Once on the road, one immediately notices the 1361cc flat-four engine's remarkable flexibility. This unit is derived from the previous version, but its bore has been increased by 3mm. Until now, the engines in Subaru's sports models have had an extreme high-speed character, with little torque to speak of below 3500rpm; this trait demanded frequent downshifts into low gear even when driving at moderate speeds. The Leone GSR's output is 93ps at 6800rpm, the same figure as the 1300G SS, but torque has increased from 10.5kgm at 5000rpm to 11.0kgm at 4800rpm. This 0.5kgm gain appears modest on paper, but the result is a complete change in the engine's character.

@@ -59,18 +59,6 @@ draft = false
 
 
 
-<b><u>Road testing the Isuzu 117 Coupe EC</b></u>
-
-
-
-
-
-
-
-
-
-
-
 The Isuzu 117 Coupe, which combines a flowing Giugiaro-designed coupe body with Isuzu's well-regarded 1.6-liter DOHC engine, first appeared in a form producing 120ps at 6400rpm with twin Solex carburetors. In the autumn of 1970, however, two further variants were added to the range: the EC and the 1800. The EC enhances the 1.6-liter DOHC engine with the fitment of a Bosch-patented electronically controlled fuel-injection system, while the 1800 is a model aimed towards a broader audience, powered by a 1.8-liter SOHC engine with twin SU carburetors, producing 115ps at 5800rpm. Prices are 1.47 million yen for the 1800, 1.67 million yen for the carbureted 1.6-liter model, and 1.87 million yen for the 1.6-liter EC. The car tested this time, over three days at Yatabe and elsewhere, was the fuel-injected 117 Coupe EC.
 
 Fuel injection can be said to have several advantages, but the most important one lies in the fact that the quantity of fuel injected is precisely measured by means of electronics. Strictly speaking, it would be more accurate to say that injection time is controlled, since it is the opening duration of the injector nozzle that varies. This makes it easier to control exhaust emissions without sacrificing performance. Other benefits include increased output due to the absence of the flow restriction inherent in a carburetor venturi, the convenience of an automatic choke, and simpler routine maintenance.

@@ -61,8 +61,6 @@ draft = false
 
 
 
-<b><u>Road Testing the Honda N360TS</b></u>
-
 With performance comparable to that of cars in the 1-liter class and a spacious interior, the Honda N360 greatly changed both the image and the significance of the kei car. In the roughly two and a half years since its introduction, the N360 range has grown to include numerous variations, among them the S, M and G types and an automatic model. The latest addition to this N family is the T series.
 
 The T is, so to speak, the sporting model. In addition to two Keihin variable-venturi carburetors, the cylinder head has been modified with separate intake ports and a higher compression ratio, while the valve springs and crankshaft have also been strengthened. As a result, output from the air-cooled, four-stroke, two-cylinder SOHC 354cc engine has risen from the standard 31ps to 36ps/9000rpm. Maximum torque has also increased to 3.2mkg, delivered at the unusually high speed of 7000rpm.

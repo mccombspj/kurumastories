@@ -57,18 +57,6 @@ draft = false
 
 
 
-<b><u>Road testing the Toyota Carina 1600ST</b></u>
-
-
-
-
-
-
-
-
-
-
-
 The Toyota Carina (named after the constellation Carina) was first shown to the public at the Tokyo Motor Show in the fall of 1970, and went on sale on December 1. It is a semi-fastback five-seat sedan closer in exterior dimensions to the Corona 1500/1700 than to the Corolla. Three engines are offered: the 1407cc OHV unit shared with the Corolla 1400, with a crossflow cylinder head and an output of 86ps; a 1588cc version created by enlarging the bore, producing 100ps; and a twin-carburetor version of the latter developing 105ps. There is also a wide choice of transmissions: a 3-speed column shift, a 4-speed floor shift, and, on the 1600cc models, even a 5-speed. This is one of the Carina’s major attractions. The suspension is unlike that of any previous model. At the front is a conventional MacPherson-strut arrangement, while the rear uses a layout basically similar to that of the Crown, with a rigid axle located by four links and a Panhard rod and supported by coil springs. Both two- and four-door bodies are available, with prices ranging from 509,000 yen for the 1400 Standard with 3-speed column shift to 720,000 yen for the four-door 1600ST with twin carburetors and 5-speed.
 
 For our brief road impression of approximately 300km, including some basic measurements at the Murayama test course, we chose the highest-performance model in the Carina range, the 1600 ST (Sport Touring) two-door with five-speed gearbox (TA12-MS, priced at 700,000 yen). A glance at the specifications reveals nothing particularly noteworthy apart from the 5-speed gearbox, and seeing the actual car, one could only admire, as always, the almost unbelievable thoroughness of the interior finish for a car at this price, and the completeness of its equipment. But then comes the surprise. The pleasant discovery, felt immediately upon driving away, was that the Carina exhibits a quality we had sought but not found in any previous Toyota. Put simply, the Carina speaks to its driver in the same idiom as a good European sports sedan.

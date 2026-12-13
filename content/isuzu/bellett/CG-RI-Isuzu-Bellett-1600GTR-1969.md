@@ -59,14 +59,6 @@ draft = false
 
 
 
-<b><u>Road testing the Isuzu Bellett 1600GTR</b></u>
-
-
-
-
-
-
-
 When Paul Frere visited Japan, he remarked that among the domestic cars he had driven, his favorite was the Isuzu Bellett 1600GT with its low and stiff suspension tuning. He further suggested that the Isuzu Bellett GTX, which had been competing in races with the twin-cam engine from the Isuzu 117 Coupe, ought to be placed into production. Evidently the manufacturer had already been thinking along similar lines, for the result appeared almost immediately as the Isuzu Bellett 1600GTR tested here, priced in Tokyo at 1.16 million yen.
 
 To outline the GTR, it combines the body of the 1600GT–equipped with radial tires and suspension lowered and stiffened to a specification similar to that of the former Stage I sports kit (intended for gymkhana)–with the 1600cc DOHC four-cylinder engine from the 117 Coupe. 

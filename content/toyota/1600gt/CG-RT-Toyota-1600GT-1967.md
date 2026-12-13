@@ -30,9 +30,6 @@ draft = false
 
 
 
-<b><u>Road testing the Toyota 1600GT</b></u>
-
-
 For this test, we covered a total of approximately 800km in both the standard 4-speed model (1600GT4) and the optional 5-speed (GT5). The GT5 we tested was one of the very earliest production cars, while the GT4 was of the latest specification, so there were a number of detail differences between the two cars besides their gearboxes. We shall return to these later, but to give the conclusion first, each gearbox has its advantages and disadvantages. For ordinary use mainly in city driving, the GT4 is more suitable, while the sporting driver will probably choose the GT5 even at the cost of some inconvenience.
 
 The 1600GT (internal designation RT55, or RT55-M with the 5-speed gearbox) is, of course, essentially a Corona Hardtop 1600S (RT51) equipped with a 110ps DOHC engine and strengthened suspension. So, in this report, we will omit the points that overlap with the 1600S as much as possible, and concentrate on the features unique to the 1600GT.

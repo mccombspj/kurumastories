@@ -121,10 +121,6 @@ draft = false
 
 
 
-<b><u>Road testing the Toyota Corona Mark II Hardtop GSS</b></u>
-
-
-
 In the April issue we published a report on the Corona Mark II 2000 GSS covering brief performance measurements at the Murayama Test Course along with handling tests on the winding roads of Okutama. This time we brought the car to the Yatabe Test Course to measure its maximum speed and its standing-start acceleration over both time and distance. We also brought three other cars to Yatabe: the BMW 2002tii, Toyota Corolla Levin 1600, and Mazda Capella GS-II. As a result, four cars in the "190km/h catalog top speed" class ended up gathered there together.
 
 Of the four, the Mark II GSS boasts the highest engine output, but at the same time it carries the handicap of pulling along the largest body and the greatest weight.

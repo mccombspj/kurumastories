@@ -121,8 +121,6 @@ draft = false
 
 
 
-<b><u>Road testing the Toyota Corona Mark II Hardtop GSS</b></u>
-
 The hottest version of the Mark II lineup, the Hardtop GSS equipped with the DOHC engine and 5-speed gearbox, has grown to 1968cc as part of the full model change. The increase in output, however, is modest, rising only from the previous 140ps/6400rpm to 145ps/6400rpm. Torque, on the other hand, has increased by 1.0kgm to 18.0kgm/5200rpm. As before, this high-compression (9.4:1) version is intended for premium-grade gasoline, but a regular-fuel specification (8.5:1) has now been added to the range. Its output and torque are 140ps/6400rpm and 17.2kgm/4800rpm respectively. Our test car was the high-compression 145ps version, finished in Metallic Dark Green, one of six available body colors.
 
 Anyone familiar with the previous GSS will immediately notice the improved feel of the new 5-speed gearbox. It is an entirely new design equipped with Porsche-type servo synchromesh. Whereas the old transmission could feel somewhat awkward in operation, the new one shifts much more smoothly. Our test car had covered only about 1,000km, so there was still a slight resistance in its action, but it should become lighter with use. The fore-and-aft movement of the gear lever is, however, longer than before.

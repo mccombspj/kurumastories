@@ -231,38 +231,6 @@ draft = false
 
 
 
-<b><u>Road testing the Mitsubishi Lancer 1600GSR</b></u>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Just after we had fully enjoyed testing the Works Rally Lancer for our Road Test (see the August issue), Mitsubishi released a hot twin-carb Lancer onto the market. Without delay, we contacted Mitsubishi and arranged to borrow a pale metallic green Lancer 1600GSR. 
 
 In an era flooded with over-decorated domestic cars, the Lancer’s neat, understated bodywork is immediately refreshing. Against the early-autumn landscapes of Izu and Hakone, the Lancer fits perfectly; it is light and sprightly, reminiscent of an Escort in its agility.
@@ -271,7 +239,7 @@ The GSR’s body is under 4m in overall length, and weighs only 825kg. In contra
 
 The combination of this engine, which develops strong torque across a wide rev range, with a 5-speed gearbox with appropriate ratios (shared with the Lancer SL-5 and GSL) and a shortened final drive (from 3.89 to 4.22) yields especially impressive performance.
 
-By engaging the light clutch gently around 2000rpm and shifting up repeatedly at 4000rpm, you can quickly pull away from the flow of traffic. However, if you try to extract maximum acceleration by releasing the clutch abruptly around 5000rpm, the rigid rear axle will go wild. The red zone on the tachometer begins at 6000rpm, below the maximum output speed of 6700rpm, but there is no shortage of power even during rapid acceleration. 
+By engaging the light clutch gently around 2000rpm and shifting up repeatedly at 4000rpm, you can quickly pull away from the flow of traffic. However, if you try to extract maximum acceleration by releasing the clutch abruptly around 5000rpm, the rigid rear axle goes wild. The red zone on the tachometer begins at 6000rpm, below the maximum output speed of 6700rpm, but there is no shortage of power even during rapid acceleration. 
 
 The engine is smooth and quick to rev, and while the needle on the tachometer rises energetically, there is no need to push it past 6000rpm. After a quick shift, you immediately re-enter the power band and get instant, powerful acceleration. In fact, even on a gentle uphill in third gear, full throttle can produce momentary wheelspin.
 

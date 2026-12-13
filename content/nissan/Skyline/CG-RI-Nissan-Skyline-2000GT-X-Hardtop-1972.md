@@ -17,9 +17,6 @@ draft = false
 <b>Author:</b> "C/G Test Group" (uncredited)
 
 
-<b><u>Road testing the Skyline 2000GT-X Hardtop</b></u>
-
-
 The flagship of Nissan's money-making Skyline range—aside from the GT-R, which has an altogether different character—is now the Hardtop 2000GT-X, introduced to the lineup in the autumn of 1971. More recently, a GT-X version of the 2000GT sedan has also been added to the lineup.
 
 The GT-X uses a lightly tuned version of the 1998cc six-cylinder engine, retaining the same compression ratio but adding twin SU carburetors. It also comes standard with a car stereo and seats trimmed partly in tricot fabric. For the first time in the Skyline series, buyers can also specify a 5-speed gearbox with Porsche-type synchromesh (a 40,000 yen option). Tokyo prices are 993,000 yen for the Hardtop and 935,000 yen for the sedan—98,000 and 75,000 yen more, respectively, than the standard GT. A 3-speed automatic transmission is also available as a 55,000 yen option.

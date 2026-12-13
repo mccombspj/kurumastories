@@ -58,8 +58,6 @@ draft = false
 
 
 
-<b><u>Road-testing the Toyota Publica 1200SR</b></u>
-
 Over the past six months, C/G has tested three versions each of the Publica and Sunny. This is partly because new models appear so frequently, but more importantly, because these least expensive offerings from the two major manufacturers—particularly their sporting models—provide the most performance at the lowest cost, and have won the support of a broad range of buyers (by no means limited to young people) as basic transportation for the enthusiast.
 
 Limiting the discussion to the Publica, in C/G No. 112 we comparison-tested the previous 1200SL against the Sunny 1200GX, and in No. 113 we conducted a supplementary test of the improved 1200SL. This time we tested the 1200SR, announced on March 16, under a variety of road conditions, including at Yatabe.

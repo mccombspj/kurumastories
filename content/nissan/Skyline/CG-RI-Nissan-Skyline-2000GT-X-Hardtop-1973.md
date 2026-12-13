@@ -17,9 +17,6 @@ draft = false
 <b>Author:</b> "C/G Test Group" (uncredited)
 
 
-<b><u>Road testing the Skyline 2000GT-X Hardtop</b></u>
-
-
 Nissan's flagship Skyline series underwent a full model change last September to arrive at its current form. This time, from among its many variations, we chose the Hardtop 2000GT-X with automatic transmission and tested it over approximately 600km. The so-called “Ska-G” is said to be a favorite among many affluent domestic-car buyers, and of the models in the new series, the most popular seems to be the Hardtop 2000GT-X with 5-speed gearbox, the "hottest" version—at least on paper.
 
 And yet, as suggested by its large and somewhat heavy body, comfortable interior, rather "sleepy" 6-cylinder engine, long 2610mm wheelbase, and four-wheel independent suspension, this car is basically a cruiser intended for comfortable long-distance touring. For this purpose, an automatic transmission should have significant advantages. Our test car was luxuriously equipped, with the 130ps twin-SU engine and the “X” specification—including cloth-covered seats, cassette stereo, power windows, and overhead console—as well as a JATCO 3-speed automatic transmission and optional air conditioning. Its Tokyo price is 1.21 million yen.

@@ -31,12 +31,6 @@ draft = false
 
 
 
-<b><u>Road testing the Savanna GS II</b></u>
-
-
-
-
-
 Over the past three years, C/G has purchased two of Toyo Kogyo's rotary-engined models and used them continuously as staff cars. In July 1969, we purchased a Familia Rotary Coupe as soon as it went on sale, drove it for 47,000km over the course of two years, and then replaced it with a Capella. During the one year and two months since, the Capella has covered a further 43,000km. After a combined total of 90,000km of demanding everyday use with these two cars, our confidence in Toyo Kogyo's rotary engine has become absolute.
 
 So, when we tested the new Savanna, neither its outstanding performance nor its quietness surprised us at all. What made a much stronger impression on us was its handling, which is a dramatic improvement.
