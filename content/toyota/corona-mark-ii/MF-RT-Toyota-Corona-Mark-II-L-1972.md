@@ -234,7 +234,7 @@ As for the number of turns, the Citroën SM has only two turns from lock to lock
 
 <b>Numazawa:</b> The power steering has a ratio of 19.29. The manual steering has a variable ratio of 20-23.5, with the ratio around the center set at about 20, roughly the same as the power steering.
 
-<b>Okazaki:</b> Of all the Mark II variations, I liked this power steering best. The reason is that with the manual steering, no matter how hard I tried, I was always behind the car. Somehow it simply wouldn't follow the line I was expecting. It was a very strange experience. (laughs)
+<b>Okazaki:</b> Of all the Mark II variations, I liked this power steering best. The reason is that with the manual steering, no matter how hard I tried, my inputs were always behind the car. Somehow it simply wouldn't follow the line I was expecting. It was a very strange experience. (laughs)
 
 <b>Hirao:</b> I wonder why. I could understand it if that happened with the power steering.
 
@@ -248,15 +248,15 @@ As for the number of turns, the Citroën SM has only two turns from lock to lock
 
 <b>Hoshijima:</b> The return is extremely slow. When you turn the wheel and then let go of it, it feels as though the car would just go on describing the same circle.
 
-<b>Oguchi:</b> That's not at high speed, but at very low speeds when a large steering angle is being used. I noticed it too, and my feeling was that this was quite different from the cars we're accustomed to.
+<b>Oguchi:</b> That's not at high speed, but at very low speeds when a large steering angle is being used. I noticed it too, and my feeling was that this was quite different from the cars we're used to.
 
 <b>Hirao:</b> With a large steering ratio, self-return becomes extremely important.
 
 <b><u>Four-Link Rear Suspension</b></u>
 
-<b>Magazine:</b> Does the combination of wishbones at the front and a four-link rear suspension tend to produce increasing understeer as lateral acceleration rises? The Celica is like that too, isn't it?
+<b>Magazine:</b> Does the combination of wishbones at the front and a four-link rear suspension tend to produce increasing understeer as lateral acceleration rises? The Celica is like that, isn't it?
 
-<b>Hoshijima:</b> It does feel as though the understeer is fairly strong. With the previous model, if you eased off the accelerator partway through a corner, there was a feeling that the understeer would stop increasing. This time, I initially thought it might be because of the longer wheelbase, but there doesn't seem to be any such change—the understeer seems to remain strong.
+<b>Hoshijima:</b> It does feel as though the understeer is quite strong. With the previous model, if you eased off the accelerator partway through a corner, there was a feeling that the understeer would stop increasing. This time, I initially thought it might be because of the longer wheelbase, but there doesn't seem to be any such change—the understeer seems to remain strong.
 
 <b>Numazawa:</b> As for the degree of understeer, our own assessment within the company is that it is about average, or perhaps slightly on the strong side.
 
