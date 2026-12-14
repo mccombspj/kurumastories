@@ -53,7 +53,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> June 1972<br>
-<b>Authors (Roundtable):</b> Yoshio Nakamura, Ryozo Mabuchi, Osamu Hirao, Yasuhei Oguchi, Hiroshi Okazaki, Katsuzo Kageyama, Kenji Higuchi, Tomoaki Yoshioka, Hiroshi Hoshijima, Taizo Tateishi, Teruhisa Oki, Kunitaka Furutani, Masahide Sano, Kenzaburo Ishikawa, Toshihide Hirata, Hiroshi Sase, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Honda Motor Co]</i> Yoshio Nakamura, Ryozo Mabuchi, Tomoaki Yoshioka, Teruhisa Oki, Hiroshi Sase; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Yasuhei Oguchi, Katsuzo Kageyama, Kenji Higuchi, Taizo Tateishi, Kunitaka Furutani, Masahide Sano, Kenzaburo Ishikawa, Toshihide Hirata; <i>[Automotive Journalists]</i> Hiroshi Okazaki, Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 
 

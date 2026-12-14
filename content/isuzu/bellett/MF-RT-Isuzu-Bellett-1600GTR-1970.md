@@ -25,13 +25,13 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> March 1970<br>
-<b>Authors (Roundtable):</b> Yozo Shimizu, Osamu Hirao, Ichiro Oka, Ren Ueda, Mineo Yamamoto, Hiroshi Toishi, Hiroshi Hoshijima, Hiroshi Okazaki, Kiyoshi Suzuki, Akio Miyamoto, Kunitaka Furutani, Masahide Sano, Katsuji Takanami, Taizo Tateishi, Atsushi Watari, Ichiro Kaneshige, Kenji Higuchi, Kenzaburo Ishikawa, Zo Doi, Kenichi Noguchi, Toshihide Hirata, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Isuzu Motors]</i> Yozo Shimizu, Ichiro Oka, Ren Ueda, Hiroshi Toishi, Kiyoshi Suzuki, Katsuji Takanami, Ichiro Kaneshige, Kenichi Noguchi; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Mineo Yamamoto, Akio Miyamoto, Kunitaka Furutani, Masahide Sano, Taizo Tateishi, Atsushi Watari, Kenji Higuchi, Kenzaburo Ishikawa, Zo Doi, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Hiroshi Okazaki, Motor Fan Editorial Staff (uncredited)
 
 
 
 <b><u>Aiming for a High-Performance Car</b></u>
 
-<b>Magazine:</b> To begin, could we ask Mr. Shimizu to tell us about the development aims behind the Bellett 1600GTR?
+<b>Magazine:</b> To get started, could we ask Mr. Shimizu to tell us about the development aims behind the Bellett 1600GTR?
 
 <b>Shimizu:</b> We introduced this car in the autumn, but there were some strong opinions at the time that a car like this would not sell very well. However, once we put it on sale, we received an unexpectedly favorable response from young people, and we now feel it was worthwhile bringing it to market.
 

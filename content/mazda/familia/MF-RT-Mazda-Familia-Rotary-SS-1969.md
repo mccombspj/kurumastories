@@ -25,7 +25,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> October 1969<br>
-<b>Authors (Roundtable):</b> Yasuhisa Minawagawa, Moriyuki Watanabe, Kenichi Yamamoto, Osamu Hirao, Kenji Higuchi, Kunitaka Furutani, Toshio Takada, Atsushi Watari, Taizo Tateishi, Fumihiko Arakawa, Akio Miyamoto, Yasuhei Oguchi, Masahide Sano, Takashi Kuroda, Minoru Onda, Zo Doi, Tadashi Okada, Kenzaburo Ishikawa, Toshihide Hirata, Takashi Mitsunari, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyo Kogyo Co]</i> Yasuhisa Minawagawa, Moriyuki Watanabe, Kenichi Yamamoto, Toshio Takada, Fumihiko Arakawa, Takashi Kuroda, Tadashi Okada, Takashi Mitsunari; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Kenji Higuchi, Kunitaka Furutani, Atsushi Watari, Taizo Tateishi, Akio Miyamoto, Yasuhei Oguchi, Masahide Sano, Minoru Onda, Zo Doi, Kenzaburo Ishikawa, Toshihide Hirata, <i>[Automotive Journalists]</i> Motor Fan Editorial Staff (uncredited)
 
 
 
@@ -205,7 +205,7 @@ We also drove on poor surfaces; ride comfort is good. Still, given the level of 
 
 <b>Watanabe:</b> That is a sore point.
 
-<b>Arakawa:</b> The <i>"kuu"</i> sound may indeed be resonance, though the exhaust note may also play a part. Of course, if one is accustomed to driving high-level cars, even slight noises tend to stand out.
+<b>Arakawa:</b> The <i>"kuu"</i> sound may indeed be resonance, though the exhaust note may also play a part. Of course, if one is used to driving high-level cars, even slight noises tend to stand out.
 
 <b>Watanabe:</b> Gear noise becomes particularly difficult with a floor shift. In the past, column shifts were common, and sound insulation was comparatively easy. With a floor shift, the lever rises directly from the gearbox into the cabin, without a steel plate or similar barrier in between. How to insulate that effectively is quite a serious problem.
 

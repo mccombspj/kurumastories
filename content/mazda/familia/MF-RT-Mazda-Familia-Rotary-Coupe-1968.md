@@ -25,7 +25,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> September 1968<br>
-<b>Authors (roundtable):</b> Yasuhisa Minagawa, Kenichi Yamamoto, Kazuo Kumabe, Osamu Hirao, Kenji Higuchi, Moriyuki Watanabe, Akio Miyamoto, Shozo Karasuda, Kenzaburo Ishikawa, Yoshio Akutsu, Yasuhei Oguchi, Kazufumi Sakashita, Masaichi Kondo, Minoru Onda, Hiroyuki Kaji, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyo Kogyo Co]</i> Yasuhisa Minagawa, Kenichi Yamamoto, Moriyuki Watanabe, Shozo Karasuda, Kazufumi Sakashita, Hiroyuki Kaji; <i>[Engineering Faculty & Specialists]</i> Kazuo Kumabe, Osamu Hirao, Kenji Higuchi, Akio Miyamoto, Kenzaburo Ishikawa, Yoshio Akutsu, Yasuhei Oguchi, Masaichi Kondo, Minoru Onda; <i>[Automotive Journalists]</i> Motor Fan Editorial Staff (uncredited)
 
 
 

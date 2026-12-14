@@ -25,7 +25,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> August 1972<br>
-<b>Authors (Roundtable):</b> Moriyuki Watanabe, Osamu Hirao, Masaru Mitsuyama, Eizo Ikeda, Kenji Higuchi, Atsushi Watari, Hiroshi Okazaki, Jun Narue, Kyoichi Yamaguchi, Muneo Kishimoto, Taiji Oda, Kunitaka Furutani, Hiroshi Hoshijima, Fumihiko Arakawa, Taizo Tateishi, Takeshi Toba, Sei Shindo, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyo Kogyo Co]</i> Moriyuki Watanabe, Masaru Mitsuyama, Muneo Kishimoto, Taiji Oda, Fumihiko Arakawa, Sei Shindo; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Kenji Higuchi, Atsushi Watari, Kunitaka Furutani, Taizo Tateishi, Takeshi Toba, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Eizo Ikeda, Hiroshi Okazaki, Jun Narue, Kyoichi Yamaguchi, Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 
 

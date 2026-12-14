@@ -51,7 +51,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> April 1969<br>
-<b>Authors (roundtable):</b> Nobumichi Yokota, Kenji Higuchi, Osamu Hirao, Masaichi Kondo, Atsushi Watari, Kenichi Yamashiro, Kazuo Kumabe, Hiroshi Ikeda, Mineo Yamamoto, Kazufumi Sakashita, Nobuo Shibata, Yasuhei Oguchi, Shoichi Nishiyama, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyo Kogyo Co]</i> Nobumichi Yokota, Kenichi Yamashiro, Hiroshi Ikeda, Kazufumi Sakashita; <i>[Engineering Faculty & Specialists]</i> Kenji Higuchi, Osamu Hirao, Masaichi Kondo, Atsushi Watari, Kazuo Kumabe, Mineo Yamamoto, Nobuo Shibata, Yasuhei Oguchi, Shoichi Nishiyama, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Motor Fan Editorial Staff (uncredited)
 
 
 

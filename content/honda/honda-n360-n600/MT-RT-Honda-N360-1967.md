@@ -51,14 +51,12 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> June 1967<br>
-<b>Authors (Roundtable):</b> Yoshio Nakamura, Osamu Hirao, Hiroshi Hayano, Atsushi Watari, Kenji Higuchi, Kiyoshi Mori, Masaichi Kondo, Minoru Onda, Hisashi Tamai, Kazuo Kumabe, Yasuhei Oguchi, Nagao Yoshida, Taizo Tateishi, Kenzaburo Ishikawa, Toshihide Hirata, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Honda Motor Co]</i> Yoshio Nakamura, Hiroshi Hayano, Kiyoshi Mori, Hisashi Tamai, Nagao Yoshida; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Atsushi Watari, Kenji Higuchi, Masaichi Kondo, Minoru Onda, Kazuo Kumabe, Yasuhei Oguchi, Taizo Tateishi, Kenzaburo Ishikawa, Toshihide Hirata; <i>[Automotive Journalists]</i> Motor Fan Editorial Staff (uncredited)
 
 
 
 
 
-
-=
 
 
 <b><u>Emphasis in the Design Was on Passenger Space</b></u>

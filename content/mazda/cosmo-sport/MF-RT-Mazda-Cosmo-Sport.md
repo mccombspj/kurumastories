@@ -25,7 +25,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> August 1967<br>
-<b>Authors (Roundtable):</b> Kenichi Yamamoto, Moriyuki Watanabe, Osamu Hirao, Masaichi Kondo, Kazuo Kumabe, Atsushi Watari, Kenji Higuchi, Kazuo Takada, Akio Miyamoto, Yasuhisa Minagawa, Saburo Araki, Yasuhei Oguchi, Mineo Yamamoto, Toshihide Hirata, Masataka Matsui, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyo Kogyo Co]</i> Kenichi Yamamoto, Moriyuki Watanabe, Kazuo Takada, Yasuhisa Minagawa, Saburo Araki, Masataka Matsui; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Masaichi Kondo, Kazuo Kumabe, Atsushi Watari, Kenji Higuchi, Akio Miyamoto, Yasuhei Oguchi, Mineo Yamamoto, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Motor Fan Editorial Staff (uncredited)
 
 
 

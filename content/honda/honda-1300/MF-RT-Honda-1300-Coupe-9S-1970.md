@@ -53,7 +53,7 @@ draft = false
 **Publication:** Motor Fan<br>
 **Format:** Road Test<br>
 **Date:** July 1970<br>
-**Author:** Ryozo Mabuchi, Torao Hattori, Akiro Irikoshi, Osamu Hirao, Kenji Higuchi, Hiroshi Okazaki, Atsushi Watari, Hiroshi Hoshijima, Kunitaka Furutani, Taizo Tateishi, Masahide Sano, Yasuhei Oguchi, Yasushi Saito, Kiyoshi Mori, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+**Roundtable Participants:** <i>[Honda Motor Co]</i> Ryozo Mabuchi, Torao Hattori, Akiro Irikoshi, Kiyoshi Mori; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Kenji Higuchi, Atsushi Watari, Kunitaka Furutani, Taizo Tateishi, Masahide Sano, Yasuhei Oguchi, Yasushi Saito, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Okazaki, Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 
 

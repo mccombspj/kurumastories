@@ -49,7 +49,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> January 1971<br>
-<b>Author (Roundtable):</b> Sadao Kobayashi, Masakatsu Suzuki, Osamu Hirao, Yasutaka Toyoshima, Hiroshi Hoshijima, Kimiaki Uesuna, Kenji Higuchi, Yutaka Nakamura, Chiaki Moriya, Hiroshi Okazaki, Zo Doi, Kunitaka Furutani, Yasuhei Oguchi, Kenzaburo Ishikawa, Minoru Onda, Takashi Ishizaka, Toshihide Hirata, Masanori Suda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Mitsubishi Motors Corporation]</i> Sadao Kobayashi, Masakatsu Suzuki, Yasutaka Toyoshima, Kimiaki Uesuna, Yutaka Nakamura, Chiaki Moriya, Takashi Ishizaka, Masanori Suda; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Kenji Higuchi, Zo Doi, Kunitaka Furutani, Yasuhei Oguchi, Kenzaburo Ishikawa, Minoru Onda, Toshihide Hirata; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Hiroshi Okazaki, Motor Fan Editorial Staff (uncredited)
 
 
 
@@ -79,7 +79,7 @@ draft = false
 
 <b>Uesuna:</b> This car is a sibling of the Galant, and rather than trying to develop the usual expensive, fast, narrowly-focused sports car, we aimed to make something more affordable, and which also could be driven by a wide range of users, not just young people. Moreover, since it is light and has a small engine, we worked with the aerodynamics group to incorporate aerodynamic advantages in order to achieve the highest speeds. 
 
-One of the key styling features, the "cut back" or "ducktail," has been derived from streamlining concepts, and the design mixes this with a shape that gives a sense of speed. At the same time, it has a functional aerodynamic advantage when driving over 100km/h. This time, it was especially easy to work with the advertising section, who clearly understood the designers' requests. As for the tumblehome, we wanted to reduce air resistance without sacrificing interior space, so we cooperated with Chrysler in design and production technology to solve the more difficult aspects of the construction.
+One of the key styling features, the "cut-off back" or "ducktail," has been derived from streamlining concepts, and the design mixes this with a shape that gives a sense of speed. At the same time, it has a functional aerodynamic advantage when driving over 100km/h. This time, it was especially easy to work with the advertising section, who clearly understood the designers' requests. As for the tumblehome, we wanted to reduce air resistance without sacrificing interior space, so we cooperated with Chrysler in design and production technology to solve the more difficult aspects of the construction.
 
 <b>Magazine:</b> How is the "ducktail" in terms of aerodynamics?
 
@@ -159,7 +159,7 @@ Mitsubishi has been doing extensive wind tunnel testing for a long time, but esp
 
 <b><u>Light Engine</b></u>
 
-<b>Magazine:</b> We wonder what's changed in the engine...
+<b>Magazine:</b> We're curious about what's changed in the engine...
 
 <b>Nakamura:</b> The basic idea of ​​a long stroke and a spherical combustion chamber is the same. That is, a spherical combustion chamber allows for larger intake and exhaust valves, and has good intake efficiency. A long stroke also gives good low-speed performance, and when combined with an OHC, it also gives good high-speed performance. There is not much difference in piston speed with this bore-stroke ratio. In terms of pollution issues, there is an advantage in that the surface area of ​​the combustion chamber is reduced by combining a long stroke and a spherical combustion chamber, and the surface area of ​​the combustion chamber is reduced as much as possible, resulting in fewer hydrocarbons. The surface area of ​​the combustion chamber is about three-quarters that of a wedge type.
 

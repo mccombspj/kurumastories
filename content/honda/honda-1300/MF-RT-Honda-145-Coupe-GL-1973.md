@@ -53,7 +53,7 @@ draft = false
 **Publication:** Motor Fan<br>
 **Format:** Road Test<br>
 **Date:** February 1973<br>
-**Authors (roundtable):** Yoshio Nakamura, Osamu Hirao, Hajime Matsuo, Hiroshi Hoshijima, Kenji Oda, Kenji Higuchi, Hideo Takeda, Atsushi Watari, Taizo Tateishi, Kunitaka Furutani, Hiroshi Okazaki, Kenzaburo Ishikawa, Masahide Sano, Soichi Nakano, Seiichi Motomiya, Katsuzo Kageyama, Kyoichi Yamaguchi, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+**Roundtable Participants:** <i>[Honda Motor Co]</i> Yoshio Nakamura, Hajime Matsuo, Kenji Oda, Hideo Takeda, Soichi Nakano, Seiichi Motomiya; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Kenji Higuchi, Atsushi Watari, Taizo Tateishi, Kunitaka Furutani, Kenzaburo Ishikawa, Masahide Sano, Katsuzo Kageyama, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Hiroshi Okazaki, Kyoichi Yamaguchi, Motor Fan Editorial Staff (uncredited)
 
 
 

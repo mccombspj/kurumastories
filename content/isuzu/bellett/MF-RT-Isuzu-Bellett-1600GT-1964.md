@@ -25,7 +25,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> September 1964<br>
-<b>Authors (Roundtable):</b> Yoshiro Okami, Hiroshi Toishi, Kinji Oshima, Kazuo Kumabe, Osamu Hirao, Atsushi Watari, Akira Watanabe, Kenji Higuchi, Kenzaburo Ishikawa, Yasuhei Oguchi, Masaichi Kondo, Ryozaburo Enomoto, Mineo Yamamoto, Taizo Tateishi, Takeshi Nakatsuka, Mitsutoshi Ando, Akio Miyamoto, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Isuzu Motors]</i> Yoshiro Okami, Hiroshi Toishi, Kinji Oshima, Akira Watanabe, Ryozaburo Enomoto, Takeshi Nakatsuka, Mitsutoshi Ando; <i>[Engineering Faculty & Specialists]</i> Kazuo Kumabe, Osamu Hirao, Atsushi Watari, Kenji Higuchi, Kenzaburo Ishikawa, Yasuhei Oguchi, Masaichi Kondo, Mineo Yamamoto, Taizo Tateishi, Akio Miyamoto; <i>[Automotive Journalists]</i> Motor Fan Editorial Staff (uncredited)
 
 
 

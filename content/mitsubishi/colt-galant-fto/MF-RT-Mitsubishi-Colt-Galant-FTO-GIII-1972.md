@@ -27,7 +27,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> March 1972<br>
-<b>Authors (roundtable):</b> Shinji Seki, Yasuhiko Yashiro, Osamu Hirao, Kenji Higuchi, Hiroshi Hoshijima, Motoo Suzuki, Kunitaka Furutani, Kunihiro Yoneyama, Hiroshi Okazaki, Masahide Sano, Taizo Tateishi, Yasuhei Oguchi, Katsuzo Kageyama, Chiaki Moritani, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Mitsubishi Motors Corporation]</i> Shinji Seki, Yasuhiko Yashiro, Motoo Suzuki, Kunihiro Yoneyama, Chiaki Moritani; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Kenji Higuchi, Kunitaka Furutani, Masahide Sano, Taizo Tateishi, Yasuhei Oguchi, Katsuzo Kageyama, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Hiroshi Okazaki, Motor Fan Editorial Staff (uncredited)
 
 
 
@@ -42,8 +42,8 @@ We felt it was necessary to fill that gap, and at the same time demand for coupe
 
 Our objective was to create a car that was sporty and stylish, with a distinctly luxurious feel, yet priced within reach of the mass market.
 
-Its principal features are:
-1. A wide-bodied proportion, with a 1285mm tread and an interior width of 1300mm; 
+Its main features are:
+1. Wide-bodied proportions, with a 1285mm tread and an interior width of 1300mm; 
 2. A new styling theme we call the "fast-notch style;"
 3. Excellent high-speed stability and cornering performance, influenced in part by that styling; 
 4. A sporty atmosphere in the interior;

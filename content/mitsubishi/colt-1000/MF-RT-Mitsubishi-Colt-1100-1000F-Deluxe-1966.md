@@ -49,7 +49,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> December 1966<br>
-<b>Authors (roundtable):</b> Yukichi Mochida, Sadao Kobayashi, Osamu Hirao, Yasutaka Toyoshima, Hachiro Utsumi, Yasuhei Oguchi, Kazuo Kumabe, Katsuyuki Miura, Taizo Tateishi, Kenji Higuchi, Mineo Yamamoto, Chiaki Moritani, Kenzaburo Ishikawa, Minoru Onda, Isao Imai, Toshihide Hirata, Mitsuo Nakao, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Mitsubishi Heavy Industries]</i> Yukichi Mochida, Sadao Kobayashi, Yasutaka Toyoshima, Hachiro Utsumi, Katsuyuki Miura, Chiaki Moritani, Isao Imai, Mitsuo Nakao; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Yasuhei Oguchi, Kazuo Kumabe, Taizo Tateishi, Kenji Higuchi, Mineo Yamamoto, Kenzaburo Ishikawa, Minoru Onda, Toshihide Hirata; <i>[Automotive Journalists]</i> Motor Fan Editorial Staff (uncredited)
 
 
 

@@ -49,7 +49,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> October 1969<br>
-<b>Author (Roundtable):</b> Yukichi Mochida, Hiroshi Hoshijima, Isao Imai, Akio Miyamoto, Osamu Wake, Kenji Higuchi, Atsushi Watari, Katsuhiko Makino, Hajime Hattori, Taizo Tateishi, Kasuo Kumabe, Kunitaka Furutani, Kenzaburo Ishikawa, Masahide Sano, Toshihide Hirata, Minoru Onda, Jiro Takahashi, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Mitsubishi Heavy Industries]</i> Yukichi Mochida, Isao Imai, Osamu Wake, Katsuhiko Makino, Hajime Hattori, Jiro Takahashi; <i>[Engineering Faculty & Specialists]</i> Akio Miyamoto, Kenji Higuchi, Atsushi Watari, Taizo Tateishi, Kazuo Kumabe, Kunitaka Furutani, Kenzaburo Ishikawa, Masahide Sano, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 
 
@@ -63,7 +63,7 @@ draft = false
 
 <b>Magazine:</b> The Mitsubishi Minica 70 has been introduced with completely new styling for the first time in seven years. Mr. Mochida, perhaps you could begin by telling us about its key features.
 
-<b>Mochida:</b> Today, there are 3.7 million kei 4-wheelers among the 14 million vehicles in use in Japan. In other words, kei vehicles account for about 25% of the total. I think these kei 4-wheelers have played an important part in supporting Japanese industry and, indeed, every aspect of our way of life. We ourselves built a passenger car within these regulations in 1961, about eight years ago, and together with Suzuki, Mazda, and Fuji Heavy Industries, we worked hard to develop this field. Then, several years ago, Honda and Daihatsu entered the market, and we felt we could hardly stand still. The Minica 70 is the result of our determined efforts to come up with our response.
+<b>Mochida:</b> Today, there are 3.7 million kei four-wheelers among the 14 million vehicles in use in Japan. In other words, kei vehicles account for about 25% of the total. I think these kei four-wheelers have played an important part in supporting Japanese industry and, indeed, every aspect of our way of life. We ourselves built a passenger car within these regulations in 1961, about eight years ago, and together with Suzuki, Mazda, and Fuji Heavy Industries, we worked hard to develop this field. Then, several years ago, Honda and Daihatsu entered the market, and we felt we could hardly stand still. The Minica 70 is the result of our determined efforts to come up with our response.
 
 Within this class, which also receives preferential treatment under the tax laws, we wanted to make a car that would be as practical as possible and make a real contribution to people's everyday lives. As a result, our first objective was to make the interior as spacious as possible. In order to provide fore-and-aft room approaching that of a 1000cc "popular" car, we adopted the familiar link-type rear suspension with a Panhard rod, allowing the rear suspension to be moved farther back. We also gave a great deal of thought to the rest of the layout, trying to provide as much fore-and-aft legroom as possible and improve passenger accommodation.
 

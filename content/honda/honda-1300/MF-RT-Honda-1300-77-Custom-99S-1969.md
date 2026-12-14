@@ -53,8 +53,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> July 1969<br>
-<b>Authors (Roundtable):</b> Ryozo Mabuchi, Hisashi Tamai, Hiroshi Hayano, Akio Miyamoto, Mineo Yamamoto, Toshiji Baba, Osamu Hirao, Kenji Higuchi, Atsushi Watari, Hiroshi Hoshijima, Minoru Onda, Yashei Oguchi, Nagao Yoshida, Kunitaka Furutani, Kenzaburo Ishikawa, Taizo Tateishi, Kazuo Kumabe, Yasushi Saito, Toshihide Hirata, Hiroshi Sase, Motor Fan Editorial Staff (uncredited)
-
+<b>Roundtable Participants:</b> <i>[Honda Motor Co]</i> Ryozo Mabuchi, Hisashi Tamai, Hiroshi Hayano, Toshiji Baba, Nagao Yoshida, Yasushi Saito, Hiroshi Sase; <i>[Engineering Faculty & Specialists]</i> Akio Miyamoto, Mineo Yamamoto, Osamu Hirao, Kenji Higuchi, Atsushi Watari, Minoru Onda, Yashei Oguchi, Kunitaka Furutani, Kenzaburo Ishikawa, Taizo Tateishi, Kazuo Kumabe, Toshihide Hirata; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 
 

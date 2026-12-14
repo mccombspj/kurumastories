@@ -49,7 +49,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> February 1969<br>
-<b>Author:</b> Takuji Hamada, Tadashi Ouchi, Mineo Yamamoto, Osamu Hirao, Joji Mizusawa, Reichi Tsukagawa, Hiroshi Hoshijima, Hiroshi Toishi, Kazuo Kumabe, Seiji Hirose, Sadamitsu Koike, Kenji Higuchi, Fumio Tsukazaki, Yasuhei Oguchi, Taizo Tateishi, Atsushi Watari, Ichiro Kaneshige, Yoshio Akutsu, Akio Miyamoto, Katsuji Takanami, Kenzaburo Ishikawa, Akira Watanabe, Toshihide Hirata, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Isuzu Motors]</i> Takuji Hamada, Tadashi Ouchi, Joji Mizusawa, Reichi Tsukagawa, Hiroshi Toishi, Seiji Hirose, Sadamitsu Koike, Fumio Tsukazaki, Ichiro Kaneshige, Katsuji Takanami, Akira Watanabe; <i>[Engineering Faculty & Specialists]</i> Mineo Yamamoto, Osamu Hirao, Kazuo Kumabe, Kenji Higuchi, Yasuhei Oguchi, Taizo Tateishi, Atsushi Watari, Yoshio Akutsu, Akio Miyamoto, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 
 
@@ -289,7 +289,7 @@ What particularly impressed me is that steady-speed fuel economy normally drops 
 
 As for the city-driving fuel economy measured by the model-operation test, this is also reasonable, and the car does not consume an excessive amount of fuel.
 
-<b>Tsukazaki:</b> How does it compare with an ordinary passenger car?
+<b>Tsukazaki:</b> How does it compare with a typical passenger car?
 
 <b>Oguchi:</b> Compared with normal passenger cars, it is slightly lower, but not by a large margin.
 
