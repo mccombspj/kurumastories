@@ -49,7 +49,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> November 1969<br>
-<b>Authors (roundtable):</b> Hiroshi Yamamoto, Osamu Hirao, Akio Miyamoto, Nobuo Tsuboi, Mineo Yamamoto, Yasuhei Oguchi, Haruo Shoda, Kohei Matsumoto, Isao Yasui, Kenji Higuchi, Hiroshi Hoshijima, Yasu Saito, Zo Doi, Kunitaka Furutani, Shigeru Hoshino, Koichi Sakai, Ryuichiro Kuze, Taizo Tateishi, Masahide Sano, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda, Kazuo Kumabe, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Fuji Heavy Industries]</i> Hiroshi Yamamoto, Nobuo Tsuboi, Haruo Shoda, Kohei Matsumoto, Isao Yasui, Shigeru Hoshino, Koichi Sakai, Ryuichiro Kuze; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Akio Miyamoto, Mineo Yamamoto, Yasuhei Oguchi, Kenji Higuchi, Yasu Saito, Zo Doi, Kunitaka Furutani, Taizo Tateishi, Masahide Sano, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda, Kazuo Kumabe; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 
 

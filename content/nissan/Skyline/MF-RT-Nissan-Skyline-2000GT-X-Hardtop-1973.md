@@ -14,7 +14,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> January 1973<br>
-<b>Authors (Roundtable):</b> Kenichi Goto, Shinichiro Sakurai, Jun Narue, Kyoichi Yamaguchi, Atsushi Watari, Katsuzo Kageyama, Kenji Higuchi, Kunitaka Furutani, Toshiaki Kinoshita, Masahide Sano, Taizo Tateishi, Eizo Ikeda, Osamu Hirao, Seiichi Motomiya, Yasuhei Oguchi, Kenzaburo Ishikawa, Tadashi Terashima, Minoru Onda, Hiroshi Hoshijima, Fusaki Inozaki, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Nissan Motor Co]</i> Kenichi Goto, Shinichiro Sakurai, Toshiaki Kinoshita, Tadashi Terashima, Fusaki Inozaki; <i>[Engineering Faculty & Specialists]</i> Atsushi Watari, Katsuzo Kageyama, Kenji Higuchi, Kunitaka Furutani, Masahide Sano, Taizo Tateishi, Osamu Hirao, Seiichi Motomiya, Yasuhei Oguchi, Kenzaburo Ishikawa,  Minoru Onda; <i>[Automotive Journalists]</i> Jun Narue, Kyoichi Yamaguchi, Eizo Ikeda, Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 
 <b><u>A Human Touch in Product Design</b></u>

@@ -26,7 +26,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> November 1972<br>
-<b>Authors (Roundtable):</b> Hajime Mizutsu, Yasuhei Oguchi, Osamu Hirao, Michio Takei, Atsushi Watari, Hiroshi Okazaki, Yasuo Ishikawa, Hiroshi Hoshijima, Kenzaburo Ishikawa, Kunitaka Furutani, Masahide Sano, Katsuzo Kageyama, Taizo Tateishi, Takeshi Toba, Minoru Onda, Fusaki Inosaki, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Nissan Motor Co]</i> Hajime Mizutsu, Michio Takei, Yasuo Ishikawa, Fusaki Inosaki; <i>[Engineering Faculty & Specialists]</i> Yasuhei Oguchi, Osamu Hirao, Atsushi Watari, Kenzaburo Ishikawa, Kunitaka Furutani, Masahide Sano, Katsuzo Kageyama, Taizo Tateishi, Takeshi Toba, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Okazaki, Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 
 

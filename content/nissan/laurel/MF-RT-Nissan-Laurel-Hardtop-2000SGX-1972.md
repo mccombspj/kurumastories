@@ -53,7 +53,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> July 1972<br>
-<b>Authors (Roundtable):</b> Jiro Tanaka, Kenichi Goto, Toshio Omura, Hiroshi Okazaki, Yasuhei Oguchi, Kyoichi Yamaguchi, Hiroshi Hoshijima, Osamu Hirao, Yoshi Terashima, Jun Narue, Eizo Ikeda, Atsushi Watari, Kunitaka Furutani, Taizo Tateishi, Masahide Sano, Katsuzo Kageyama, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Nissan Motor Co]</i> Jiro Tanaka, Kenichi Goto, Toshio Omura, Yoshi Terashima; <i>[Engineering Faculty & Specialists]</i> Yasuhei Oguchi, Osamu Hirao, Atsushi Watari, Kunitaka Furutani, Taizo Tateishi, Masahide Sano, Katsuzo Kageyama, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Okazaki, Kyoichi Yamaguchi, Hiroshi Hoshijima, Jun Narue, Eizo Ikeda, Motor Fan Editorial Staff (uncredited)
 
 
 

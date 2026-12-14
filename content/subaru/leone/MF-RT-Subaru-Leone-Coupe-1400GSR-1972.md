@@ -50,7 +50,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> February 1972<br>
-<b>Authors (Roundtable):</b> Hiromichi Nakajima, Kozo Murota, Hiroshi Hoshijima, Osamu Hirao, Yasuhei Oguchi, Kenji Higuchi, Kohei Matsumoto, Sadanosuke Baba, Mitsuo Takahashi, Katsuzo Kageyama, Kunitaka Furutani, Toru Yamakawa, Toru Yuki, Masahide Sano, Hiroshi Fujita, Hiroshi Okazaki, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Fuji Heavy Industries]</i> Hiromichi Nakajima, Kozo Murota, Kohei Matsumoto, Sadanosuke Baba, Mitsuo Takahashi, Toru Yamakawa, Toru Yuki, Hiroshi Fujita; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Yasuhei Oguchi, Kenji Higuchi, Katsuzo Kageyama, Kunitaka Furutani, Masahide Sano, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Hiroshi Okazaki, Motor Fan Editorial Staff (uncredited)
 
 
 

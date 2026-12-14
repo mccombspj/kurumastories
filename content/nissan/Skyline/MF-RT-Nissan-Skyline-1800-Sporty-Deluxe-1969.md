@@ -14,7 +14,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> December 1969<br>
-<b>Authors (Roundtable):</b> Jiro Tanaka, Takashi Ushijima, Osamu Hirao, Kenichi Goto, Tadashi Terashima, Kunitaka Furutani, Hiroshi Okazaki, Kenji Higuchi, Shinichiro Sakurai, Taizo Tateishi, Masahide Sano, Akio Miyamoto, Zo Doi, Mineo Yamamoto, Kenzaburo Ishikawa, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Nissan Motor Co]</i> Jiro Tanaka, Takashi Ushijima, Kenichi Goto, Tadashi Terashima, Shinichiro Sakurai; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Kunitaka Furutani, Kenji Higuchi, Taizo Tateishi, Masahide Sano, Akio Miyamoto, Zo Doi, Mineo Yamamoto, Kenzaburo Ishikawa, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Okazaki, Motor Fan Editorial Staff (uncredited)
 
 
 <b><u>Responding to the Need for a Wider Model Range</b></u>

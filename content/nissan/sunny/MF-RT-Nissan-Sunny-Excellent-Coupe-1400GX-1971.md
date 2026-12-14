@@ -25,7 +25,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> August 1971<br>
-<b>Authors (Roundtable):</b> Zenzo Sonoda, Kenichi Otani, Kenji Higuchi, Osamu Hirao, Isao Sano, Minoru Tanaka, Yasuyori Tomizuka, Kunitaka Furutani, Takehisa Sakagami, Yasuhei Oguchi, Hiroshi Okazaki, Minoru Onda, Kenzaburo Ishikawa, Toshihide Hirata, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Nissan Motor Co]</i> Zenzo Sonoda, Kenichi Otani, Isao Sano, Minoru Tanaka, Yasunobu Tomizuka, Takehisa Sakagami; <i>[Engineering Faculty & Specialists]</i> Kenji Higuchi, Osamu Hirao, Kunitaka Furutani, Yasuhei Oguchi, Minoru Onda, Kenzaburo Ishikawa, Toshihide Hirata; <i>[Automotive Journalists]</i> Hiroshi Okazaki, Motor Fan Editorial Staff (uncredited)
 
 
 

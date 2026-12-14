@@ -53,7 +53,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> June 1971<br>
-<b>Authors (roundtable):</b> Hiroshi Takahashi, Hajime Mizutsu, Kazumi Yotsumoto, Osamu Hirao, Atsushi Watari, Kenji Higuchi, Yasuo Ishikawa, Katsuzo Kageyama, Kunitaka Furutani, Hiroshi Okazaki, Taizo Tateishi, Toshio Omura, Yasuhei Oguchi, Takeshi Toba, Akira Yamamoto, Masahide Sano, Minoru Onda, Yasunobu Tomizuka, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Nissan Motor Co]</i> Hiroshi Takahashi, Hajime Mizutsu, Kazumi Yotsumoto, Yasuo Ishikawa, Toshio Omura, Akira Yamamoto, Yasunobu Tomizuka; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Atsushi Watari, Kenji Higuchi, Katsuzo Kageyama, Kunitaka Furutani, Taizo Tateishi, Yasuhei Oguchi, Takeshi Toba,  Masahide Sano, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Okazaki, Motor Fan Editorial Staff (uncredited)
 
 
 
@@ -374,7 +374,7 @@ For the model driving cycle, the figures were 7.6km/l at a 40km/h target speed, 
 
 <b>Tsuchida:</b> Yes, it raises the idle by about 150rpm. We don’t do much testing at idle, but in ambient temperatures around 30-33°C, the difference is roughly 1km/l. That said, the compressor pressure varies with temperature, so it’s difficult to generalize.
 
-<b>Magazine:</b> In this class, I would think most cars are fitted with air conditioning.
+<b>Magazine:</b> In this class, we would think most cars are fitted with air conditioning.
 
 <b>Ishikawa:</b> The fitment rate is about 40% overall--around 60% for private owners.
 

@@ -98,7 +98,7 @@ draft = false
 
 
 
-<b>Publication:</b> Motor Fan<br><b>Format:</b> Road Test<br><b>Date:</b> July 1965<br><b>Authors (Roundtable):</b> Teiichi Hara, Motoo Harada, Osamu Hirao, Hiromichi Nakamura, Kenzaburo Ishikawa, Kazuo Kumabe, Masaichi Kondo, Kazumi Yotsumoto, Mineo Yamamoto, Yasuhei Oguchi, Atsushi Watari, Naoyuki Yamada, Taizo Tateishi, Akio Miyamoto, Kenji Higuchi
+<b>Publication:</b> Motor Fan<br><b>Format:</b> Road Test<br><b>Date:</b> July 1965<br><b>Roundtable Participants:</b> <i>[Nissan Motor Co]</i> Teiichi Hara, Motoo Harada, Hiromichi Nakamura, Kazumi Yotsumoto; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Kenzaburo Ishikawa, Kazuo Kumabe, Masaichi Kondo, Mineo Yamamoto, Yasuhei Oguchi, Atsushi Watari, Naoyuki Yamada, Taizo Tateishi, Akio Miyamoto, Kenji Higuchi; <i>[Automotive Journalists]</i> Motor Fan Editorial Staff (uncredited)
 
 
 

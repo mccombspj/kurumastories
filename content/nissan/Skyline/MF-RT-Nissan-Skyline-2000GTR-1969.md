@@ -14,7 +14,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> June 1969<br>
-<b>Authors (Roundtable):</b> Jiro Tanaka, Kazuri Okamoto, Osamu Hirao, Atsushi Watari, Kenji Higuchi, Yuji Sakakibara, Jun Narue, Shinichiro Sakurai, Kunitaka Furutani, Hiroshi Hoshijima, Akio Miyamoto, Tadashi Terashima, Taizo Tateishi, Kazuo Kumabe, Kenichi Goto, Yasuhei Oguchi, Kenzaburo Ishikawa, Yoshio Akutsu, Mineo Yamamoto, Toshihide Hirata, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Nissan Motor Co]</i> Jiro Tanaka, Kazuri Okamoto, Yuji Sakakibara, Shinichiro Sakurai, Tadashi Terashima, Kenichi Goto; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Atsushi Watari, Kenji Higuchi, Kunitaka Furutani, Akio Miyamoto, Taizo Tateishi, Kazuo Kumabe, Yasuhei Oguchi, Kenzaburo Ishikawa, Yoshio Akutsu, Mineo Yamamoto, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Jun Narue, Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 
 <b><u>World-Class Performance</b></u>

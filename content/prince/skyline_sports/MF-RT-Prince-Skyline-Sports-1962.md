@@ -53,8 +53,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> June 1962<br>
-<b>Authors (roundtable):</b> Jiro Tanaka, Tomochika Murakami, Osamu Hirao, Toshiaki Nakamura, Yasuhei Oguchi, Atsushi Watari, Kenichi Goto, Kazuhiko Aoki, Masaichi Kondo, Akio Miyamoto, Yuji Tsukada
-, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Prince Motor Co]</i> Jiro Tanaka, Tomochika Murakami, Toshiaki Nakamura, Kenichi Goto; <i>[Engineering Faculty & Staff]</i> Osamu Hirao, Yasuhei Oguchi, Atsushi Watari, Kazuhiko Aoki, Masaichi Kondo, Akio Miyamoto, Yuji Tsukada; <i>[Automotive Journalists]</i> Motor Fan Editorial Staff (uncredited)
 
 
 
