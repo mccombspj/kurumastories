@@ -49,7 +49,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> July 1969<br>
-<b>Authors (Roundtable):</b> Ichiro Akiyama, Masaomi Yoshii, Osamu Hirao, Kiyoshi Matsumura, Kenji Higuchi, Mineo Yamamoto, Kunitaka Furutani, Horishi Hoshijima, Masahide Sano, Nobuo Shibata, Taizo Tateishi, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda, Mitsunori Nakaoka, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyota Motor Co]</i> Ichiro Akiyama, Masaomi Yoshii, Kiyoshi Matsumura, Mitsunori Nakaoka; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Kenji Higuchi, Mineo Yamamoto, Kunitaka Furutani, Masahide Sano, Nobuo Shibata, Taizo Tateishi, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 
 
@@ -64,9 +64,7 @@ draft = false
 
 <b>Akiyama:</b> First, I'd like to say a few words about what we were aiming for in developing the car.
 
-The Publica first appeared in July 1961, and eight years have passed between then and this latest model change.
-
-During that time, we have of course carried out frequent facelifts and minor changes. But times have gradually changed as well, and we felt that the car should be brought fully into step with the times. That is why we decided on this model change.
+The Publica first appeared in July 1961, and eight years have passed between then and this latest model change. During that time, we have of course carried out frequent facelifts and minor changes. But times have gradually changed as well, and we felt that the car should be brought fully into step with the times. That is why we decided on this model change.
 
 In approaching it, we returned to the beginning and reconsidered just what qualities a popular car ought to have. There are probably many different ways of looking at the question, but broadly speaking, we identified two.
 

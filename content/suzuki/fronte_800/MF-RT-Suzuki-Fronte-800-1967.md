@@ -53,7 +53,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> June 1967<br>
-<b>Authors (roundtable):</b> Tsutomu Ema, Osamu Hirao, Kazuo Kumabe, Kenji Higuchi, Yoshihiko Takada, Atsushi Watari, Akio Miyamoto, Kenzaburo Ishikawa, Yasuhei Oguchi, Taizo Tateishi, Taizo Miyake, Toshihide Hirata, Minoru Onda, Yoshiyuki Terada, Tetsuo Oshima, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Suzuki Motor Co]</i> Tsutomu Ema, Yoshihiko Takada, Taizo Miyake, Yoshiyuki Terada; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Kazuo Kumabe, Kenji Higuchi, Atsushi Watari, Akio Miyamoto, Kenzaburo Ishikawa, Yasuhei Oguchi, Taizo Tateishi, Toshihide Hirata, Minoru Onda, Tetsuo Oshima; <i>[Automotive Journalists]</i> Motor Fan Editorial Staff (uncredited)
 
 
 

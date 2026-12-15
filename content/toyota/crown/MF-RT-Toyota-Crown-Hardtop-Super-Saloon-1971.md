@@ -53,7 +53,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> May 1971<br>
-<b>Authors (Roundtable):</b> Takeshi Komura, Osamu Hirao, Kenji Higuchi, Kinji Kuneida, Keitai Fu, Kazuhiko Shindo, Hiroshi Hoshijima, Katsuzo Kageyama, Hiroshi Okazaki, Kunitaka Furutani, Taizo Tateishi, Atsushi Watari, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyota Motor Co]</i> Takeshi Komura, Kazuhiko Shindo; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Kenji Higuchi, Keitai Fu, Katsuzo Kageyama, Kunitaka Furutani, Taizo Tateishi, Atsushi Watari, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Hiroshi Okazaki, Motor Fan Editorial Staff (uncredited)
 
 
 

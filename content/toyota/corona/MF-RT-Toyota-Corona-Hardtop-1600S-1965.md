@@ -105,7 +105,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> September 1965<br>
-<b>Authors (Roundtable):</b> Atsushi Tajima, Susumu Tanaka, Kazuo Kumabe, Osamu Hirao, Michio Ibaraki, Isao Kawase, Mineo Yamamoto, Akira Kawahara, Kenji Higuchi, Atsushi Watari, Yasuhei Oguchi, Kenzaburo Ishikawa, Yoshio Akutsu, Motor Fan Editorial Staff (uncredited) 
+<b>Roundtable Participants:</b> <i>[Toyota Motor Co]</i> Atsushi Tajima, Susumu Tanaka, Michio Ibaraki, Isao Kawase; <i>[Engineering Faculty & Specialists]</i> Kazuo Kumabe, Osamu Hirao, Mineo Yamamoto, Akira Kawahara, Kenji Higuchi, Atsushi Watari, Yasuhei Oguchi, Kenzaburo Ishikawa, Yoshio Akutsu; <i>[Automotive Journalists]</i> Motor Fan Editorial Staff (uncredited) 
 
 
 

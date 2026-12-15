@@ -135,7 +135,7 @@ I once wrote a test drive report on the Toyota Sports 800. I remember wondering 
 
 After all, though I may be a complete amateur, I drive a car every day, so I am naturally interested in any car. Engine performance and top speed mean little to me, but I knew the experts would write about all the complicated matters. So once again, my curiosity got the better of me, and I set out for the test drive without hesitation.
 
-Well, I certainly drove the car, and I would like to say that it was a fully enjoyable outing. Unfortunately, the whole thing was rather spoiled. There had apparently been an accident near the exit from the expressway at Haneda Airport, and I was directed onto a detour. After winding around unfamiliar streets, I came to a point where the road joined the expressway. Since I was entering the main lane, I carefully checked behind me to the right, where the view was quite clear, and slowly began to merge.
+Well, I certainly drove the car, and I would like to say that it was a fully enjoyable outing. Unfortunately, the whole thing was rather spoiled. There had apparently been an accident near the exit from the expressway at Haneda Airport, and I was directed onto a detour. After winding around unfamiliar streets, I came to a point where the road joined the expressway. Since I was entering the main lane, I carefully checked behind me to the right, saw that the view was clear, and slowly began to merge.
 
 That's when I was stoppedâ€”by the police. Failure to stop at a stop sign. My driving license was taken away in exchange for a pink slip. Quite embarrassing. There was a stop sign, so I could hardly complain. My enjoyable test drive had suddenly turned into a thoroughly depressing spectacle. I could only blame myself for getting so carried away, at my age, with the pleasure of driving an unfamiliar and enjoyable car.
 
@@ -195,7 +195,7 @@ Another boulevard coupe comes down the avenue. This time it is a Corona Hardtopâ
 
 Even in Paris, where so many cars have distinctive body styles, this one has a remarkably well-balanced appearance. It stops briefly in front of me. The metallic-silver paintwork is carefully finished. Even the controversial front grille, now painted black apart from its five chrome strips, has taken on an expression that should appeal to the connoisseur. I wish they had gone a step further and painted it all black.
 
-It moves away with little engine noise. The distinctive hardtop profile, with the rear quarter windows lowered, is beautiful. The slimmer taillight lenses give the rear a somewhat lighter appearance. Its turn signal flashing, the car rounds the corner beside a cafe and disappears. Where can it be going, I wonder?
+It moves away with little engine noise. The distinctive hardtop profile, with the rear quarter windows lowered, is beautiful. The slimmer taillight lenses give the rear a somewhat lighter appearance. Its turn signal flashing, the car rounds the corner beside a cafe and disappears. Where is it going, I wonder?
 
 Letting my imagination run wild and picturing the RT50 driving through the streets of Paris, I find that it is by no means inferior to foreign cars. Indeed, it has become a car quite capable of standing proudly alongside them.
 

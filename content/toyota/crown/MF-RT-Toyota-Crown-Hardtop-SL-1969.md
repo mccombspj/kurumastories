@@ -53,7 +53,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> January 1969<br>
-<b>Author:</b> Kameo Uchiyamada, Osamu Hirao, Eiichi Kumabe, Masaichi Kondo, Kenji Higuchi, Hiroshi Hoshijima, Kunitaka Furutani, Jun Narue, Yasuhei Oguchi, Taizo Tateishi, Kazuo Kumabe, Akio Miyamoto, Mineo Yamamoto, Atsushi Watari, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyota Motor Co]</i> Kameo Uchiyamada, Eiichi Kumabe; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Masaichi Kondo, Kenji Higuchi, Kunitaka Furutani, Yasuhei Oguchi, Taizo Tateishi, Kazuo Kumabe, Akio Miyamoto, Mineo Yamamoto, Atsushi Watari, Kenzaburo Ishikawa, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Jun Narue, Motor Fan Editorial Staff (uncredited)
 
 
 

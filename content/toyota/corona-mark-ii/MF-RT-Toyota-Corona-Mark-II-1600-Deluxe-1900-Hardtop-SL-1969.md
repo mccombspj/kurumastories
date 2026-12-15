@@ -14,7 +14,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> January 1969<br>
-<b>Authors (Roundtable):</b> Masuo Amano, Kenji Higuchi, Kazuo Kumabe, Osamu Hiaro, Atsushi Watari, Hiroshi Hoshijima, Akio Miyamoto, Jun Sakakibara, Teruyuki Komatsu, Yasunori Nakaoka, Nobuo Shibata, Kenzaburo Ishikawa, Taizo Tateishi, Yoshio Akutsu, Toshihide Hirata, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyota Motor Co]</i> Masuo Amano, Jun Sakakibara, Teruyuki Komatsu, Yasunori Nakaoka; <i>[Engineering Faculty & Specialists]</i> Kenji Higuchi, Kazuo Kumabe, Osamu Hirao, Atsushi Watari, Akio Miyamoto, Nobuo Shibata, Kenzaburo Ishikawa, Taizo Tateishi, Yoshio Akutsu, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 <b><u>A Car That Can Compete Internationally</b></u>
 

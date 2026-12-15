@@ -14,7 +14,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> February 1970<br>
-<b>Authors (Roundtable):</b> Masuo Amano, Atsushi Watari, Jun Sakakibara, Mineo Yamamoto, Hiroshi Okazaki, Kunitaka Furutani, Taizo Tateishi, Zo Doi, Kenji Higuchi, Kenzaburo Ishikawa, Yasuhei Oguchi, Toshihide Hirata, Minoru Onda, Mamoru Okubo, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyota Motor Co]</i> Masuo Amano, Jun Sakakibara, Mamoru Okubo; <i>[Engineering Faculty & Specialists]</i> Atsushi Watari, Mineo Yamamoto, Kunitaka Furutani, Taizo Tateishi, Zo Doi, Kenji Higuchi, Kenzaburo Ishikawa, Yasuhei Oguchi, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Okazaki, Motor Fan Editorial Staff (uncredited)
 
 <b><u>The Definitive Mark II</b></u>
 
@@ -264,7 +264,7 @@ Given that this car produces a fair amount of power, and with the carburetion se
 
 <b>Okubo:</b> I really couldn’t say.
 
-<b>Higuchi:</b> I don’t think many countries mass-produce cars of this type. Even 200-300 units seems like a significant number. I think cars like this could certainly find a market in places like the United States. The only real issue is the service system.
+<b>Higuchi:</b> I don’t think many countries mass-produce cars of this type. Even 200-300 units seems like a significant number. I think cars like this could certainly find a market in places like the United States. The only real issue is servicing.
 
 <b>Okubo:</b> In the current situation, we can’t even keep up with orders. The 1600GT has been running at about 200 units per month, and at its peak it reached around 270. So we expect this will be at least that level, if not higher.
 

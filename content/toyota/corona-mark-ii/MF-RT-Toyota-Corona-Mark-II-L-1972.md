@@ -14,7 +14,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> May 1972<br>
-<b>Authors (Roundtable):</b> Ichiro Akiyama, Osamu Hirao, Yasuhei Oguchi, Noburo Matsumoto, Katsuzo Kageyama, Kenji Higuchi, Masaomi Yoshii, Tadashi Koizumi, Akio Numazawa, Hiroshi Hoshijima, Kunitaka Furutani, Hiroshi Okazaki, Masahide Sano, Taizo Tateishi, Kenzaburo Ishikawa, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyota Motor Co]</i> Ichiro Akiyama, Noburo Matsumoto, Masaomi Yoshii, Tadashi Koizumi, Akio Numazawa; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Yasuhei Oguchi, Katsuzo Kageyama, Kenji Higuchi, Kunitaka Furutani, Masahide Sano, Taizo Tateishi, Kenzaburo Ishikawa, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Hiroshi Okazaki, Motor Fan Editorial Staff (uncredited)
 
 <b><u>Emphasis on High Grade and Reliability</b></u>
 

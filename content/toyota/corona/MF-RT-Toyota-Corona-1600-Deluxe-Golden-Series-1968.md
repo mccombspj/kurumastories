@@ -105,7 +105,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> September 1968<br>
-<b>Authors (Roundtable):</b> Masuo Amano, Tsuneo Ando, Kazuo Kumabe, Kenji Higuchi, Osamu Hirao, Atsushi Watari, Masaichi Kondo, Mineo Yamamoto, Kenzaburo Ishikawa, Shunichi Mizutani, Akio Miyamoto, Yasuhei Oguchi, Taizo Tateishi, Minoru Onda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyota Motor Co]</i> Masuo Amano, Tsuneo Ando, Shunichi Mizutani; <i>[Engineering Faculty & Specialists]</i> Kazuo Kumabe, Kenji Higuchi, Osamu Hirao, Atsushi Watari, Masaichi Kondo, Mineo Yamamoto, Kenzaburo Ishikawa, Akio Miyamoto, Yasuhei Oguchi, Taizo Tateishi, Minoru Onda; <i>[Automotive Journalists]</i> Motor Fan Editorial Staff (uncredited)
 
 
 
@@ -131,17 +131,17 @@ Thanks to the favorable reception it has received, this Corona has achieved cumu
 
 That may actually have been one of the reasons for its remarkable sales growth, but we felt that we ought to offer something outstanding in terms of the car's capabilities as well. With the opening of expressways such as the Meishin, Tomei, and Chuo, it has become essential for passenger cars to be capable of meeting the demands of this new era of high-speed driving. For that reason, we decided to install in the Corona the new 1600cc overhead-camshaft engine that we had been developing for some time. This is the first time an OHC engine has been fitted to the Corona.
 
-The essential requirements of a car are said to be that it should be capable of comfortable high-speed travel, be safe, and, when necessary, be able to stop within a short distance. With the new Corona, we therefore placed particular emphasis on improving braking performance and adopted disc brakes. Actually, we had been fitting Dunlop-type disc brakes to certain models for quite some time, but the brakes used on the new Corona are the so-called Girling type, developed through a technical partnership between Sumitomo Electric and Girling.
+The essential requirements of a car are said to be that it should be capable of comfortable high-speed travel, be safe, and, when necessary, be able to stop within a short distance. So with the new Corona, we placed particular emphasis on improving braking performance and adopted disc brakes. Actually, we had been fitting Dunlop-type disc brakes to certain models for quite some time, but the brakes used on the new Corona are the so-called Girling type, developed through a technical partnership between Sumitomo Electric and Girling.
 
-These brakes offer quite excellent performance. We initially fitted them to cars intended for Europe, where they were very well received. This is the first time we've adopted them for the domestic market. They're standard equipment on certain models and optional on others, but as soon as production capacity permits, we intend to extend their use gradually to other models.
+These brakes offer quite excellent performance. We initially fitted them to cars intended for Europe, where they were very well received. This is the first time we've offered them for the domestic market. They're standard equipment on certain models and optional on others, but as soon as production capacity permits, we intend to extend their use gradually to other models.
 
-<b>Magazine:</b> Besides the disc brakes, it seems that considerable attention has been paid to safety in general in the Corona.
+<b>Magazine:</b> Besides the disc brakes, it seems that quite a lot of attention has been paid to safety in general in the Corona.
 
 <b>Amano:</b> Safety has become one of the most important issues facing us today, so we've devoted a great deal of effort to it. Of course, all manufacturers are doing the same, but the Corona fully meets the American safety standards with the exception of two requirements: a dual-circuit braking system and a collapsible steering column. In addition, it has several safety features of its own. These safety improvements were introduced together in March of this year, before the present minor model change, and the cars have been on sale with them since then.
 
 <b><u>A Quiet OHC Engine Suited to High-Speed Driving</b></u>
 
-<b>Magazine:</b> I think the most distinctive feature of the new Corona 1600 is undoubtedly its OHC engine. Could you tell us a little about it?
+<b>Magazine:</b> We think the most distinctive feature of the new Corona 1600 is undoubtedly its OHC engine. Could you tell us a little about it?
 
 <b>Ando:</b> This is the engine we refer to internally as the 7R. We adopted the overhead-camshaft layout because we believe that opportunities for high-speed driving will become increasingly frequent, and that engine characteristics must be suited to these conditions. However, we weren't concerned solely with high-speed performance. Through extensive prototype testing, we devoted considerable effort to finding ways of obtaining a flat power delivery from low to high engine speeds, and fortunately, I think we've achieved an engine that is extremely easy to use.
 
@@ -151,7 +151,7 @@ One of the main advantages of the OHC layout is its suitability for high-speed o
 
 <b>Magazine:</b> What are its main mechanical features?
 
-<b>Ando:</b> First of all, it's a decidedly oversquare engine. The previous 1490cc unit had a bore and stroke of 78mm × 78mm, making it a square design, whereas the new 7R has dimensions of 86mm × 68.5mm.
+<b>Ando:</b> First of all, it's a significantly oversquare engine. The previous 1490cc unit had a bore and stroke of 78mm × 78mm, making it a square design, whereas the new 7R has dimensions of 86mm × 68.5mm.
 
 The valve gear consists of a single overhead camshaft driven by a two-stage chain arrangement. It has specially shaped wedge-type combustion chambers with large valves occupying virtually the entire available space, an intake system designed for smooth gas flow, and a dual exhaust system that eliminates interference between exhaust pulses.
 

@@ -14,7 +14,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> March 1971<br>
-<b>Author:</b> Katsuhiko Nishida, Kenji Higuchi, Yasuhei Oguchi, Hiroshi Okazaki, Atsushi Watari, Akira Miyagawa, Kiyoshi Matsumura, Kunitaka Furitani, Masahide Sano, Hiroshi Hoshijima, Tadashi Nishiyama, Katsumi Kageyama, Yasu Saito, Kenzaburo Ishikawa, Akio Numazawa, Toshihide Hirata, Kiyoki Higuchi, Motor Fan Editorial Department (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyota Motor Co]</i> Katsuhiko Nishida, Akira Miyagawa, Kiyoshi Matsumura, Akio Numazawa, Kiyoki Higuchi; <i>[Engineering Faculty & Specialists]</i> Kenji Higuchi, Yasuhei Oguchi, Atsushi Watari, Kunitaka Furitani, Masahide Sano, Tadashi Nishiyama, Katsuzo Kageyama, Yasu Saito, Kenzaburo Ishikawa, Toshihide Hirata; <i>[Automotive Journalists]</i> Hiroshi Okazaki, Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 <b><u>Aiming for "People First"</b></u>
 

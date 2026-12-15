@@ -25,7 +25,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> July 1968<br>
-<b>Authors (Roundtable):</b> Shiro Sasaki, Osamu Hirao, Kazuo Kumabe, Hiroshi Hoshijima, Kenji Higuchi, Kenjiro Okada, Kenzaburo Ishikawa, Kazuo Kubota, Yasuhei Oguchi, Taizo Tateishi, Akio Miyamoto, Toshihide Hirata, Minoru Onda, Junichi Okumura, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyota Motor Co]</i> Shiro Sasaki, Kenjiro Okada, Junichi Okumura; <i>[Engineering Faculty & Specialists]</i> Osamu Hirao, Kazuo Kumabe, Kenji Higuchi, Kenzaburo Ishikawa, Kazuo Kubota, Yasuhei Oguchi, Taizo Tateishi, Akio Miyamoto, Toshihide Hirata, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Hoshijima, Motor Fan Editorial Staff (uncredited)
 
 
 

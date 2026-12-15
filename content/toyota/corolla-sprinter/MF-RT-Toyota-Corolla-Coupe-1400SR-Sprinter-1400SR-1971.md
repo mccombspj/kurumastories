@@ -53,7 +53,7 @@ draft = false
 <b>Publication:</b> Motor Fan<br>
 <b>Format:</b> Road Test<br>
 <b>Date:</b> July 1971<br>
-<b>Authors (Roundtable):</b> Shiro Sasaki, Atsushi Watari, Shoichi Nishiyama, Osamu Hirao, Hiroshi Okazaki, Takahiko Kinoshita, Katsuzo Kageyama, Fumio Agetsuma, Kunitaka Furutani, Yasuhei Oguchi, Kenzaburo Ishikawa, Takeshi Toba, Minoru Onda, Kenichiro Noda, Motor Fan Editorial Staff (uncredited)
+<b>Roundtable Participants:</b> <i>[Toyota Motor Co]</i> Shiro Sasaki, Takahiko Kinoshita, Fumio Agetsuma, Kenichiro Noda; <i>[Engineering Faculty & Specialists]</i> Atsushi Watari, Shoichi Nishiyama, Osamu Hirao, Katsuzo Kageyama, Kunitaka Furutani, Yasuhei Oguchi, Kenzaburo Ishikawa, Takeshi Toba, Minoru Onda; <i>[Automotive Journalists]</i> Hiroshi Okazaki, Motor Fan Editorial Staff (uncredited)
 
 
 
@@ -512,7 +512,7 @@ Overall, rather than being a car intended for actual rally use, the SR feels mor
 
 <b>Sasaki:</b> The SL is the top model, but the SR emphasizes the "S" (sport) character more strongly. Price-wise, it’s almost the same as the SL.
 
-<b>Noda:</b> The twin-carb, 5-speed SL is ¥659,000. The SR is ¥644,000, which is the same price as the 4-speed twin-carb SL. (Tokyo showroom price)
+<b>Noda:</b> The twin-carb, 5-speed SL is 659,000 yen. The SR is 644,000 yen, which is the same price as the 4-speed twin-carb SL. (Tokyo showroom price)
 
 <b>Hirao:</b> Cars like this are becoming popular in Europe, aren’t they?
 
