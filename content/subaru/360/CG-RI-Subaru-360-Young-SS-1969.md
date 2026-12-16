@@ -8,7 +8,7 @@
 
 title = "Subaru 360 Young SS (1969)"
 
-
+weight = 10
 
 
 

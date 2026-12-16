@@ -165,11 +165,11 @@ In addition, the carburetor incorporates a new mechanism called a reloader, whic
 
 <b>Ando:</b> Yes. During development, we spent a great deal of time debating whether or not to use an aluminum cylinder head. Aluminum has various advantages, but it also has its drawbacks... Above all, the Corona has a reputation for being a very dependable car, so we felt that the engine, too, should avoid anything excessively novel. In the end, we settled on a cast-iron head.
 
-The output is a rather modest 85ps/5500rpm. However, as you can see from the graph, we've concentrated on improving the engine's characteristics over the range of speeds actually used in driving. During development, there was considerable discussion about whether we should raise the engine speed further to obtain more horsepower, but ultimately we arrived at the current configuration.
+The output is a rather modest 85ps/5500rpm. However, as you can see from the graph, we've concentrated on improving the engine's characteristics over the range of speeds actually used in driving. During development, there was considerable discussion about whether we should raise the engine speed further to get more horsepower, but ultimately we arrived at the current configuration.
 
 <b>Magazine:</b> So ease of use can also be regarded as one of the main characteristics of this engine.
 
-<b>Ando:</b> That's right. For a sportier engine, we've also developed the 7RB based on the 7R, and fitted it to the 1600S. In the 7RB, we've modified the piston crowns to raise the compression ratio to 9.5, and changed the intake manifold, carburetor, and other components. It develops 100ps/6200rpm. One of its advantages is that we can obtain higher performance without making extensive changes to the 7R's components.
+<b>Ando:</b> That's right. For a sportier engine, we've also developed the 7RB based on the 7R, and fitted it to the 1600S. In the 7RB, we've modified the piston crowns to raise the compression ratio to 9.5, and changed the intake manifold, carburetor, and other components. It develops 100ps/6200rpm. One of its advantages is that we can extract higher performance without making extensive changes to the 7R's components.
 
 <b>Kumabe:</b> I certainly agree with the intention of producing an easy-to-use engine through sound, proven engineering.
 
@@ -179,7 +179,7 @@ The output is a rather modest 85ps/5500rpm. However, as you can see from the gra
 
 <b>Hirao:</b> As you say, it's important to have ample torque in the lower engine-speed range. By the way, what is the maximum permissible engine speed? Ideally, I'd like to see something around 7500rpm.
 
-<b>Ando:</b> The officially stated figure is 8500rpm, I believe. In practice, though, it's possible to run it up to around 6200rpm.
+<b>Ando:</b> The officially stated figure is 5800rpm, I think. In practice, though, it's possible to run it up to around 6200rpm.
 
 <b>Higuchi:</b> One thing that impressed me when I looked at this engine was how clean it was. There were no oil leaks or signs of seepage anywhere. Have you made any special improvements to the seals or something like that?
 
@@ -193,7 +193,7 @@ The output is a rather modest 85ps/5500rpm. However, as you can see from the gra
 
 <b>Higuchi:</b> My impression from the test drive was that the engine certainly has more power and torque, and feels stronger as a result. But the transmission still has the old Corona character, which was disappointing. Even within Toyota's own range, the Corolla's transmission has improved tremendously, so I would have liked to see the Corona's improved this time as well. But then, if the transmission itself is unchanged, I suppose the feel of it isn't going to change either...
 
-<b>Watari:</b> That's true. The transmission feels the same as ever. The shift action is still a little heavy. Of course, that may partly be because the car we tested was still brand-new.
+<b>Watari:</b> That's true. The transmission feels the same as always. The shift action is still a little heavy. Of course, that may partly be because the car we tested was still brand-new.
 
 <b>Kondo:</b> The car we drove hadn't even covered 100km yet...
 
