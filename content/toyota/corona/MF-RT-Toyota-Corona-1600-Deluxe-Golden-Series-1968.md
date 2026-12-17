@@ -281,9 +281,9 @@ With the ratchet engaged, the holding ability in the forward direction is relati
 
 <b>Amano:</b> Apparently, there's very little difference in manufacturing cost.
 
-<b>Watari:</b> Even if they're not necessarily disc brakes, I'd like to see improvements made to conventional brakes of that kind, so that they're dependable and can be used with confidence. From the user's standpoint, I don't think the ordinary motorist is particularly concerned about the technical details of the brakes.
+<b>Watari:</b> Even if they're not necessarily disc brakes, I'd like to see improvements made to conventional brakes like that, so that they're dependable and can be used with confidence. From the user's standpoint, I don't think the ordinary motorist is particularly concerned about the technical details of the brakes.
 
-<b>Higuchi:</b> For example, there used to be quite a few enthusiasts who regarded a car fitted with twin SU carburetors as something rather special. Yet apparently there were even cases where such engines produced less power than the standard version. Even so, the owners assumed that having those carburetors meant the car was faster...
+<b>Higuchi:</b> For example, there used to be quite a few enthusiasts who thought of a car fitted with twin SU carburetors as something rather special. But apparently there were cases where such engines produced less power than the standard version. Even so, owners assumed that having those carburetors meant the car was faster...
 
 There used to be quite a number of enthusiasts like that. Recently, however, attitudes toward cars have changed, and fewer people attach such importance to those things.
 
@@ -291,13 +291,13 @@ There used to be quite a number of enthusiasts like that. Recently, however, att
 
 <b>Higuchi:</b> That's why, if you ask when the ordinary driver has an opportunity to use full engine power, it's probably only when accelerating away from a tollgate on an expressway, maybe in a little contest to see who can get away first. Otherwise, in practice, there's hardly any occasion to use full power.
 
-<b>Watari:</b> Expressways aside, I think the time will come soon in Japan when there'll be almost no opportunity to use top gear in city driving. Third gear will be enough. In that sense, perhaps we don't need to worry quite so much about the brakes. I don't particularly like using engine braking, but we're increasingly being forced to rely on it. In town, I imagine we'll mainly be using second and third gears in a 4-speed car.
+<b>Watari:</b> Apart from expressways, I think the time will come soon in Japan when there'll be almost no opportunity to use top gear in city driving. Third gear will be enough. In that sense, maybe we don't need to worry quite so much about the brakes. I don't particularly like using engine braking, but we're increasingly being forced to rely on it. In town, I imagine we'll mainly be using second and third gears in a 4-speed car.
 
 <b>Higuchi:</b> I drive a 4-speed car myself, and one reason is that I can make good use of engine braking in second and third gears.
 
 <b>Ishikawa:</b> That additional 20,000 yen we mentioned earlier covers all three items: the disc brakes, vacuum servo, and PCV. Presumably, as production volumes increase, there's a possibility that the price will come down quite a bit.
 
-<b>Miyamoto:</b> But even if 20,000 yen seems expensive, a single rear-end collision would cost you a great deal more than that... (laughs) Looked at that way, it's cheap enough. Devices like the PCV were once fitted to aircraft. I think it's very encouraging that this kind of equipment is now finding its way into cars for the general public.
+<b>Miyamoto:</b> But even if 20,000 yen seems expensive, a single rear-end collision would cost you much more than that... (laughs) Looked at that way, it's cheap enough. Devices like the PCV were once fitted to aircraft. I think it's very encouraging that this kind of equipment is now finding its way into cars for the general public.
 
 <b><u>The Need for Disc Brakes and the Question of Price</b></u>
 
@@ -307,7 +307,7 @@ If you take into account the reduction in the driver's mental and physical strai
 
 <b>Magazine:</b> One problem often mentioned with disc brakes is squealing at low speeds.
 
-<b>Ishikawa:</b> We encountered almost none of that with this car. Perhaps it's becoming a thing of the past.
+<b>Ishikawa:</b> We found almost none of that with this car. Perhaps it's becoming a thing of the past.
 
 <b>Amano:</b> With the Dunlop-type brakes we fitted to the Crown, there were some instances of squealing in the early days. These brakes are of a different type, and their construction is also different. The pads are inclined slightly in a trailing direction relative to the disc by means of shims. I think that may be why they don't squeal.
 
@@ -317,9 +317,9 @@ If you take into account the reduction in the driver's mental and physical strai
 
 <b>Miyamoto:</b> In that case, once the Tomei and Meishin expressways are fully open, these brakes should become very attractive.
 
-<b>Watari:</b> After all, it's on mountain roads that disc brakes really come into their own. On expressways, I wouldn't think there would be much need for braking.
+<b>Watari:</b> In the end, it's on mountain roads that disc brakes really come into their own. On expressways, I wouldn't think there would be much need for braking.
 
-<b>Amano:</b> The Meishin is mostly straight, but the new Tomei has quite a few curves. At the current limit of 100km/h, that's no great problem, but at 150km/h, you'd have to use the brakes quite frequently.
+<b>Amano:</b> The Meishin is mostly straight, but the new Tomei has quite a few curves. At the current limit of 100km/h, that's not such a problem, but at 150km/h, you'd have to use the brakes quite frequently.
 
 Suppose you wanted to get back to Tokyo from Osaka in a hurry at night. You'd be driving continuously at fairly high speeds, and you'd inevitably have to brake for the curves. With ordinary drum brakes, there would be the possibility of fade. Under those circumstances, disc brakes would really be necessary.
 

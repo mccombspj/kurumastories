@@ -47,7 +47,7 @@ draft = false
 
 
 <b>Publication:</b> Car Graphic<br>
-<b>Format:</b> Road Impressions (full article includes Daihatsu Fellow SS, Honda N360 TS, and Suzuki Fronte SS360)<br>
+<b>Format:</b> Group Test (full article includes Daihatsu Fellow SS, Honda N360 TS, and Suzuki Fronte SS360)<br>
 <b>Date:</b> January 1969<br>
 <b>Author:</b> "C/G Test Group" (uncredited)
 
