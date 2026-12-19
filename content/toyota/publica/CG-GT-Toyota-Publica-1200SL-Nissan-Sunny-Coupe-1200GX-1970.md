@@ -30,7 +30,7 @@ draft = false
 
 <b><u>C/G Comparison Test: 1200cc Sporty Coupes</b></u>
 
-The theme of this month's comparison test is "maximum performance at minimum cost." In choosing the cars, we first ruled out the kei cars. In absolute terms, the "SS" models of the kei cars, which can be bought for around 400,000 yen, are certainly the least expensive, but if performance, accommodation, and safety are taken into consideration, they do not necessarily offer better value for money than the small cars. In particular, the 80km/h speed limit alone is enough to discourage the buyers we have in mind, who attach great importance to sporting qualities.
+The theme of this month's comparison test is "maximum performance at minimum cost." In choosing the cars, we first ruled out the kei cars. In absolute terms, the "SS" models of the kei cars, which can be bought for around 400,000 yen, are certainly the least expensive, but if performance, accommodation, and safety are taken into consideration, they do not necessarily offer better value for money than small passenger cars. The 80km/h speed limit, in particular, is itself enough to discourage the buyers we have in mind, who attach great importance to sporting qualities.
 
 This brings us to the most powerful sporting models of the least expensive small family cars. Following this rule, we selected the Publica 1200SL (495,000 yen) and the Sunny Coupe GX (630,000 yen).
 
@@ -38,7 +38,7 @@ There can hardly be any objection to the choice of the Publica 1200SL. Installed
 
 The Sunny 1200GX series, meanwhile, was introduced only in April of this year and is the most powerful version of the Sunny. It is based on the GL (68ps, twin SU carburetors, and front disc brakes), but with the engine tuned further to develop 83ps/6400rpm and a strengthened front stabilizer.
 
-Externally, it can be distinguished from the GL by two narrow stripes along the sides and by its distinctive front grille and rear fascia. The GX series is available only as a 4-door sedan or coupe, with no 2-door sedan offered. We deliberately chose the Coupe GX at an additional 30,000 yen, although this represents a slight departure from our basic rule of "minimum cost." Our reasoning was that buyers of cars like this are as much concerned with styling as with performance, and would be unlikely to choose the 4-door Sunny (although in terms of performance the two are virtually the same).
+Externally, it can be distinguished from the GL by two narrow stripes along the sides and by its distinctive front grille and rear fascia. The GX series is available only as a 4-door sedan or coupe, with no 2-door sedan offered. We deliberately chose the Coupe GX at an additional 30,000 yen, although this represents a slight departure from our basic rule of "minimum cost." Our reasoning was that buyers of cars like this care as much about styling as performance, and would be unlikely to choose the 4-door Sunny (although in terms of performance the two are virtually the same).
 
 <table style="border-collapse: collapse; width: 100%; border: 1px solid #333333; font-size: 0.85em; margin: 0;">
   <thead>

@@ -272,6 +272,9 @@
     <loc>http://localhost:1313/honda/honda-1300/mm-tdr-honda-1300-99s-1969/</loc>
     <lastmod>2026-05-29T04:50:49-07:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/toyota/publica/cg-gt-toyota-publica-1200sl-nissan-sunny-coupe-1200gx-1970/</loc>
+    <lastmod>2026-12-18T04:50:49-07:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/honda/honda-n360-n600/mf-tdr-honda-n600e-1968/</loc>
     <lastmod>2026-11-07T04:50:49-07:00</lastmod>
   </url><url>
@@ -397,6 +400,9 @@
   </url><url>
     <loc>http://localhost:1313/mazda/cosmo-sport/mf-rt-mazda-cosmo-sport/</loc>
     <lastmod>2025-11-08T04:50:49-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/nissan/sunny/cg-gt-nissan-sunny-coupe-1200gx-toyota-publica-1200sl-1970/</loc>
+    <lastmod>2026-12-18T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/toyota/publica/mf-tdr-toyota-publica-1200st-1200sr-1972/</loc>
     <lastmod>2026-10-29T04:50:49-07:00</lastmod>
@@ -764,13 +770,25 @@
     <loc>http://localhost:1313/nissan/skyline/as-gt-nissan-skyline-2000gtr-vs-nissan-fairlady-z-1973/</loc>
     <lastmod>2026-05-04T04:50:49-07:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/nissan/</loc>
+    <lastmod>2026-12-18T04:50:49-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/nissan/sunny/</loc>
+    <lastmod>2026-12-18T04:50:49-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/toyota/publica/</loc>
+    <lastmod>2026-12-18T04:50:49-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/toyota/</loc>
+    <lastmod>2026-12-18T04:50:49-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-18T04:50:49-07:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/subaru/360/</loc>
     <lastmod>2026-12-16T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/subaru/</loc>
-    <lastmod>2026-12-16T04:50:49-07:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/</loc>
     <lastmod>2026-12-16T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/isuzu/bellett/</loc>
@@ -788,13 +806,7 @@
     <loc>http://localhost:1313/nissan/laurel/</loc>
     <lastmod>2026-12-11T04:50:49-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/nissan/</loc>
-    <lastmod>2026-12-11T04:50:49-07:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/toyota/corona-mark-ii/</loc>
-    <lastmod>2026-12-04T04:50:49-07:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/toyota/</loc>
     <lastmod>2026-12-04T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/nissan/skyline/</loc>
@@ -841,9 +853,6 @@
   </url><url>
     <loc>http://localhost:1313/honda/honda-life/</loc>
     <lastmod>2026-11-04T04:50:49-07:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/toyota/publica/</loc>
-    <lastmod>2026-10-29T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/nissan/cherry/</loc>
     <lastmod>2026-10-27T04:50:49-07:00</lastmod>
@@ -907,9 +916,6 @@
   </url><url>
     <loc>http://localhost:1313/nissan/fairlady/</loc>
     <lastmod>2026-07-23T04:50:49-07:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/nissan/sunny/</loc>
-    <lastmod>2026-07-02T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/toyota/celica/</loc>
     <lastmod>2026-07-01T04:50:49-07:00</lastmod>
