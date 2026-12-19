@@ -337,7 +337,7 @@ First, standing-start acceleration. In terms of time to distance, the car covere
 
 Next, since the car was fitted with a 4-speed transmission, we conducted two passing-acceleration tests: one starting at 30km/h in third gear, and the other at 40km/h in fourth. From 30km/h in third, the car reached 60km/h in 7.0 seconds, 80km/h in 11.7 seconds, 100km/h in 17.3 seconds, and 110km/h in 20.8 seconds. In fourth gear, starting at 40km/h, it reached 60km/h in 7.4 seconds, 80km/h in 14.6 seconds, 100km/h in 23.0 seconds, and 110km/h in 28.6 seconds.
 
-<b>Magazine:</b> A 0-400m time of 18.5 seconds is a good figure for an ordinary sedan in the 1600cc class. How far can you hold third gear?
+<b>Magazine:</b> A 0-400m time of 18.5 seconds is a good figure for a normal sedan in the 1600cc class. How far can you hold third gear?
 
 <b>Oguchi:</b> You can comfortably take it to around 100km/h.
 
@@ -401,7 +401,7 @@ One significant change is the method of opening and closing the triangular vent 
 
 <b>Watari:</b> How far do the triangular vent windows open? If they stop at about a right angle, it can be enough to make you cry on a hot day.
 
-<b>Higuchi:</b> When I'm driving on a gravel road or in the rain, and an oncoming car or dump truck approaches, I usually hurry to close the vent window. But with this round dial arrangement, you can't close it quickly, which I think is a major inconvenience.
+<b>Higuchi:</b> When I'm driving on a gravel road or in the rain, and an oncoming car or dump truck approaches, I usually hurry to close the vent window. But with this round dial arrangement, you can't close it quickly, which I think is a major nuisance.
 
 <b>Watari:</b> How many turns does it take to open the window all the way?
 
