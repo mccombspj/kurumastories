@@ -599,6 +599,9 @@
     <loc>http://localhost:1313/toyota/corona-mark-ii/cg-ri-toyota-corona-mark-ii-gss-hardtop-1972-1/</loc>
     <lastmod>2025-11-05T04:50:49-07:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/isuzu/117-coupe/mf-tdr-isuzu-117-coupe-1800xg-1973/</loc>
+    <lastmod>2026-12-18T04:50:49-07:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/toyota/corona-mark-ii/cg-ri-toyota-corona-mark-ii-l-1972/</loc>
     <lastmod>2026-12-03T04:50:49-07:00</lastmod>
   </url><url>
@@ -770,6 +773,12 @@
     <loc>http://localhost:1313/nissan/skyline/as-gt-nissan-skyline-2000gtr-vs-nissan-fairlady-z-1973/</loc>
     <lastmod>2026-05-04T04:50:49-07:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/isuzu/117-coupe/</loc>
+    <lastmod>2026-12-18T04:50:49-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/isuzu/</loc>
+    <lastmod>2026-12-18T04:50:49-07:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/nissan/</loc>
     <lastmod>2026-12-18T04:50:49-07:00</lastmod>
   </url><url>
@@ -792,9 +801,6 @@
     <lastmod>2026-12-16T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/isuzu/bellett/</loc>
-    <lastmod>2026-12-12T04:50:49-07:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/isuzu/</loc>
     <lastmod>2026-12-12T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/mitsubishi/colt-1000/</loc>
@@ -943,9 +949,6 @@
   </url><url>
     <loc>http://localhost:1313/toyota/crown/</loc>
     <lastmod>2026-04-23T04:50:49-07:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/isuzu/117-coupe/</loc>
-    <lastmod>2026-01-29T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/toyota/1600gt/</loc>
     <lastmod>2025-11-03T04:50:49-07:00</lastmod>
