@@ -68,15 +68,15 @@ This is not a car meant to be driven hard. Rather, it is a high-grade owner’s 
 
 <b><u>A Drive That Puts the Mind at Ease</b></u>
 
-The test car this time was the Gloria, which has just undergone a full model change alongside the Cedric. Although the term “full model change” is used, it applies mainly to the exterior; the L20 engine and the suspension remain unchanged from the previous version. In other words, the revisions are limited essentially to appearance.
+The test car this time was the Gloria, which has just undergone a full model change alongside the Cedric. Although the term “full model change” is used, it applies mainly to the exterior; the L20 engine and the suspension are carried over from the previous version. In other words, the revisions are essentially limited to appearance.
 
-Even that appearance is, basically, almost identical to the Cedric. The Gloria has a single press line running down the center of the hood, while the Cedric has two. In addition, the Gloria GX, GL, and Deluxe models retain the traditional hood mascot at the front edge of the bonnet, and can otherwise be distinguished mainly by differences in the front grille and the trim on the rear finish panel.
+Even that appearance is basically shared with the Cedric. The Gloria has a single press line running down the center of the hood, while the Cedric has two. In addition, the Gloria GX, GL, and Deluxe models retain the traditional hood mascot at the front edge of the bonnet, and can otherwise be distinguished mainly by differences in the front grille and the trim on the rear finish panel.
 
-The distinctive atmosphere the Gloria once possessed--styling that blended luxury with a certain sharpness--may be said to have disappeared almost entirely.
+The once-distinctive atmosphere of the Gloria--styling that blended luxury with a certain sharpness--can be said to have disappeared almost entirely.
 
 Two cars were provided for the test drive: a Gloria GX sedan with a 4-speed floor shift, and a Gloria Hardtop GL with automatic transmission.
 
-The GX was finished in silver metallic, a color that gave it all the dignity expected of a luxury car. The Hardtop GL, meanwhile, wore a pale green body with a white vinyl top. After only a brief meeting before departure, the group set off as usual along the familiar course: onto the Tomei Expressway from Tokyo IC to Gotemba IC, over Otome Pass, up the Hakone Turnpike, back again via Otome Pass, and then onto the Tomei once more from Gotemba IC for the return to Tokyo. Instrumented tests were conducted mainly with the GX.
+The GX was finished in silver metallic, a color that gave it all the dignity expected of a luxury car. The Hardtop GL, meanwhile, had a pale green body with a white vinyl top. After only a brief meeting before departure, the group set off along our usual course: onto the Tomei Expressway from Tokyo IC to Gotemba IC, over Otome Pass, up the Hakone Turnpike, back again via Otome Pass, and then onto the Tomei once more from Gotemba IC for the return to Tokyo. Instrumented tests were conducted mainly with the GX.
 
 After completing the drive, the group gathered again at our base, the Fantasy Drive-In near the Seta entrance to the Tomei Expressway, for the customary discussion. Perhaps because we had recently been testing a succession of small cars and minicars, the conversation this time focused largely on ride comfort. Before long, the talk expanded from the car itself to the sort of driver it seemed suited for.
 
@@ -92,21 +92,21 @@ One comment summed up the impression neatly: “When you sit in the driver’s s
 
 <b><u>Performance: Quiet and Average in Character</b></u> <i>(Osamu Mochizuki)</i>
 
-It is well known that new models brought to market are the result of careful demographic research conducted by the manufacturers. The Nissan Gloria we test-drove this month displayed very mild and thoroughly average driving characteristics. This may well reflect the fact that owners of 2-liter sedans generally prefer exactly that sort of behavior, something the manufacturer seems to have grasped early on.
+It is well known that new models released onto the market are the result of careful demographic research conducted by the manufacturers. The Nissan Gloria we test-drove this month displayed very mild and thoroughly average driving characteristics. This may well reflect the fact that owners of 2-liter sedans generally prefer exactly that sort of behavior, something the manufacturer seems to have grasped early on.
 
 Although the exterior has changed completely, the powertrain remains the same as before. The engine is the familiar L20 unit that has already established a solid reputation in the Cedric series. In its standard form this engine has a compression ratio of 9.5 and produces a maximum output of 130ps/6000rpm. There is also a regular-fuel specification, as in our test cars, in which the compression ratio is reduced to 8.6 and maximum output lowered slightly to 125ps/6000rpm.
 
 This inline six-cylinder engine, with a single overhead camshaft, oversquare dimensions, and twin SU carburetors, has a number of pleasing qualities. It runs smoothly, produces little mechanical noise, and revs willingly at higher engine speeds.
 
-However, when combined with a vehicle whose weight reaches 1625kg when fully loaded (curb weight, 1350kg), the engine’s performance inevitably becomes rather subdued. As can be seen from the test data for acceleration from 0–100km/h and for hill-climbing performance, the figures are about at the standard level for a 2-liter sedan. Judged in terms of acceleration alone, it probably ranks somewhere around the middle of the 1.5-liter sedan class.
+However, when combined with a vehicle whose weight reaches 1625kg when fully loaded (curb weight, 1350kg), the engine’s performance inevitably becomes rather subdued. As can be seen from the test data for acceleration from 0–100km/h and for hill-climbing performance, the figures are about average for a 2-liter sedan. Judged in terms of acceleration alone, it probably ranks somewhere around the middle of the 1.5-liter sedan class.
 
-Of course, Japanese passenger cars in the 1.5-liter category are often endowed with performance that seems almost excessive for their intended purpose, which partly explains the comparison. In actual use, the Gloria GX (with 4-speed floor shift) copes quite satisfactorily with a wide range of conditions, whether on city streets, highways, or mountain roads.
+Of course, Japanese passenger cars in the 1.5-liter category often boast performance that seems almost excessive for their intended purpose, which partly explains the comparison. In actual use, the Gloria GX (with 4-speed floor shift) copes quite satisfactorily with a wide range of conditions, whether on city streets, highways, or mountain roads.
 
 Maximum torque of 17.5kgm is produced at 4400rpm. Accordingly, when the throttle is opened from lower engine speeds, one notices the acceleration beginning to grow stronger from around 4000rpm. The torque curve is somewhat peaky for a six-cylinder engine, but since it is already producing about 15kgm at 2000rpm, response at low speeds presents no particular problem.
 
 The top speed with the high-octane 130ps specification is given as 170km/h. According to the performance curve, the 125ps regular-fuel version would reach approximately 167km/h. Under favorable conditions, such speeds should be readily attainable. In practice as well, the car’s extension at higher speeds felt smooth and unstrained, helped in part by the effect of its clean, streamlined body shell.
 
-<i>“Since this is a heavily equipped car, it would be nice to have a little more reserve power. If Nissan installed the 2400cc engine used in export models, it would probably make a quite noticeable difference.” —Oguchi</i>
+<i>“Since this is a heavy, fully-equipped car, it would be nice to have a little more reserve power. If Nissan installed the 2400cc engine used in export models, it would probably make quite a big difference.” —Oguchi</i>
 
 <b><u>Handling and Stability: Everything Moves at an Unhurried Pace</b></u> <i>(Katsuzo Kageyama)</i>
 
@@ -114,43 +114,43 @@ Since this car is clearly intended as an “elegant, high-grade owner’s car,�
 
 The use of power steering is only natural for a car of this class. Indeed, it is around the steering itself that many of this car’s characteristics become most apparent.
 
-The steering wheel is extremely light. Even when turning the wheel while stationary, the effort required is minimal. With steering this light, one need not work up a sweat when maneuvering into a garage or edging the car into a tight parking space. It would be perfectly suited to a well-dressed woman driving with effortless grace.
+The steering is extremely light. Even when turning the wheel while stationary, the effort required is minimal. With steering this light, one need not work up a sweat when maneuvering into a garage or edging the car into a tight parking space. It would be perfectly suited to a well-dressed woman driving gracefully, without effort.
 
-Among power-assisted systems there are many unpleasant examples in which the wheel feels heavy when initially starting to turn, and then suddenly becomes light as more lock is applied. In this car, however, the power steering remains smooth throughout its movement, and there is no sense of awkwardness at all. It can only be described as excellent.
+There are many unpleasant power-assisted systems in which the steering feels heavy when initially starting to turn, and then suddenly becomes light as the wheel is turned further. In this car, however, the power steering remains smooth throughout its movement, and there is no sense of awkwardness at all. In this sense, it can only be described as excellent.
 
-That said, because the steering is so light, when driving at high speeds it sometimes feels rather vague and lacking in firmness. During fast cornering, the lightness of the wheel can make control somewhat difficult, and one may occasionally apply more steering than intended. For drivers who prefer a sporty style of driving this may feel unsatisfying--but in truth, this is not the sort of car that invites such treatment. Rather, it has been designed for mature gentlemen in the prime of life, or for women, to drive with elegance and composure. Among that kind of owner, it is sure to earn considerable praise.
+That said, because the steering is so light, when driving at high speeds it sometimes feels rather vague and lacking in feedback. During fast cornering, the lightness of the wheel can make control somewhat difficult, and one may occasionally apply more steering than intended. For drivers who prefer a sporty style of driving this may feel unsatisfying--but in truth, this is not the sort of car that invites such treatment. Rather, it has been designed for mature gentlemen in the prime of life, or for women, to drive with elegance and composure. Among owners like these, it is sure to earn considerable praise.
 
 The self-centering action of the steering is somewhat weak. When attempting a hands-off stability test, the convergence was slightly less than ideal.
 
 However, this comparison applies mainly when measured against smaller domestic cars. Compared with larger imported cars with power steering, its convergence is entirely satisfactory.
 
-As for its cornering characteristics, the car displays a fairly strong tendency toward understeer, which is to be expected for this type of vehicle. When the wheel is turned abruptly, the response is not particularly sharp. Everything about its behavior is relaxed and unhurried.
+As for its cornering characteristics, the car displays fairly strong understeer, which is to be expected for this type of vehicle. When the wheel is turned abruptly, the response is not particularly sharp. Everything about its behavior is relaxed and unhurried.
 
 The Talbot-type fender mirrors, which can be adjusted from inside the cabin, are very convenient. Unfortunately, the frames are quite thick, leaving the reflective surface itself rather small and somewhat limiting their usefulness.
 
-The turn-signal lever is positioned too close to the steering wheel. Several times, a hand resting on the wheel brushed against it by mistake, unintentionally switching on the indicators.
+The turn-signal lever is positioned too close to the steering wheel. Several times, a hand resting on the wheel brushed against it by mistake, unintentionally activating the turn signals.
 
-The 4-speed floor-mounted shift lever also has a fairly long throw. Because of this, the position of first gear is rather far away, making it somewhat difficult to engage. Driving with the optional three-point seatbelt fastened would likely make the operation even more awkward.
+The 4-speed floor-mounted shift lever also has a fairly long throw. Because of this, the position of first gear is rather far away, making it somewhat difficult to engage. Driving with the optional three-point seatbelt fastened would likely make it even more awkward to use.
 
-<i>“The degree of understeer has been reduced somewhat, making cornering easier. Body roll has also been kept under better control.” —Mochizuki</i>
+<i>“The degree of understeer has been reduced somewhat, making cornering easier. Body roll is also kept under better control.” —Mochizuki</i>
 
-<i>“The action of the power steering is well matched to natural human strength, though the slight phase lag is somewhat noticeable.” —Oguchi</i>
+<i>“The action of the power steering is well matched to natural human strength, though the slight phase lag was noticeable.” —Oguchi</i>
 
-<i>“For drivers who do not care for power steering, perhaps the GX and GL could also be offered with a conventional steering system.” —Ikuuchi</i>
+<i>“For drivers who don't like power steering, maybe the GX and GL could also be offered with a conventional steering system.” —Ikuuchi</i>
 
 <b><u>Ride and Comfort: A Calm and Settled Interior</b></u> <i>(Shigeki Asaoka)</i>
 
 It has been some time since the Gloria and Cedric last underwent a model change.
 
-In that sense, the relationship between the two models now resembles the example of Austin and Morris under BLMC, since they share so many common components. Even so, this Gloria--whether in hardtop or sedan form--gives an impression rather similar to the Crown before its most recent model change.
+The relationship between the two models now resembles the example of Austin and Morris under BLMC, since they share so many common components. At the same time, this Gloria--whether in hardtop or sedan form--gives an impression quite similar to that of the Crown before its most recent model change.
 
-Before beginning this report, I should mention that during the test drive I did not attempt any hard driving. That is simply because I did not consider this to be the kind of car in which one expects sporting performance.
+Before I begin this report, I should mention that during the test drive I did not attempt any hard driving. That is simply because I did not consider this to be the kind of car in which one expects sporting performance.
 
-The sedan we drove was equipped with a 4-speed floor shift. One feature I particularly appreciated was the clutch spring (the one on the clutch-facing side). Its strength is very well judged, giving it a notably pleasant feel while driving.
+The sedan we drove was equipped with a 4-speed floor shift. One feature I particularly appreciated was the clutch spring (the one on the clutch-facing side). Its strength is very well judged, giving it an especially pleasant feel while driving.
 
-In the hands of an experienced driver, it would probably be possible to shift gears more smoothly than in the automatic version--and without slipping the clutch unnecessarily. Still, it might have been better if the shift lever itself were slightly longer.
+In the hands of an experienced driver, it would probably be possible to make smoother gear changes than the automatic version--and without slipping the clutch unnecessarily. Still, it might have been better if the shift lever itself were slightly longer.
 
-The calm, restrained interior makes a favorable impression. Some materials used in the cabin--such as the jersey fabric upholstery--are quite rich. However, the overall effect tends somewhat toward a taste that feels a bit elderly. Something with slightly more modern sensibilities might have been preferable.
+The calm, restrained interior makes a good impression. Some materials used in the cabin--such as the jersey fabric upholstery--are quite rich. However, the overall effect seems to reflect a rather elderly sense of taste. Something with slightly more modern sensibilities might have been preferable.
 
 In addition to the usual reclining mechanism, the seats are equipped with a height adjustment that allows the cushion to be raised. As a result, the seatback angle, fore-and-aft position, and height can all be changed freely. This means that drivers of virtually any build should be able to find a driving position that suits their preference.
 
@@ -160,9 +160,9 @@ At the lower right of the dashboard there is a control lever for adjusting the T
 
 Another useful feature is the trunk release, which uses engine vacuum so that the driver can open the trunk lid while remaining seated. Naturally, it will not operate unless the engine is running.
 
-On the expressway, wind noise seemed somewhat louder than expected. Even so, compared with most other cars it was still fairly quiet. For that reason, the noise from the engine’s camshaft and timing chain also made itself heard somewhat.
+On the expressway, wind noise seemed somewhat louder than expected. Even so, compared with most other cars it was still fairly quiet. For that reason, the noise from the engine’s camshaft and timing chain was also rather noticeable.
 
-Taken as a whole, the impression is that the car is generously equipped. The hardtop makes a pleasant car for a calm and composed driver to drive for themselves, while the sedan is equally comfortable as a car in which one might ride in the rear seat.
+Taken as a whole, the impression is that the car is fully equipped. The hardtop makes a pleasant car for a calm and composed driver to drive for themselves, while the sedan is equally comfortable as a car in which one might ride in the rear seat.
 
 <i>“As one would expect, far more attention has been paid to interior space than would be possible in a smaller car.” —Kageyama</i>
 
