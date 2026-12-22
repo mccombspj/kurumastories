@@ -65,17 +65,17 @@ draft = false
 
 <b>Hamada:</b> I’ll start by explaining the development concept behind the car. The recent trend in passenger cars has been toward greater diversification, reflecting the increasingly varied tastes of users, with manufacturers emphasizing wider model variation. Among these trends, the move toward sportiness has been particularly noticeable. This reflects basic human desires for greater speed and beauty.
 
-With the Isuzu 117 Coupe, we set out to not only meet those expectations, but to take it a step further. We aimed to create a car that is also more comfortable and safer, one that satisfies all of these demands at a high level.
+With the Isuzu 117 Coupe, we set out to not only meet those expectations, but to go one step further. We aimed to create a car that is also more comfortable and safer, one that satisfies all these demands at a high level.
 
 With a 1.6-liter four-cylinder engine producing 120ps and a top speed of 200km/h, the car softly envelops high performance in a beautifully refined body. Inside, it is a completely new kind of four-seater. In that sense, it can fairly be described as an elegant coupe offering the highest level of performance.
 
-Of course, we also pursued high standards in the elements that are naturally required at this level--safety, handling, and stability. After all, a car with so many new features represents a new genre for passenger cars in our country, and we take pride in the fact that its overall quality is at the very highest level.
+Of course, we also pursued high standards in the elements that are naturally required at this level--safety, handling, and stability. After all, a car with so many new features represents a new type of car for our country, and we take pride in the fact that its overall quality is at the very highest level.
 
 <b><u>Overview of the 117 Coupe and Its Development</b></u>
 
 <b>Magazine:</b> This car was also exhibited as a reference model at the 13th Tokyo Motor Show in 1966, but could you tell us about the development process from that time until its release now?
 
-<b>Ouchi:</b> This car was originally conceived in 1965 as part of a plan to develop a new category of luxury vehicle, and we completed the design in cooperation with Italy’s Ghia. Ghia was responsible for the body styling, while Isuzu developed the chassis and engine. The first prototype, so to speak, was exhibited at the Geneva Show in the spring of 1966 and received a favorable response. It was a new kind of vehicle: a four-seat sports coupe, and its graceful styling went on to win the Grand Prize at the Concours d’Elegance in Italy, establishing a strong reputation in Europe first.
+<b>Ouchi:</b> This car was originally conceived in 1965 as part of a plan to develop a new category of luxury vehicle, and we completed the design in cooperation with Italy’s Ghia. Ghia was responsible for the body styling, while Isuzu developed the chassis and engine. The first prototype, you could say, was exhibited at the Geneva Show in the spring of 1966 and received a positive response. It was a new kind of vehicle: a four-seat sports coupe, and its graceful styling went on to win the Grand Prize at the Concours d’Elegance in Italy, establishing a strong reputation in Europe first.
 
 At the Tokyo Motor Show held that autumn, the second prototype was exhibited as a reference model, and it was again well received. That was when we decided to move forward with development, and after two more years we have now reached the point of its release.
 
@@ -83,15 +83,15 @@ Because it is a car in a completely new category, there was no existing model to
 
 We undertook extensive preparations, including worker training. In addition, rather than adopting the foreign-style so-called "custom" approach, we chose a production method that achieves higher productivity and more uniform build quality.
 
-On the technical side, the engine is a newly developed 1.6-liter four-cylinder DOHC unit producing 120ps. This is the result of engine development work that had already been underway before this car. It delivers not only high-speed performance but also plenty of torque at low speeds, and as you will notice when driving it, it is extremely easy to handle even in city traffic.
+On the technical side, the engine is a newly developed 1.6-liter four-cylinder DOHC unit producing 120ps. This is the result of engine development work that was already underway before this car. It delivers not only high-speed performance but also plenty of torque at low speeds, and as you will notice when driving it, it is extremely easy to handle even in city traffic.
 
 We had set a target top speed of 200km/h, but for the domestic standard specification we lowered the final gear ratio to 4.10, so its top speed is 190km/h. We specified low-profile high-speed tires, ventilated wheel discs, and power disc brakes to ensure high-speed drivability and stability.
 
-As for quietness, we made abundant use of special vibration-damping materials, and for comfort we paid particular attention to reducing fatigue on long-distance drives. The seating area is designed to meet FIA four-seater standards. Notable features are that the rear seat backs recline in three stages, and if you fold them forward flat, the trunk and rear space become one continuous area, providing a large load space.
+As for quietness, we made abundant use of special vibration-damping materials, and for comfort we paid particular attention to reducing fatigue on long-distance drives. The seating area is designed to meet FIA four-seater standards. Notable features are that the rear seat backs recline in three stages, and if you fold them forward flat, the trunk and rear cabin become one continuous area, providing a large load space.
 
 In terms of safety, the car is equipped as standard with all 24 items in the US MVSS that are likely to be adopted under equivalent Japanese standards, including a collapsible steering column, dual-circuit brakes, and seat belts for four occupants.
 
-Every one of these features represents work that carries the full weight of our company’s reputation. In other words, this is a car built by bringing together the very highest level of our technology.
+Every one of these features represents work that carries the full weight of our company’s reputation. In other words, this is a car built by bringing together the very best of our technology.
 
 <b><u>A High Top Speed as a Symbol of Safety</b></u>
 
@@ -101,7 +101,7 @@ Every one of these features represents work that carries the full weight of our 
 
 That name turned out to be unexpectedly well received. It sounded good, and it gained recognition among younger people, so the car ended up becoming known as the 117 Coupe. So, when we decided to release it, the overwhelming opinion was that it would be better to keep the name rather than change it. In the end, it was officially decided to use the name "Isuzu 117 Coupe" just as it was.
 
-<b>Hirao:</b> This is a fairly general issue, but in the advertising copy for this passenger car you see phrases like "Top speed 200km/h!" or "0-400m in 16.8 seconds." I’m often asked, particularly by people from what might be called the anti-motorization camp, what does this kind of claim actually mean? They’ll ask, why does a passenger car need that sort of performance?
+<b>Hirao:</b> This is a fairly general issue, but in the advertising copy for this car one sees phrases like "Top speed 200km/h!" and "0-400m in 16.8 seconds." I’m often asked, particularly by people from what might be called the anti-motorization camp, what does this kind of claim actually mean? They’ll ask, why does a passenger car need that sort of performance?
 
 When that happens, I answer that it has nothing to do with showing off speed. I say that it is a sign of safety.
 
@@ -109,11 +109,11 @@ For example, there is a fundamental difference in safety between driving at 100k
 
 The tires, too, are high-grade tires with a certain level of safety, so it is reasonable to think that safety at 100km/h is greatly improved. I would very much like this point to be emphasized in terms of PR.
 
-The same applies to the 0–400m acceleration time. In practical terms, this comes into play when entering a high-speed road. If the figure is 16.8 seconds--a good value, incidentally--I believe that directly contributes to safety as well. This is another thing I explain to people from the anti-motorization side. I would like manufacturers, too, to give careful thought to how these points are handled in PR. Simply saying that the top speed is high, or that the 0–400m time is fast, carries the risk of being misunderstood.
+The same applies to the 0–400m acceleration time. In practical terms, this comes into play when entering an expressway. If the figure is 16.8 seconds--a good figure, by the way--I believe that directly contributes to safety as well. This is another thing I explain to people from the anti-motorization side. I would like manufacturers, too, to give careful thought to how these points are handled in PR. Simply saying that the top speed is high, or that the 0–400m time is fast, carries the risk of being misunderstood.
 
-<b>Hamada:</b> Yes, that is precisely correct. I think this is something that not only we, but the entire automotive industry, should think about very seriously.
+<b>Hamada:</b> Yes, that's exactly right. I think this is something that not only we, but the entire automotive industry, should think about very seriously.
 
-<b>Hirao:</b> I would very much like that to be emphasized. I would like to cultivate the awareness of, "even though I only drive at about 100km/h, if I had the money I would want to buy a car that can reach around 200km/h." That is for safety.
+<b>Hirao:</b> I would very much like that to be emphasized. I would like to cultivate the awareness of, "even though I only drive at about 100km/h, if I could afford it I would want to buy a car that can reach around 200km/h." That is for safety.
 
 <b><u>Origins of the 1600cc Decision</b></u>
 
@@ -201,9 +201,9 @@ It’s not only beautiful; the proportions are well balanced, and you could say 
 
 <b>Hirose:</b> From the beginning, we fully intended to make it a pressed-steel body. So if you look at the body, there aren’t any areas that are especially difficult from a pressing standpoint. However, from a structural perspective, we did struggle in various ways in order to retain the beautiful styling.
 
-The most difficult challenge was making all four pillars appear slim. The structure and mechanism of the flow from the A-pillar through the B- and C-pillars--what we commonly refer to as the naginata—was especially challenging. We had to satisfy the styling, ensure sufficient strength, and at the same time create a very quiet car, which made it a demanding task.
+The most difficult challenge was making all four pillars appear slim. The structure and mechanism of the flow from the A-pillar through the B- and C-pillars--what we commonly refer to as the <i>naginata</i>—was especially challenging. We had to satisfy the styling, ensure sufficient strength, and at the same time create a very quiet car, which made it a demanding task.
 
-<b>Hirao:</b> I think the styling is extremely good, but somehow it felt even better when the car was first shown at the Motor Show than it does now. Has the styling changed since then?
+<b>Hirao:</b> I think the styling is extremely good, but somehow it seemed even better when the car was first shown at the Motor Show. Has the styling changed since then?
 
 <b>Koike:</b> The overall vehicle height has been increased by about 30mm.
 
