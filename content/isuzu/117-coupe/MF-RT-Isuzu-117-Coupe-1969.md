@@ -211,15 +211,15 @@ The most difficult challenge was making all four pillars appear slim. The struct
 
 <b>Mizusawa:</b> Finding the right balance among vehicle height, handling and stability, and ride comfort is a difficult problem, and that’s something we struggled with on this car. We wanted to improve ride comfort, and to do that, we needed to allow a certain amount of wheel travel. At the same time, we also had to take handling into account.
 
-Wheel travel is actually on the generous side for a car in this class. That’s how we secured ride comfort, and then we worked to regain handling performance through the springs and various other components.
+Wheel travel is actually quite generous for a car in this class. That’s how we secured ride comfort, and then we worked to regain handling performance through the springs and various other components.
 
-<b>Hirao:</b> The tires are also slightly larger--6.45H-14-4P front and rear. I assume they were upsized because the car is capable of 200km/h, but it feels as though the styling had to give a little as a result.
+<b>Hirao:</b> The tires are also slightly larger--6.45H-14-4P front and rear. I assume they were made larger because the car is capable of 200km/h, but it feels as though the styling had to give a little as a result.
 
 In other words, if the height was going to be what it is now, I would have liked to see the body styling adjusted slightly to restore the overall balance.
 
-<b>Hirose:</b> It’s an extremely delicate design, so even a small change ends up affecting everything. We struggled quite a bit even to limit the change to 30mm, but in the end we managed to keep it to about that extent. Still, I think your point is a valid one.
+<b>Hirose:</b> It’s an extremely delicate design, so even a small change ends up affecting everything. We struggled even to keep the change within 30mm, but in the end we managed to limit it to about that extent. Still, I think your point is a valid one.
 
-<b>Mizusawa:</b> The overall height is 1320mm, so it’s true that it’s taller than originally planned, but I believe it’s still on the low side for a car in this class.
+<b>Mizusawa:</b> The overall height is 1320mm, so it’s true that it’s taller than originally planned, but I think it’s still on the low side for a car in this class.
 
 <b>Magazine:</b> Do you think a passenger car that seats four will be accepted in Japan?
 

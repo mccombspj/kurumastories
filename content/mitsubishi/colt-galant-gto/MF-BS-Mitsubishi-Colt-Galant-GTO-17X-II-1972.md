@@ -121,7 +121,7 @@ At lower speeds, the engine's smoothness becomes particularly notable. In third 
 
 Shift action is exceptionally smooth, and the rest of the controls are equally easy to operate. For enthusiastic drivers, the GTO offers enough performance to be satisfying in spirited driving. For the more relaxed, its flexible torque characteristics make it equally rewarding.
 
-With the arrival of the 17X Series, it is fair to say that the breadth of the GTO's capabilities has been expanded considerably.
+With the arrival of the 17X Series, it is fair to say that the breadth of the GTO's capabilities has expanded appreciably.
 
 <i>"The engine is smooth all the way from low to high speeds." —Kageyama</i>
 
