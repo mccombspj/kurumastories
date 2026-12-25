@@ -65,9 +65,11 @@ draft = false
 
 <b>Magazine:</b> Let's start by talking about the development aims of the Galant GTO.
 
-<b>Kobayashi:</b> We launched the Galant sedan last year, and then in May of this year, we released the hardtop and estate van, expanding the range of models. Now we have added the luxurious, high-performance GTO sports model to the series. The prototype of this car, the GTX, was exhibited at the 16th Tokyo Motor Show last year, where it was very well received, and with the cooperation of Chrysler, we have further refined it into the GTO. However, even though it is part of the Galant series, it is a significantly new model with its own style, engines and interior. We are proud that its engines deliver high performance and have been carefully designed with regard to pollution prevention measures and other considerations.
+<b>Kobayashi:</b> We launched the Galant sedan last year, and then in May of this year, we released the hardtop and estate van, expanding the range of models. Now we have added the luxurious, high-performance GTO sports model to the series. The prototype of this car, the GTX, was exhibited at the 16th Tokyo Motor Show last year, where it was very well received, and with the cooperation of Chrysler, we have further refined it into the GTO. 
 
-<b>Magazine:</b> What specifically does Chrysler's cooperation involve?
+Although it is part of the Galant series, it is a significantly new model with its own style, engines and interior. We are proud that its engines deliver high performance and have been carefully designed with regard to pollution prevention measures and other considerations.
+
+<b>Magazine:</b> What specifically did Chrysler's cooperation involve?
 
 <b>Kobayashi:</b> Chrysler had not yet invested in the company, so we did all the development ourselves, but when we showed the prototype to Chrysler early in our talks, their suggestion was, "this style is very good, but considering future trends, a more 'tumblehome' shape would be better," so we incorporated that idea and used 50-inch curved side glass and tapered the roof.
 
@@ -83,9 +85,11 @@ One of the key styling features, the "cut-off back" or "ducktail," has been deri
 
 <b>Magazine:</b> How is the "ducktail" in terms of aerodynamics?
 
-<b>Suzuki:</b> Historically, the streamlining trend that began in the 1930s has continued to the present day, but as cars' performance has improved and road conditions have changed, the challenges became more complex than just reducing air resistance. For example, problems with crosswinds and lift arose, and prototypes were designed with Kamm tail shapes, or more extreme types of ducktail designs.
+<b>Suzuki:</b> Historically, the streamlining trend that began in the 1930s has continued up to the present day, but as cars' performance has improved and road conditions have changed, the challenges became more complex than just reducing air resistance. For example, problems with crosswinds and lift arose, and prototypes were designed with Kamm tail shapes, or more extreme types of ducktail designs.
 
-Mitsubishi has been doing extensive wind tunnel testing for a long time, but especially since 1967 when the company was aiming for a new organizational structure, we started doing very large-scale wind tunnel testing. The biggest problem was that the ducktail design of the GTO, the so-called fastback, had very little air resistance but a lot of lift. This was not a problem for cars that could only go up to about 150km/h, but when cars reached speeds of 200km/h and the body became light, controlling the lift became a big problem. At the time, ducktails were still only used on highly specialized cars, and they were still in the experimental stage, but they were confirmed to be quite effective through repeated wind tunnel tests. When actually applying them, the biggest problem is in relation to the styling, and the size becomes an issue. If you add something large, it will be effective in controlling lift, but it will affect the styling or the field of view. If it is small, it will not be effective, and that is why it has become the shape it is today.
+Mitsubishi has been doing extensive wind tunnel testing for a long time, but especially since 1967 when the company was aiming for a new organizational structure, we started doing very large-scale wind tunnel testing. The biggest problem was that the ducktail design of the GTO, the so-called fastback, had very little air resistance but a lot of lift. This was not a problem for cars that could only go up to about 150km/h, but when cars reached speeds of 200km/h and the body became light, controlling the lift became a big problem. 
+
+At the time, ducktails were still only used on highly specialized cars, and they were still in the experimental stage, but they were confirmed to be quite effective through repeated wind tunnel tests. When actually applying them, the biggest problem is in relation to the styling, and the size becomes an issue. If you add something large, it will be effective in controlling lift, but it will affect the styling or the field of view. If it is small, it will not be effective, and that is why it has become the shape it is today.
 
 <b>Magazine:</b> At what speed does it become effective?
 
@@ -99,7 +103,7 @@ Mitsubishi has been doing extensive wind tunnel testing for a long time, but esp
 
 <b>Suzuki:</b> About 60% at the rear.
 
-<b>Magazine:</b> How much less air resistance is there compared to the Galant sedan? I think it's quite a lot...
+<b>Magazine:</b> How much less air resistance is there compared to the Galant sedan? We imagine it's quite a lot...
 
 <b>Suzuki:</b> I think it's about 20-25%.
 
@@ -113,7 +117,7 @@ Mitsubishi has been doing extensive wind tunnel testing for a long time, but esp
 
 <b>Magazine:</b> Was development carried out at the same time as the sedan?
 
-<b>Toyoshima:</b> Yes. We had four car models in mind, including the van, in the early stages of development, and we considered the commonality of parts and productivity. Then, for the cars that were to be released later, we focused on the upgrades for the high-end models, such as the hardtop and GTO, and we set out with the idea of ​​releasing them in order. However, it was delayed by about six months.
+<b>Toyoshima:</b> Yes. We had four car models in mind, including the van, in the early stages of development, and we considered the commonality of parts and productivity. Then, for the cars that were to be released later, we focused on the upgrades for the high-end models, such as the hardtop and GTO, and we set out with the idea of ​​releasing them one after the other. However, it was delayed by about six months.
 
 <b><u>The Ducktail Effect</b></u>
 
