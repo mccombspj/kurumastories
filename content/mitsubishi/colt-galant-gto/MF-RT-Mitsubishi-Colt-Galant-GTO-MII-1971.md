@@ -201,13 +201,13 @@ Engine weight is almost the same as the sedan's 1500cc, with an increase of abou
 
 <b>Magazine:</b> Is the suspension the same as the Galant sedan?
 
-<b>Toyoshima:</b> It hasn't changed much from the existing model. However, the springs have been strengthened. The MII has four leaf springs in the rear. The tires have been changed to 165S-13 radials. Other than that, we have made small adjustments to the spring attachment mounts and other details.
+<b>Toyoshima:</b> It hasn't been changed much from the other models. However, the springs have been strengthened. The MII has four leaf springs in the rear. The tires have been changed to 165S-13 radials. Other than that, we have made small adjustments to the spring attachment mounts and other details.
 
-<b>Magazine:</b> You mentioned that the road holding is good.
+<b>Magazine:</b> It was mentioned earlier that the road holding is good.
 
 <b>Moriya:</b> I think the aerodynamics have helped the most in that respect. That, and the radial tires. In terms of the details, we have increased the damping ratio of the shock absorbers by 50-60% along with making the springs stiffer. We have also increased the stiffness of the stabilizer. I think that as a result of all this, we have achieved rather good characteristics. Also, I think the balance of the weight distribution has something to do with it.
 
-<b>Okazaki:</b> It has good high-speed stability. There is not much difference in steering force as the speed increases, so it feels calm. In terms of handling, it feels smoother than the sedan or hardtop. To me, it felt less sharp than the sedan, but more stable.
+<b>Okazaki:</b> It has good high-speed stability. There is not much difference in steering effort as the speed increases, so it feels calm. In terms of handling, it feels smoother than the sedan or hardtop. To me, it felt less sharp than the sedan, but more stable.
 
 I did feel that the understeer was quite strong. The specified tire pressures were 1.4kg/cm2 in the front and 1.6kg/cm2 in the rear, and I'm guessing that this was done to emphasize ride comfort within the range that general users will drive in, rather than for handling. If you want to get a better feeling of maneuverability, I think that pressures of around 1.8 to 2.0kg/cm2 would be good.
 
@@ -249,7 +249,7 @@ We conducted the free-release stability test up to 140km/h, and at 100km/h, the 
 
 <b>Magazine:</b> The tires also seem quite stiff. Is that the "high block pattern?"
 
-<b>Hoshijima:</b> There's quite a bit of road noise. And I was surprised by how many bothersome noises there were in general. The sound from around the transmission...
+<b>Hoshijima:</b> There's quite a bit of road noise. And I was surprised by how many bothersome noises there were in general. The sound from the transmission, for example...
 
 <b>Hirao:</b> From that point of view, I think the MI is best.
 
@@ -257,9 +257,9 @@ We conducted the free-release stability test up to 140km/h, and at 100km/h, the 
 
 <b>Moriya:</b> We did it that way so that there wouldn't be any big peaks in the sound level. 
 
-<b>Hoshijima:</b> The exhaust sound is cool, though.
+<b>Hoshijima:</b> The sound of the exhaust is "cool," though.
 
-<b>Toyoshima:</b> The exhaust sound was so quiet that we had to measure it twice when the Ministry of Transport inspected it. In the early sedans, a louder sound was preferred, so we had to make the exhaust louder, even if we didn't want to. However, recently, quieter sounds have become more desirable, so we have switched to an optional quieter exhaust system.
+<b>Toyoshima:</b> The exhaust was so quiet that we had to measure it twice when the Ministry of Transport inspected it. In the early sedans, a louder sound was preferred, so we had to make the exhaust louder, even if we didn't want to. However, recently, quieter sounds have become more desirable, so we have switched to an optional quieter exhaust system.
 
 <b><u>0-400m in 16.7 Seconds</b></u>
 
@@ -273,25 +273,25 @@ We conducted the free-release stability test up to 140km/h, and at 100km/h, the 
 
 <b>Magazine:</b> So the good acceleration is partly due to large first and second gear ratios?
 
-<b>Furutani:</b> Yes, but considering that, the acceleration doesn't generate a particularly high peak g force. However, it can maintain that g force for a long time.
+<b>Furutani:</b> Yes, but considering that, the acceleration doesn't generate a particularly high peak g force. However, it cmaintains that g force for a long time.
 
-<b>Okazaki:</b> When I timed it with a stopwatch, it was very quick to reach 160km/h. Even when the speed passed 100km/h, its response didn't drop off. 
+<b>Okazaki:</b> When I timed it with a stopwatch, it reached 160km/h very quickly. Even when the speed passed 100km/h, its response didn't drop off. 
 
-<b>Hirao:</b> Less air resistance means good acceleration.
+<b>Hirao:</b> Lower air resistance means better acceleration.
 
 <b>Magazine:</b> The 0-50m time was under five seconds, but was there much wheelspin?
 
-<b>Furutani:</b> Yes, there is a little, but not that much. 
+<b>Furutani:</b> Yes, there was a little, but not that much. 
 
-<b>Oguchi:</b> The maximum acceleration force is about 0.6g, and it's maintained for a long time. As far as the launch, it depends on the way the clutch is engaged, but I felt that it took off smoothly with little shock.
+<b>Oguchi:</b> The maximum acceleration force is about 0.6g, but it maintains this for a long time. As far as the launch, it depends on how the clutch is engaged, but I felt that it took off smoothly with little shock.
 
 <b>Magazine:</b> How was the clutch?
 
-<b>Furutani:</b> For a car of this type that puts out a lot of power, the engagement is smooth. 
+<b>Furutani:</b> For a car of this type and this output, the engagement is smooth. 
 
 <b>Oguchi:</b> One factor is the relationship between the stroke and the pedal force. 
 
-<b>Hirao:</b> In the case of a twin carburetor, it's also a function of the weight of the accelerator pedal.
+<b>Hirao:</b> With twin carburetors, it's also a function of the weight of the accelerator pedal.
 
 <b>Ishikawa:</b> The operating forces were 12.0kg to release the clutch, 12.5kg to engage it, 2.0kg to hold the accelerator at a constant speed, and about 4.5kg to accelerate, which is about the same as a normal sedan. 
 
@@ -299,13 +299,13 @@ We conducted the free-release stability test up to 140km/h, and at 100km/h, the 
 
 <b>Higuchi:</b> I guess it's not recommended for people lacking in self-control (laughs).
 
-<b>Hirao:</b> When you drive on the Tomei Expressway at 100km/h, there is a 100% margin, in the sense that it is rated for 200km/h. But I'm sure there are people who would say, "Why make a car that can go up to 200km/h?" To those who say, "You can only drive at 40km/h in Tokyo, so there's no need for such high speeds," I say, "That's true in Tokyo, but you'll be driving both in Tokyo and on the highway with one car, so that's not realistic. If you have a little more money, by all means, buy two cars and use them separately."
+<b>Hirao:</b> When you drive on the Tomei Expressway at 100km/h, there is a 100% margin, in the sense that it is designed for 200km/h. But I'm sure there are people who would say, "Why make a car that can go up to 200km/h?" To those who say, "You can only drive at 40km/h in Tokyo, so there's no need for such high speeds," I say, "That's true in Tokyo, but you'll be driving both in Tokyo and on the highway with one car, so that's not being realistic. If you can afford it, by all means, buy two cars and use them separately."
 
 <b><u>Light Braking</b></u>
 
 <b>Magazine:</b> How were the brakes?
 
-<b>Ishikawa:</b> We tested the brakes' initial effectiveness as well as their resistance to fade. The effectiveness test was done at 50km/h, 100km/h, and 130km/h, with deceleration ranging from 0.2g to 0.6g, and up to 0.8g at 50km/h. The results were that the 0.2g pedal force was about 7kg at 50km/h and 100km/h, and the 0.4g pedal force was about 15kg. The 0.6g pedal force was about 27kg at 50km/h and about 30kg at 100km/h. At 130km/h, the 0.2g was the same, but at 0.4g it was 15kg at the beginning, and increased to about 35kg just before stopping. At 0.6g it was about 35kg at the beginning and about 45kg at the end. The brake type is front disc, rear leading/trailing drum, with PCV on the rear, master-back servo, double circuit, so I think the increased pedal force is due to the servo reaching its rest point.
+<b>Ishikawa:</b> We tested the brakes' initial effectiveness as well as their resistance to fade. We tested their effectiveness from 50km/h, 100km/h, and 130km/h, with deceleration ranging from 0.2g to 0.6g, and up to 0.8g at 50km/h. The results were that the 0.2g pedal force was about 7kg at 50km/h and 100km/h, and the 0.4g pedal force was about 15kg. The 0.6g pedal force was about 27kg at 50km/h and about 30kg at 100km/h. At 130km/h, the 0.2g was the same, but at 0.4g it was 15kg at the beginning, and increased to about 35kg just before stopping. At 0.6g it was about 35kg at the beginning and about 45kg at the end. The brakes are discs at the front and leading/trailing drums with PCV at the rear, with a Master-Vac servo and dual circuit, so I think the increase in pedal force is due to the servo reaching its rest point.
 
 The fade test showed a fairly large increase in pedal force, from about 16-20kg on the first stop, to around 30kg on the fifth stop, and around 35kg on the ninth stop, but even when stopping from around 100km/h it is fairly easy to control. Recovery was good. Also, I tried applying full brakes from 80km/h, but the rear wheels did not lock up. 
 
@@ -317,13 +317,13 @@ The fade test showed a fairly large increase in pedal force, from about 16-20kg 
 
 <b>Magazine:</b> Please provide us with some dimensional data.
 
-<b>Onda:</b> In terms of body dimensions, the overall length and wheelbase are almost exactly the same as the Fiat 124 Coupe. The width is typical among Japanese cars, but both the overall width and the tread are narrower than most European cars. The height is very low at 1300mm. The minimum ground clearance is slightly smaller where the exhaust pipe protrudes, but I think it is the same as the Galant sedan. In terms of style, there is no triangular vent window, so the side window area is fully open, which looks neat.
+<b>Onda:</b> In terms of body dimensions, the overall length and wheelbase are almost exactly the same as the Fiat 124 Coupe. The width is typical among Japanese cars, but both the overall width and the tread are narrower than most European cars. The height is very low at 1300mm. The minimum ground clearance is slightly smaller where the exhaust pipe protrudes, but I think it is the same as the Galant sedan. In terms of style, there is no triangular vent window, so the side window area is fully open, which looks very clean.
 
 The trunk opening is a little tight due to the ducktail, but the inside is as spacious as before.
 
 In terms of interior dimensions, the measured headroom figures are sufficient, and you can see the efforts the designers made, such as hollowing out the rear seat cushion. I think the curved glass is good in terms of style and aerodynamics, but in terms of dimensions, I think it is actually a disadvantage because it narrows the head clearance at the sides.
 
-<b>Toyoshima:</b> Yes, it's not that the interior space has improved because of the curved glass, but that by using the curved glass, it looks cool and is aerodynamically superior without compromising interior space.
+<b>Toyoshima:</b> Yes, it's not that the interior space has improved because of the curved glass, but that by using the curved glass, it looks stylish and is aerodynamically superior without compromising interior space.
 
 <b>Onda:</b> The interior aims for a luxurious mood, so the equipment includes almost everything you can imagine. The rear heat-printed defogger operates on a timer, which I think was designed with battery conservation in mind. The gear shift pattern places reverse in a position that is less common than in other cars. Another novel feature is the warning lamp on the ceiling, or overhead console. 
 
@@ -337,7 +337,7 @@ In terms of interior dimensions, the measured headroom figures are sufficient, a
 
 <b>Magazine:</b> How comfortable were the seats?
 
-<b>Hoshijima:</b> The front seats were very good. However, the rear seats weren't so great. The knee space wasn't as good as I expected. Also, it's good that the console is facing the driver. There are lots of gauges, which is a selling point. However, I have some doubts about the overhead console. It would be cool if there were controls mounted up there, but only warning lights...
+<b>Hoshijima:</b> The front seats were very good. However, the rear seats weren't so good. There was less knee space than I expected. Also, it's good that the console is facing the driver. There are lots of gauges, which is a selling point. However, I have some doubts about the overhead console. It would be one thing if there were controls mounted up there, but with only warning lights...
 
 <b>Higuchi:</b> It would be nice if there was a choke lever there too (laughs) 
 
@@ -351,11 +351,11 @@ In terms of interior dimensions, the measured headroom figures are sufficient, a
 
 <b>Higuchi:</b> Based on a visual evaluation, the safety score is 88 points out of 100. It has 2-liter class safety equipment, and all the things that users consider to be safe are installed, so I don't think they missed anything. In reality, we don't know if adding all those things will lead to safety...
 
-<b>Magazine:</b> We wonder if you have done a lot of crash tests...
+<b>Magazine:</b> We wonder if you have done extensive crash testing...
 
-<b>Ishizaka:</b> We have been doing crash tests with actual vehicles for the past two years. In particular, we have incorporated the idea of ​​making the cabin sturdy and absorbing as much impact as possible from the front and rear. 
+<b>Ishizaka:</b> We have been doing crash tests with actual vehicles for the past two years. In particular, we have incorporated the idea of ​​making the cabin itself stronger and absorbing as much impact as possible from the front and rear. 
 
-<b>Magazine:</b> How about the strength of the car, since it does not have a center pillar?
+<b>Magazine:</b> How about the rigidity of the car, since it does not have a center pillar?
 
 <b>Ishizaka:</b> Generally speaking, it is said that having no center pillar is a weakness, but the structure of the front pillar, side sill, and rear pillar is solid, and the thick rear pillar in particular fully makes up for it. Also, when it comes to rollovers, from a safety standpoint, a car that is less likely to roll over in the first place is preferable, and this was a car that was difficult to roll over in the test.
 
@@ -369,13 +369,13 @@ In terms of interior dimensions, the measured headroom figures are sufficient, a
 
 <b>Magazine:</b> When backing into a garage, how far behind can you see?
 
-<b>Ishizaka:</b> It depends on the driver's eye position, but you can see about 6 meters. 
+<b>Ishizaka:</b> It depends on the driver's eyepoint, but you can see about 6 meters. 
 
 <b>Magazine:</b> We didn't measure suspension vibration this time, but how was the ride?
 
 <b>Okazaki:</b> For a car with such good handling stability, I thought the ride was generally good. The damping was effective and it felt comfortable.
 
-<b>Toyoshima:</b> The dampers have twice the damping force compared to the sedan.
+<b>Toyoshima:</b> The dampers have twice the damping force of the sedan.
 
 <b>Moriya:</b> However, the springs are stiffer, so the damping ratio is about 50% higher.
 
