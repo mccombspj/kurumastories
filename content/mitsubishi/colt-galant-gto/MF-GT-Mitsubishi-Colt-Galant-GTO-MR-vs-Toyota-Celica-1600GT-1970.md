@@ -97,7 +97,7 @@ We got up at 8:00am and headed to Fuji Speedway. After checking the oil and tire
 
 <b>Kazato:</b> Although it has the sharpest handling among Toyota cars, it's still not especially sharp for a sporty car equipped with a DOHC engine. Even in the slalom, the Celica's steering was much busier than that of the Galant.
 
-<b>Okazaki:</b> The best time through the slalom was 11.5 seconds for the Galant, and 12.0 seconds for the Celica, which is a considerable difference. Judging from the feeling, this difference seems reasonable.
+<b>Okazaki:</b> The best time through the slalom was 11.5 seconds for the Galant, and 12.0 seconds for the Celica, which is a considerable difference. Judging from the feeling, that difference seems about right.
 
 Next was the 0-400m acceleration test. However, perhaps because of the poor condition of the road surface, our times were not as good as we expected.
 
@@ -157,9 +157,9 @@ The final test was on a rough road. The cars kicked up a lot of dirt, with feroc
 
 <b>Kazato:</b> Anyway, whether on pavement or dirt, the Galant is much more sporting. The Galant is definitely the one for young people. On the other hand, if you want to enjoy touring, the Celica is more relaxed.
 
-<b>Okazaki:</b> I guess that's the conclusion. Anyway, the Celica is 850,000 yen and the Galant is 1,125,000 yen, so there's a difference of 250,000 yen, and that difference is a bit steep. 
+<b>Okazaki:</b> I guess that's the conclusion. Anyway, the Celica is 850,000 yen and the Galant is 1,125,000 yen, so there's a difference of 250,000 yen, and that difference is quite steep. 
 
-<b>Kazato:</b> It's a huge difference. If you spend 250,000 yen on a Celica, you can make it into a pretty good car...
+<b>Kazato:</b> It's a big difference. If you spend 250,000 yen on a Celica, you can make it into a pretty good car...
 
 <b>Sugawara:</b> Moreover, the Celica, despite being 250,000 yen cheaper, has power windows and an FM radio. Common sense says that the prices should be the other way around. I guess the price difference is due to the difference in engine cost, but it's hard to accept. It's 250,000 yen for a 10ps difference. That's too expensive no matter how you look at it.
 

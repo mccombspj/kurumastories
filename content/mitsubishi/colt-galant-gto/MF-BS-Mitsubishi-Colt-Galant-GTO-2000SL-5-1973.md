@@ -81,13 +81,13 @@ The bore and stroke are 84.0 × 90.0mm, giving a total displacement of 1995cc. T
 
 The Galant GTO 2000GSR (with 5-speed transmission), which accompanied us for the purpose of comparing fuel consumption, is the top model in the series, and boasts an output of 125ps/6200rpm and maximum torque of 17.5kgm/4200rpm.
 
-In stark contrast to the Volkswagen 1303 S Automatic in last month's issue, these were "hot," sporting cars, and the six specialists approached the test with quite a different degree of enthusiasm from the outset.
+In stark contrast to the Volkswagen 1303 S Automatic in last month's issue, these were "hot" sporting cars, and the six specialists approached the test with an altogether different degree of enthusiasm from the outset.
 
 “The GTO series is the showpiece of the extensive Galant range, which includes the Galant 14L, 16L, and 17L (production of the 17X-I and X-II has been discontinued). In moving up from 1.7 to 2 liters, they've incorporated exhaust emission control equipment at the same time, and improved performance as part of the bargain. I'd say they're on the right track.”
 
-Osamu Mochizuki, our specialist in Performance, summed up the thinking behind the introduction of the new model thusly.
+This was how Osamu Mochizuki, our specialist in Performance, summed up the thinking behind the introduction of the new model.
 
-The body shell, instrument panel, and so on are basically unchanged from the GTO 17X-I and X-II. There have been some detail changes, of course, including revised styling of the front grille and rear lamp assemblies, as well as a number of improvements, but the most significant difference is just as Mochizuki describes.
+The body shell, instrument panel, etc. are basically unchanged from the GTO 17X-I and X-II. There have been some detail changes, of course, including revisions to the styling of the front grille and rear lamp assemblies, as well as a number of improvements, but the most significant difference is just as Mochizuki describes.
 
 Professor Katsuzo Kageyama, our specialist in Handling & Stability, commented: 
 
@@ -101,17 +101,17 @@ Most of the specialists, including Shigeki Asaoka, who is responsible for Comfor
 
 “The luxurious interior carries on the tradition of the earlier models very nicely. It's tasteful and quite appealing, but the markings on the instruments are too fine, making them difficult to read.”
 
-Come to think of it, when driving at night, the illumination of the speedometer and tachometer was so dim that it was difficult to read the positions of the needles. On several occasions, we found ourselves having to focus on the gauges while still trying to keep an eye on the road ahead. Together with the poor accessibility of the switches, these shortcomings could, in certain respects, have considerable implications for safety.
+Come to think of it, when driving at night, the illumination of the speedometer and tachometer was so dim that it was difficult to read the positions of the needles. On several occasions, we found ourselves having to look closely at the gauges while still trying to keep an eye on the road ahead. Together with the poor accessibility of the switches, these shortcomings could, in certain respects, have serious implications for safety.
 
-Associate Professor Yasuhei Oguchi, who always takes a rigorous approach to the topic of Safety, began by outlining his general philosophy:
+Associate Professor Yasuhei Oguchi, who always takes a serious approach to the topic of Safety, began by outlining his general philosophy:
 
 “True safety is achieved when a high standard of performance in various respects is brought together. The key points are drivability under normal conditions, the ability to make evasive maneuvers in an emergency, and the car's ability to settle well afterward.”
 
-Taking into account the good response of the Astron engine, the improved handling characteristics, and the excellent braking action, Oguchi concluded that, all things considered, the SL-5 was “an outstanding car in terms of safety.”
+Taking into account the good response of the Astron engine, the improved handling characteristics, and the excellent braking, Oguchi concluded that, all things considered, the SL-5 was “an outstanding car in terms of safety.”
 
-What, then, of Economy? As one might expect of a former reporter for the Asahi Shimbun, Reiko Ikuuchi has a keen eye for detail.
+And what about Economy? As one might expect of a former reporter for the <i>Asahi Shimbun</i>, Reiko Ikuuchi showed a keen eye for detail.
 
-“According to an announcement by the Ministry of Transport, fuel economy in new cars is expected to worsen by 5-7% as a result of compliance with the 1973 exhaust emission regulations, so I'd like to examine the figures with that in mind.”
+“According to an announcement by the Ministry of Transport, fuel economy in new cars is expected to worsen by 5-7% as a result of compliance with the 1973 exhaust emission regulations, so the figures should be examined with that in mind.”
 
 She also made inquiries at the manufacturer's PR department regarding the MCA (Mitsubishi Clean Air) system.
 
@@ -121,17 +121,17 @@ We will leave the details to her report, but after the test drive, she remarked:
 
 With a journalist's eye, she has taken her evaluation a step or two further into the future.
 
-Finally, we come to the comments on Product Appeal by Kensuke Ishizu, well known as a fashion critic, though his main occupation is as president of VAN Jacket.
+Lastly, we have the comments on Product Appeal by Kensuke Ishizu, who is well known as a fashion critic, though his main occupation is as president of VAN Jacket.
 
 “The rivals to this car will probably be the Skyline Hardtop 2000GT-X and the Mark II Hardtop 2000GSL. When one considers what advantages it has over them, there doesn't seem to be anything particularly unique about it. If I were in the position of running the company, I'd take a bold gamble with the styling. I'd like to give it a generous dose of American-car flavor, something with a hint of Chrysler, with which the company has a capital tie-up.”
 
 The SL-5 is a good car, but in Ishizu's assessment of it as a product, it lacks that one decisive selling point.
 
-The name "GTO" is derived from the initials of the Italian Gran Turismo Omologato, meaning “a car officially approved as a GT car.”
+The name "GTO" is derived from the initials of the Italian <i>Gran Turismo Omologato</i>, meaning “a car officially approved as a GT car.”
 
-In the discussion following the road test, the car was duly “approved” with quite high scores. The immediate production target for the Galant GTO 2000 series is said to be 2,000 units per month.
+In the discussion following the road test, the car was duly “approved” with high scores. The immediate production target for the Galant GTO 2000 series is said to be 2,000 units per month.
 
-Will this new star, powered by the newly developed Astron engine, go on to become a “star” in its own right? In any event, this is a sporting car whose progress we will enjoy keeping an eye on.
+Will this new star, powered by the newly developed Astron engine, go on to become a “star” in its own right? Whatever the case, this is a sporting car whose progress we will enjoy keeping an eye on.
 
 <b><u>Performance: Even Easier to Drive</b></u> <i>(Osamu Mochizuki)</i>
 
@@ -189,7 +189,7 @@ I liked the use of toggle switches for the lights and so on, something rarely se
 
 At first glance, the steering wheel appears to be leather-covered, but it is actually made of synthetic material, and what appears to be stitching is only a decorative pattern.
 
-It is soft to the touch, but unlike genuine leather, which breathes, it has a rather sticky feel that I dislike. The rim is also too thin, and I find it somewhat unsatisfactory for long drives or for negotiating a succession of curves. On the center console there is an opening that looks like some sort of storage compartment, but since the bottom is not recessed, it is of little practical use. It turns out that this is where the oil pressure and oil temperature gauges are installed on the more expensive GSR.
+It is soft to the touch, but unlike genuine leather, which "breathes," it has a rather sticky feel that I dislike. The rim is also too thin, and I find it somewhat unsatisfactory for long drives or for negotiating a series of curves. On the center console there is an opening that looks like some sort of storage compartment, but since the bottom is not recessed, it is of little practical use. It turns out that this is where the oil pressure and oil temperature gauges are installed on the more expensive GSR.
 
 The 5-speed transmission has well-chosen ratios with good progression from one gear to the next, and is easy to use. The suspension is quite stiff and well suited to high-speed driving. Even on mountain roads, there is very little body roll, and the sharp handling, in combination with the 5-speed transmission and powerful engine, makes for enjoyable driving.
 
@@ -217,11 +217,11 @@ It has been some time since the idea of safety as something "provided for us" wa
 
 I have strayed somewhat from the topic, but another point I noticed regarding the test car's safety was the excellent fit of the three-point seat belts. Presumably because the shoulder belt anchor is correctly positioned, the belt supported the shoulder without contacting the neck. There were two minor inconveniences: the switch levers were rather far away, and the position and size of the ashtray made it difficult to use. I would like to see the toggle switches made about 10mm longer.
 
-<i>“The short travel of the handbrake lever bothered me at first, but the lower the lever sits when fully applied, the less it gets in the way.” —Ikuuchi</i>
+<i>“The short travel of the handbrake lever bothered me at first, but when you think about it, the lower the lever sits when fully applied, the less it gets in the way.” —Ikuuchi</i>
 
 <b><u>Economy: A Sporting Car with Appeal for Enthusiasts</b></u> <i>(Reiko Ikuuchi)</i>
 
-One thing that strikes me whenever I look at car prices these days is how cleverly the manufacturers have managed to arrive at such uniformly reasonable figures for nearly every model. With the number of variations now available, the price of a car, determined by its position within the manufacturer's own range and its relationship to a host of competitors, must come out so precisely that there is scarcely any room to maneuver. That impression was reinforced this time.
+One thing that strikes me whenever I look at car prices these days is how cleverly the manufacturers have managed to arrive at such uniformly reasonable figures for nearly every model. With the number of variations now available, the price of a car, determined by its position within the manufacturer's own range and its relationship to a host of competitors, must come out so precisely that there is hardly any room to maneuver. That impression was reinforced this time.
 
 Now, the standard cash price in the Tokyo area of the Galant GTO 2000SL-5 we tested is 858,000 yen. It has a 2000cc engine with a single carburetor, developing 115ps. Its main rivals would probably be the following:
 
@@ -247,7 +247,7 @@ As far as maintenance is concerned, the Galant and Lancer have many shared parts
 
 In the old days, Mitsubishi cars earned themselves an unenviable reputation as “those cars that look like lunch boxes...”
 
-Since the debut of the Galant, however, one has heard relatively little criticism, at least as far as styling is concerned. The image of “a Mitsubishi car” as something straight-lined and angular, which had become firmly embedded in people's minds, has been swept away.
+Since the debut of the Galant, however, little criticism has been heard, at least as far as styling is concerned. The image of “a Mitsubishi car” as something straight-lined and angular, which had become firmly embedded in people's minds, has been swept away.
 
 The GTO is the star of the Galant series. In the past, Mitsubishi proclaimed itself a “car fashion leader” and introduced the MI, MII, and MR models. These were subsequently given minor changes and became the 17X-I and 17X-II, but with the introduction of the Astron-engined models, the 17X-I and X-II have also disappeared, and the GTO series has been rationalized into five 2000cc models and one 1700cc model (the latter powered by the Saturn engine).
 
