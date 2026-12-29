@@ -63,7 +63,7 @@ draft = false
 
 <b><u>A Star Model Powered by the New Astron: Galant GTO 2000SL-5</b></u>
 
-With the installation of the newly developed Astron engine, the GTO, the star of the Galant series, has moved up a class. How does the new engine perform, and what of the chassis and suspension? We lost no time in having our specialists put the SL-5 through a comprehensive road test.
+With the installation of the newly developed Astron engine, the GTO, the star of the Galant series, has moved up a class. How does the new engine perform, and how about the chassis and suspension? We lost no time in having our specialists put the SL-5 through a comprehensive road test.
 
 <b><u>The Showpiece of the Galant Series</b></u>
 
@@ -223,7 +223,7 @@ I have strayed somewhat from the topic, but another point I noticed regarding th
 
 One thing that strikes me whenever I look at car prices these days is how cleverly the manufacturers have managed to arrive at such uniformly reasonable figures for nearly every model. With the number of variations now available, the price of a car, determined by its position within the manufacturer's own range and its relationship to a host of competitors, must come out so precisely that there is hardly any room to maneuver. That impression was reinforced this time.
 
-Now, the standard cash price in the Tokyo area of the Galant GTO 2000SL-5 we tested is 858,000 yen. It has a 2000cc engine with a single carburetor, developing 115ps. Its main rivals would probably be the following:
+Now, the standard cash price in the Tokyo area of the Galant GTO 2000SL-5 we tested is 858,000 yen. It has a 2000cc engine with a single carburetor, developing 115ps. Its main rivals are probably the following:
 
 Toyota Corona Hardtop 2000SL (5-speed) — 847,000 yen<br>
 Toyota Mark II Hardtop SL — 837,000 yen<br>
