@@ -44,6 +44,9 @@
     <loc>http://localhost:1313/mitsubishi/lancer/cg-rt-mitsubishi-lancer-1400sl-5-1973/</loc>
     <lastmod>2025-10-11T04:50:49-07:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/toyota/corolla-sprinter/cg-rt-toyota-corolla-sprinter-sl-1968/</loc>
+    <lastmod>2026-12-29T04:50:49-07:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/toyota/corolla-sprinter/mf-tdr-toyota-corolla-sr-sprinter-sr-publica-sr-1971---copy/</loc>
     <lastmod>2026-10-16T04:50:49-07:00</lastmod>
   </url><url>
@@ -782,13 +785,19 @@
     <loc>http://localhost:1313/nissan/skyline/as-gt-nissan-skyline-2000gtr-vs-nissan-fairlady-z-1973/</loc>
     <lastmod>2026-05-04T04:50:49-07:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/toyota/corolla-sprinter/</loc>
+    <lastmod>2026-12-29T04:50:49-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/toyota/</loc>
+    <lastmod>2026-12-29T04:50:49-07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-29T04:50:49-07:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/mitsubishi/colt-galant-gto/</loc>
     <lastmod>2026-12-23T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/mitsubishi/</loc>
-    <lastmod>2026-12-23T04:50:49-07:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/</loc>
     <lastmod>2026-12-23T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/isuzu/117-coupe/</loc>
@@ -804,9 +813,6 @@
     <lastmod>2026-12-18T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/toyota/publica/</loc>
-    <lastmod>2026-12-18T04:50:49-07:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/toyota/</loc>
     <lastmod>2026-12-18T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/subaru/360/</loc>
@@ -894,9 +900,6 @@
     <lastmod>2026-10-17T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/honda/honda-z/</loc>
-    <lastmod>2026-10-16T04:50:49-07:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/toyota/corolla-sprinter/</loc>
     <lastmod>2026-10-16T04:50:49-07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/mazda/cosmo-sport/</loc>
