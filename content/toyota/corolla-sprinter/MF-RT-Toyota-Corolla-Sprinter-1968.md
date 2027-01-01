@@ -47,7 +47,7 @@ The test car is the SL specification. SL stands for “Sporty and Luxury.” In 
 
 Front disc brakes are fitted, and a tachometer is included as standard equipment.
 
-Looking at global trends, we believe that sporty cars are becoming increasingly popular. However, true sports cars are expensive and tend to have limited practical use. If, instead, one were to create something positioned between a sedan and a sports car--in other words, a sporty interpretation of a sedan--it should be possible to keep costs down. We also expect this kind of market to continue growing.
+Looking at global trends, we see that sporting cars are becoming increasingly popular. However, true sports cars are expensive and tend to have limited practical use. If, instead, we were to create something positioned between a sedan and a sports car--in other words, a sporting variation of a sedan--we thought it should be possible to keep costs down. We also expect this kind of market to continue growing.
 
 With that in mind, what we have created in the Corolla series is this Sprinter SL.
 
@@ -61,7 +61,7 @@ That said, the Sprinter concept itself already existed at that time.
 
 <b>Magazine:</b> By adopting a fastback shape, are there any functional disadvantages, such as reduced trunk space or poorer visibility?
 
-<b>Sasaki:</b> When speaking of coupes in the strict sense, this usually refers to a 2+2 layout with reduced dimensions. However, the Sprinter is not a coupe; it is intended to function as a sedan. Our thinking is that this is not a second car, but a primary car for everyday use.
+<b>Sasaki:</b> When speaking of coupes in the strict sense, this term usually refers to a 2+2 layout with reduced dimensions. However, the Sprinter is not a coupe; it is intended to function as a sedan. Our thinking is that this is not a second car, but a primary car for everyday use.
 
 For that reason, we have taken care to ensure rear seat comfort. If you look at the dimensions, you will see that it can comfortably accommodate two adults in the rear.
 
@@ -81,15 +81,15 @@ For that reason, we have taken care to ensure rear seat comfort. If you look at 
 
 <b>Magazine:</b> From a styling standpoint, in terms of what most people would call "attractive," the general opinion seems to be that this Sprinter is better-looking than the sedan…
 
-<b>Hoshijima:</b> Well, there’s been talk of a so-called "coupe boom," but as was mentioned earlier, this Sprinter isn't a coupe in the usual sense--it doesn’t have folding rear seats or a continuous space between the rear seat and luggage compartment. In that sense, it's simply a sedan with this kind of body style. I think that's probably the best way to understand it.
+<b>Hoshijima:</b> Well, there’s been talk of a so-called "coupe boom," but as was mentioned earlier, this Sprinter isn't a coupe in the conventional sense--it doesn’t have folding rear seats or a continuous space between the rear seat and luggage compartment. In that sense, it's simply a sedan with a different kind of body style. I think that's probably the best way to understand it.
 
 <b>Magazine:</b> In that case, maybe the better-looking model is the only one anyone will want?
 
 <b>Hirao:</b> No, compared with the Corolla sedan, the Sprinter does make things a little tighter in the rear seat.
 
-<b>Higuchi:</b> In America, cars like this were called "coupes" about 15 years ago. From a body-style classification standpoint, I suppose this is a coupe. But what is called a coupe in Japan today tends to mean a sporty car with practically no usable rear seating. If you interpret the Sprinter in that modern Japanese sense, then it is not a coupe.
+<b>Higuchi:</b> In America, cars like this were called "coupes" about 15 years ago. From a body-style classification standpoint, I suppose this is a coupe. But what is called a coupe in Japan today tends to mean a sporting car with practically no usable rear seating. If you view the Sprinter in that modern Japanese sense, then it is not a coupe.
 
-<b>Hirao:</b> So if the Sprinter sells better, then even if the standard sedan sells less, that would still be acceptable, wouldn’t it? (laughs)
+<b>Hirao:</b> So if the Sprinter sells better, then even if the standard sedan sells less, that would still be okay, wouldn’t it? (laughs)
 
 <b>Hoshijima:</b> The type of design where the rear seat and trunk are connected is disliked by quite a few users, because it allows luggage to be seen from the outside. There's also the theft prevention aspect.
 
@@ -101,7 +101,7 @@ In fact, I once saw a frontal collision test where the tools and spare tire from
 
 <b>Sasaki:</b> Without a partition behind the rear shelf of the rear seat, luggage from the trunk could come forward, so I think a barrier is necessary for occupant safety. In addition, the location of the Corolla’s fuel tank is actually a very safe one in the event of a rear-end collision, as it helps prevent fuel leakage.
 
-<b>Hirao:</b> Another point–this is slightly different–is that I think portable plastic fuel containers are quite dangerous as well.
+<b>Hirao:</b> Another point–this is on a slightly different topic–is that I think portable plastic fuel containers are quite dangerous as well.
 
 In a rear-end collision, they will almost certainly catch fire. And in that case, I suspect the partition would actually allow the fire to spread into the cabin.
 
@@ -147,11 +147,11 @@ The carburetors are twin units, derived in part from the standard K-type system 
 
 <b>Hirao:</b> Or maybe it just means the original K-type engine was tuned on the conservative side.
 
-<b>Sasaki:</b> That’s right. It's already been about a year and a half since its release, and during that time we've been able to raise the technical potential of the engine. In addition, the performance of the K-type engine was originally announced on the conservative side…
+<b>Sasaki:</b> That’s right. It's already been about a year and a half since its release, and during that time we've been able to raise the technical potential of the engine. In addition, our originally announced performance claims for the K-type engine were on the conservative side…
 
-<b>Hirao:</b> So in other words, it wasn’t exactly "overstated," then. (laughs)
+<b>Hirao:</b> So in other words, they weren’t exactly "overstated," then. (laughs)
 
-<b>Hoshijima:</b> Along with the power increase, there also seem to be noticeable differences in vibration and noise characteristics. I don’t have any data, but it feels different.
+<b>Hoshijima:</b> Along with the power increase, there also seem to be noticeable differences in vibration and noise characteristics. I don’t have any data, but the feeling is different.
 
 <b>Okada:</b> The maximum engine speed has also been raised by about 600rpm…
 
