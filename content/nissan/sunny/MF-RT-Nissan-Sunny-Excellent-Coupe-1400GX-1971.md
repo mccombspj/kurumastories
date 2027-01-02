@@ -57,9 +57,9 @@ For the suspension, Bluebird components are used at the front, tuned to suit thi
 
 <b>Magazine:</b> In that case, issues of matching the various units and achieving overall balance must have presented some difficulty. Were there particular challenges in that respect?
 
-<b>Otani:</b> Leaving aside purely design matters, we had already conducted fairly extensive tests with these existing units experimentally, so in that sense I would not say matching them was especially difficult. Rather, our attention was focused on how best to achieve compatibility without changing the units themselves. Perhaps this is not the ideal expression, but instead of aiming for the absolute maximum in functional terms, our thinking was to aim for a stable minimum--a reliable, well-settled functionality.
+<b>Otani:</b> Leaving aside purely design matters, we had already conducted fairly extensive tests with these existing units experimentally, so in that sense I would not say matching them was especially difficult. Rather, our attention was focused on how best to achieve compatibility without changing the units themselves. Perhaps this is not the ideal expression, but instead of aiming for the absolute maximum in functional terms, our thinking was to aim for a stable minimum--a reliable, well-resolved functionality.
 
-<b>Higuchi:</b> With the Bluebird engine installed in the Sunny body, front load must have increased. Were there any issues in terms of weight distribution? For example, when braking on snow-covered roads or on downhill grades, was there any tendency for the rear to lock up?
+<b>Higuchi:</b> With the Bluebird engine installed in the Sunny body, the front load must have increased. Were there any issues in terms of weight distribution? For example, when braking on snow-covered roads or on downhill grades, was there any tendency for the rear to lock up?
 
 <b>Otani:</b> With trucks, such issues can arise when running empty. But in a passenger car, having slightly more load on the front wheels does not create any particular problem.
 
@@ -73,9 +73,9 @@ For the suspension, Bluebird components are used at the front, tuned to suit thi
 
 <b>Magazine:</b> From the front pillar rearward, is the styling the same as the 1200?
 
-<b>Sano:</b> Yes, that’s correct. From the outset, what we had in mind was that, as an upper-grade Sunny, it needed to possess a certain dignity appropriate to that position. At the same time, there had to be a clear sense of difference from the Sunny 1200. To achieve that, we extended the front end and gave it a long-nose proportion.
+<b>Sano:</b> Yes, that’s correct. From the outset, what we had in mind was that, as an upper-grade Sunny, it needed to have a certain dignity appropriate to that position. At the same time, we needed to clearly differentiate it from the Sunny 1200. To achieve that, we extended the front end and gave it a long-nose proportion.
 
-Many recent American cars use this kind of proportion, and it creates a form with a greater sense of movement. To emphasize the long nose even further, it was necessary to give the radiator grille a pattern with real depth. Compared with pressed steel, plastic makes it easier to achieve that three-dimensional effect, so we judged it to be the better material. Technically as well, it allowed us to produce a single large integrated grille, which is why we adopted it.
+Many recent American cars use this kind of proportion, and it creates a shape with a greater sense of movement. To emphasize the long nose even further, it was necessary to give the radiator grille a pattern with real depth. Compared with pressed steel, plastic makes it easier to achieve that three-dimensional effect, so we judged it to be the better material. Technically as well, it allowed us to produce a single large integrated grille, which is why we adopted it.
 
 <b>Magazine:</b> It’s unusual to make the entire grille as a single piece.
 
