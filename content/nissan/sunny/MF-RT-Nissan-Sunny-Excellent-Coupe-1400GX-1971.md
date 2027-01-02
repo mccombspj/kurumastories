@@ -33,29 +33,31 @@ draft = false
 
 <b>Magazine:</b> We’d like to begin with the objectives behind the Excellent.
 
-<b>Sonoda:</b> Last year marked the Sunny's full model change into the 1200 series. The Excellent was conceived as the top-grade series within that Sunny family. In other words, it was planned for those customers who may feel that the 1200 does not fully satisfy their needs, taking into account the recent trend toward more upmarket preferences. Accordingly, the core of the Excellent series consists of the GL and GX.
+<b>Sonoda:</b> Last year marked the Sunny’s full model change into the 1200 series. The Excellent was developed as the top-grade series within the Sunny family. In other words, it was planned for those customers who may not be fully satisfied by the 1200, taking into account the recent trend toward more upmarket preferences. Accordingly, the Excellent series consists of GL and GX models.
 
-In terms of body styles, there are two types: a coupe and a four-door sedan. Depending on the engine and transmission combinations, there are ten variations in total.
+There are two body styles, a coupe and a four-door sedan, and depending on the engine and transmission combinations, there are ten variations in all.
 
-From a design standpoint, one of our aims was to clearly differentiate it from the 1200 series, both in substance and in appearance. However, if we had made it feel like a different car entirely, it would have lost the image of belonging to the Sunny series. Therefore, it was developed strictly within the framework of the Sunny.
+From a design standpoint, one of our goals was to clearly differentiate it from the 1200 series, both in substance and in appearance. However, if we had made it feel like a different car entirely, it would have lost the image of belonging to the Sunny series, so it was developed strictly within the framework of the Sunny.
 
-Dimensionally, the front end was extended by 170mm, bringing overall length to 3995mm (4000mm for the sedan). As a result, it now features long-nose proportions. Along with this, we introduced a new grille design. At the rear as well, new tail lamps were adopted.
+As for the dimensions, we've extended the front end by 170mm, bringing overall length to 3995mm (4000mm for the sedan). This has given the car long-nose proportions, and along with this, we've introduced a new grille design. At the rear as well, we've fitted newly designed tail lamps.
 
-In terms of performance, it would not have been sufficient merely to install an engine with 200cc more displacement. To create a well-balanced car, we matched the powertrain, brakes, and suspension to the increased performance, and also improved comfort in areas such as noise. With regard to emissions and safety, the car was brought to a level fully capable of meeting the domestic market’s requirements. For example, all models use regular gasoline. In terms of reliability, we have employed well-proven units from the Bluebird and Skyline, and we have full confidence in the mechanisms of the components we are offering to customers.
+In terms of performance, it would not have been enough to simply install an engine of 200cc greater displacement. To create a well-balanced car, we matched the powertrain, brakes, and suspension to the increased performance, and also improved ride comfort in areas such as noise. 
 
-<b>Magazine:</b> What are its principal mechanical features?
+With regard to emissions and safety, we've brought the car up to a standard that is fully acceptable in the domestic market. For example, all models run on regular gasoline. As for reliability, we've made use of thoroughly proven units from the Bluebird and Skyline, so we're putting the car on the market with full confidence in the reliability of its mechanical components.
 
-<b>Sonoda:</b> The engine is the Bluebird’s 1.4-liter OHC unit, with the GX equipped with twin SU-type carburetors. The transmission and propeller shaft are from the Bluebird, while the differential and disc brakes come from the Skyline (the drum brakes are from the Bluebird). All models are fitted with a master back servo. The rear brakes are the same as those of the Sunny 1200.
+<b>Magazine:</b> What are its main mechanical features?
 
-For the suspension, Bluebird-type components are used at the front, tuned to suit this car. The rear is based on the Sunny.
+<b>Sonoda:</b> The engine is the Bluebird’s 1.4-liter OHC unit, with the GX equipped with twin SU-type carburetors. The transmission and propeller shaft are from the Bluebird, while the differential and disc brakes come from the Skyline (the drum brakes are from the Bluebird). All models are fitted with a Master-Vac brake servo. The rear brakes are the same as those of the Sunny 1200.
 
-<b>Magazine:</b> So one might say the Excellent was created through the subtlety of combination. From here on, cars of this type --what might be called multi-model, small-volume production--will likely increase. In that sense, it could be considered something of a forerunner…
+For the suspension, Bluebird components are used at the front, tuned to suit this car. The rear is based on the Sunny.
 
-<b>Sonoda:</b> From mass-market cars through the small and medium classes, and up to the President, we believe the chassis-related components--aside from special-purpose vehicles--have essentially reached a certain stage of completion. Therefore, we considered the approach of making full use of these components to develop new models.
+<b>Magazine:</b> So one might say the Excellent was created through the subtlety of combination. From here on, cars of this type --produced in a greater variety of models, in smaller quantities--will likely increase. In that sense, it could be considered something of a forerunner…
+
+<b>Sonoda:</b> From mass-market cars through the small and medium classes, all the way up to the President, we believe the chassis-related components--aside from special-purpose vehicles--have essentially reached a certain stage of completion. Therefore, we thought about the approach of making full use of these components to develop new models.
 
 <b>Magazine:</b> In that case, issues of matching the various units and achieving overall balance must have presented some difficulty. Were there particular challenges in that respect?
 
-<b>Otani:</b> Leaving aside purely design matters, we had conducted relatively extensive tests with these existing units experimentally, so in that sense I would not say matching them was especially difficult. Rather, our attention was directed toward how best to achieve compatibility without altering the units themselves. Perhaps this is not the ideal expression, but instead of aiming for the absolute maximum in functional terms, our thinking was to aim for a stable minimum--a reliable, well-settled functionality.
+<b>Otani:</b> Leaving aside purely design matters, we had already conducted fairly extensive tests with these existing units experimentally, so in that sense I would not say matching them was especially difficult. Rather, our attention was focused on how best to achieve compatibility without changing the units themselves. Perhaps this is not the ideal expression, but instead of aiming for the absolute maximum in functional terms, our thinking was to aim for a stable minimum--a reliable, well-settled functionality.
 
 <b>Higuchi:</b> With the Bluebird engine installed in the Sunny body, front load must have increased. Were there any issues in terms of weight distribution? For example, when braking on snow-covered roads or on downhill grades, was there any tendency for the rear to lock up?
 
